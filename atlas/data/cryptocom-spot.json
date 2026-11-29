@@ -172,6 +172,17 @@
     "denominator": "USD"
   },
   {
+    "id": "ACU_USD",
+    "type": "spot",
+    "base_coin": "ACU",
+    "quote_coin": "USD",
+    "underlying": "crypto",
+    "first_capture": "2026-11-29T09:47:00.578Z",
+    "internal_id": "spot-ACU-USD",
+    "symbol": "ACU",
+    "denominator": "USD"
+  },
+  {
     "id": "ACX_USD",
     "type": "spot",
     "first_capture": "2024-08-13T00:00:00.000Z",
