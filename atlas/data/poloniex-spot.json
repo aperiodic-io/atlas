@@ -13261,6 +13261,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "M_USDT",
+    "type": "spot",
+    "base_coin": "M",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-11-30T10:30:00.000Z",
+    "internal_id": "spot-M-USDT",
+    "symbol": "M",
+    "denominator": "USDT"
+  },
+  {
     "id": "NADA_USDT",
     "type": "spot",
     "first_capture": "2024-02-27T00:00:00.000Z",
@@ -13629,10 +13640,12 @@
     "id": "NIGHT_USDT",
     "type": "spot",
     "first_capture": "2024-05-22T00:00:00.000Z",
-    "end_date": "2024-10-30T00:00:00.000Z",
     "internal_id": "spot-NIGHT-USDT",
     "symbol": "NIGHT",
-    "denominator": "USDT"
+    "denominator": "USDT",
+    "base_coin": "NIGHT",
+    "quote_coin": "USDT",
+    "underlying": "crypto"
   },
   {
     "id": "NIGI_USDT",

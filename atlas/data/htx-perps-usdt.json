@@ -1429,6 +1429,21 @@
     "margin": "USDT"
   },
   {
+    "id": "BIDU-USDT",
+    "type": "perpetual",
+    "base_coin": "BIDU",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-11-30T00:00:00.000Z",
+    "internal_id": "perpetual-BIDU-USDT:USDT",
+    "symbol": "BIDU",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "BIGTIME-USDT",
     "type": "perpetual",
     "first_capture": "2023-10-13T00:00:00.000Z",
@@ -2598,6 +2613,21 @@
     "margin": "USDT"
   },
   {
+    "id": "CSX-USDT",
+    "type": "perpetual",
+    "base_coin": "CSX",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-11-30T00:00:00.000Z",
+    "internal_id": "perpetual-CSX-USDT:USDT",
+    "symbol": "CSX",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "CT-USDT",
     "type": "perpetual",
     "base_coin": "CT",
@@ -3353,11 +3383,16 @@
     "id": "EVAA-USDT",
     "type": "perpetual",
     "first_capture": "2025-10-23T00:00:00.000Z",
-    "end_date": "2026-08-19T00:00:00.000Z",
     "internal_id": "perpetual-EVAA-USDT:USDT",
     "symbol": "EVAA",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "base_coin": "EVAA",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "crypto"
   },
   {
     "id": "EWJ-USDT",

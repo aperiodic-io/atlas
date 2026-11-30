@@ -9628,6 +9628,28 @@
     "unified_id": "perpetual-SNOW-USDC:USDC"
   },
   {
+    "id": "SNPS",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "equity",
+    "first_capture": "2026-11-30T10:57:50.701Z",
+    "internal_id": "perpetual-SNPS-USDC:USDC",
+    "symbol": "SNPS",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 42533,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "SNPS",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-SNPS-USDC:USDC"
+  },
+  {
     "id": "SNT",
     "type": "perpetual",
     "contract_size": 1.0,

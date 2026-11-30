@@ -2059,6 +2059,22 @@
     "unified_id": "perpetual-BIGTIME-USDT:USDT"
   },
   {
+    "id": "BILI-USDT-SWAP",
+    "type": "perpetual",
+    "underlying": "equity",
+    "contract_size": 1.0,
+    "first_capture": "2026-11-30T10:00:00.000Z",
+    "internal_id": "perpetual-BILI-USDT:USDT",
+    "symbol": "BILI",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "BILI",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-BILI-USDT:USDT"
+  },
+  {
     "id": "BILL-USDT-SWAP",
     "type": "perpetual",
     "internal_id": "perpetual-BILL-USDT:USDT",
@@ -3887,6 +3903,27 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-DGB-USDT:USDT"
+  },
+  {
+    "id": "DIS-USDT-SWAP",
+    "type": "perpetual",
+    "underlying": "equity",
+    "contract_size": 1.0,
+    "first_capture": "2026-11-30T09:45:00.000Z",
+    "internal_id": "perpetual-DIS-USDT:USDT",
+    "symbol": "DIS",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 39998,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "DIS",
+    "base_asset_match": "cross_venue_consensus",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-DIS-USDT:USDT"
   },
   {
     "id": "DJT-USDT-SWAP",
@@ -6261,6 +6298,22 @@
     "unified_id": "perpetual-ID-USDT:USDT"
   },
   {
+    "id": "ILMN-USDT-SWAP",
+    "type": "perpetual",
+    "underlying": "equity",
+    "contract_size": 1.0,
+    "first_capture": "2026-11-30T09:30:00.000Z",
+    "internal_id": "perpetual-ILMN-USDT:USDT",
+    "symbol": "ILMN",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "ILMN",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-ILMN-USDT:USDT"
+  },
+  {
     "id": "IMX-USDT-SWAP",
     "type": "perpetual",
     "internal_id": "perpetual-IMX-USDT:USDT",
@@ -7361,6 +7414,22 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-LGELECTRONICS-USDT:USDT"
+  },
+  {
+    "id": "LI-USDT-SWAP",
+    "type": "perpetual",
+    "underlying": "equity",
+    "contract_size": 1.0,
+    "first_capture": "2026-11-30T10:15:00.000Z",
+    "internal_id": "perpetual-LI-USDT:USDT",
+    "symbol": "LI",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "LI",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-LI-USDT:USDT"
   },
   {
     "id": "LIGHT-USDT-SWAP",

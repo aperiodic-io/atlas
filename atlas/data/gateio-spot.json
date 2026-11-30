@@ -41379,15 +41379,8 @@
     "internal_id": "spot-MAY-USDT",
     "symbol": "MAY",
     "denominator": "USDT",
-    "cmc_id": 18966,
-    "category": [
-      "DeFi"
-    ],
     "first_capture": "2025-07-02T00:00:00.000Z",
-    "base_asset_id": "MAY",
-    "base_asset_match": "cmc_market_pair",
-    "quote_asset_id": "USDT",
-    "unified_id": "spot-MAY-USDT"
+    "quote_asset_id": "USDT"
   },
   {
     "id": "MA_TRY",
@@ -76662,6 +76655,22 @@
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "unified_id": "spot-XTAG-USDT"
+  },
+  {
+    "id": "XTEN_USDT",
+    "type": "spot",
+    "base_coin": "XTEN",
+    "quote_coin": "USDT",
+    "first_capture": "2026-11-30T15:00:00.000Z",
+    "internal_id": "spot-XTEN-USDT",
+    "symbol": "XTEN",
+    "denominator": "USDT",
+    "cmc_id": 42688,
+    "category": [],
+    "base_asset_id": "XTEN",
+    "base_asset_match": "cross_venue_consensus",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-XTEN-USDT"
   },
   {
     "id": "XTER_USDT",
