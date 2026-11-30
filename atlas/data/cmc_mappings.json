@@ -22264,6 +22264,57 @@
       "cmc_id": null,
       "evidence": {
         "candidates": [],
+        "catalogue_issue": "tolerated 1 unreadable of 7795 rows (1 duplicated): 0.0128%, within 0.500%",
+        "catalogue_trustworthy": true,
+        "confidence": "high",
+        "exchange_price": {
+          "base_units_per_contract": 1.0,
+          "instrument_id": "@1198",
+          "observed_at": "2026-11-30T14:08:36.432811Z",
+          "price": 0.0017593,
+          "quote_currency": "USDC",
+          "venue": "hyperliquid-spot"
+        },
+        "exchange_symbol": "EACCAT",
+        "hyperliquid_assets": [
+          {
+            "cmc_contract_checks": {},
+            "cmc_contract_matches": [],
+            "cmc_quote_source": "https://api.coinmarketcap.com/data-api/v3/cryptocurrency/detail",
+            "deployerTradingFeeShare": "1.0",
+            "evmContract": {
+              "address": "0x86f273a9dfb892cb09d9e54fd2e72f2e41f8141f",
+              "evm_extra_wei_decimals": 10
+            },
+            "fullName": "eaccat",
+            "index": 1332,
+            "isCanonical": false,
+            "name": "EACCAT",
+            "pair": "@1198",
+            "quote": "USDC",
+            "szDecimals": 0,
+            "tokenId": "0x6ca36262cc5f4be3ed3311d3b92beb45",
+            "weiDecimals": 8
+          }
+        ],
+        "price_probe_status": "no_ticker_candidate",
+        "rationale": "CoinMarketCap lists no asset with this ticker."
+      },
+      "instrument": {
+        "exchange": "hyperliquid-spot",
+        "first_capture": "2026-11-30T10:57:27.204000Z",
+        "original_id": "EACCAT/USDC"
+      },
+      "method": "no_ticker_candidate",
+      "recorded_at": "2026-11-30T14:08:33.125921Z",
+      "slug": "",
+      "status": "unmapped",
+      "symbol": "EACCAT"
+    },
+    {
+      "cmc_id": null,
+      "evidence": {
+        "candidates": [],
         "catalogue_issue": "tolerated 1 unreadable of 8124 rows (1 duplicated, total moved by 1 mid-fetch): 0.0123%, within 0.500%",
         "catalogue_trustworthy": true,
         "confidence": "high",
