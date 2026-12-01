@@ -4376,6 +4376,28 @@
     "unified_id": "perpetual-BIIB-USDT:USDT"
   },
   {
+    "id": "BILIUSDT",
+    "type": "perpetual",
+    "base_coin": "BILI",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "equity",
+    "first_capture": "2026-12-01T08:41:16.000Z",
+    "internal_id": "perpetual-BILI-USDT:USDT",
+    "symbol": "BILI",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 42957,
+    "category": [],
+    "base_asset_id": "BILI",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-BILI-USDT:USDT"
+  },
+  {
     "id": "BILLUSDT",
     "type": "perpetual",
     "internal_id": "perpetual-BILL-USDT:USDT",
@@ -12175,6 +12197,31 @@
     "unified_id": "perpetual-IGV-USDT:USDT"
   },
   {
+    "id": "ILMNUSDT",
+    "type": "perpetual",
+    "base_coin": "ILMN",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "equity",
+    "first_capture": "2026-12-01T08:39:32.000Z",
+    "internal_id": "perpetual-ILMN-USDT:USDT",
+    "symbol": "ILMN",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 42956,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "ILMN",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-ILMN-USDT:USDT"
+  },
+  {
     "id": "ILVUSDT",
     "type": "perpetual",
     "internal_id": "perpetual-ILV-USDT:USDT",
@@ -14002,8 +14049,13 @@
     "symbol": "LI",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 42958,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
     "base_asset_id": "LI",
-    "base_asset_match": "venue_reference",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-LI-USDT:USDT"
@@ -27181,6 +27233,26 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-YGG-USDT:USDT"
+  },
+  {
+    "id": "YINNUSDT",
+    "type": "perpetual",
+    "base_coin": "YINN",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "equity",
+    "first_capture": "2026-12-01T08:44:10.000Z",
+    "internal_id": "perpetual-YINN-USDT:USDT",
+    "symbol": "YINN",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "YINN",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-YINN-USDT:USDT"
   },
   {
     "id": "YOFCUSDT",

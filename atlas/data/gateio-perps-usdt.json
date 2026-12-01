@@ -17075,8 +17075,13 @@
     "symbol": "LI",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 42958,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
     "base_asset_id": "LI",
-    "base_asset_match": "venue_reference",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-LI-USDT:USDT"

@@ -8719,6 +8719,26 @@
     "unified_id": "perpetual-XRP-USD:USD"
   },
   {
+    "id": "XTEN-USD",
+    "type": "perpetual",
+    "base_asset": "XTEN",
+    "margin_asset": "USD",
+    "contract_size": 1.0,
+    "underlying": "crypto",
+    "first_capture": "2026-11-30T18:08:20.474Z",
+    "internal_id": "perpetual-XTEN-USD:USD",
+    "symbol": "XTEN",
+    "denominator": "USD",
+    "margin": "USD",
+    "cmc_id": 42688,
+    "category": [],
+    "base_asset_id": "XTEN",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USD",
+    "margin_asset_id": "USD",
+    "unified_id": "perpetual-XTEN-USD:USD"
+  },
+  {
     "id": "XYZSPCX_ORCLPX-USD",
     "type": "perpetual",
     "base_asset": "XYZSPCX_ORCLPX",

@@ -5051,9 +5051,12 @@
   {
    "asset_id": "BILI",
    "ticker": "BILI",
-   "name": "BILI",
+   "name": "Bilibili Inc (Derivatives)",
    "asset_class": "equity",
+   "cmc_id": 42957,
+   "cmc_slug": "bilibili-inc-derivatives",
    "status": "active",
+   "cmc_date_added": "2026-12-01T04:29:45Z",
    "minted_at": "2026-11-30"
   },
   {
@@ -15510,9 +15513,16 @@
   {
    "asset_id": "ILMN",
    "ticker": "ILMN",
-   "name": "ILMN",
+   "name": "Illumina Inc (Derivatives)",
    "asset_class": "equity",
+   "cmc_id": 42956,
+   "cmc_slug": "illumina-inc-derivatives",
+   "categories": [
+    "DeFi",
+    "Tokenized Stock"
+   ],
    "status": "active",
+   "cmc_date_added": "2026-09-23T04:34:25Z",
    "minted_at": "2026-11-30"
   },
   {
@@ -17890,9 +17900,16 @@
   {
    "asset_id": "LI",
    "ticker": "LI",
-   "name": "LI",
+   "name": "Li Auto Inc (Derivatives)",
    "asset_class": "equity",
+   "cmc_id": 42958,
+   "cmc_slug": "li-auto-inc-derivatives",
+   "categories": [
+    "DeFi",
+    "Tokenized Stock"
+   ],
    "status": "active",
+   "cmc_date_added": "2026-12-01T04:29:45Z",
    "minted_at": "2026-11-21"
   },
   {
@@ -20110,6 +20127,21 @@
    "status": "active",
    "cmc_date_added": "2026-05-07T13:47:49Z",
    "minted_at": "2026-10-14"
+  },
+  {
+   "asset_id": "MINIMAXB",
+   "ticker": "MINIMAXB",
+   "name": "Minimax Group Tokenized bStocks",
+   "asset_class": "crypto",
+   "cmc_id": 42950,
+   "cmc_slug": "minimax-group-tokenized-bstocks",
+   "categories": [
+    "DeFi",
+    "Tokenized Stock"
+   ],
+   "status": "active",
+   "cmc_date_added": "2026-11-30T10:03:48Z",
+   "minted_at": "2026-12-01"
   },
   {
    "asset_id": "MINIMAXHKD",
@@ -32349,6 +32381,21 @@
    "minted_at": "2026-10-14"
   },
   {
+   "asset_id": "TENCENTB",
+   "ticker": "TENCENTB",
+   "name": "Tencent Holdings Tokenized bStocks",
+   "asset_class": "crypto",
+   "cmc_id": 42951,
+   "cmc_slug": "tencent-holdings-tokenized-bstocks",
+   "categories": [
+    "DeFi",
+    "Tokenized Stock"
+   ],
+   "status": "active",
+   "cmc_date_added": "2026-11-30T10:07:16Z",
+   "minted_at": "2026-12-01"
+  },
+  {
    "asset_id": "TENCENTHKD",
    "ticker": "TENCENTHKD",
    "name": "TENCENTHKD",
@@ -33530,6 +33577,21 @@
    "status": "active",
    "cmc_date_added": "2026-07-02T11:50:39Z",
    "minted_at": "2026-10-14"
+  },
+  {
+   "asset_id": "TTWOB",
+   "ticker": "TTWOB",
+   "name": "Take-Two Interactive Software, Inc Tokenized bStocks",
+   "asset_class": "crypto",
+   "cmc_id": 42925,
+   "cmc_slug": "take-two-interactive-software-inc-tokenized-bstocks",
+   "categories": [
+    "DeFi",
+    "Tokenized Stock"
+   ],
+   "status": "active",
+   "cmc_date_added": "2026-11-24T01:47:39Z",
+   "minted_at": "2026-12-01"
   },
   {
    "asset_id": "TTWOX",
@@ -37850,6 +37912,21 @@
    "status": "active",
    "cmc_date_added": "2026-06-22T05:13:38Z",
    "minted_at": "2026-10-14"
+  },
+  {
+   "asset_id": "ZHIPUB",
+   "ticker": "ZHIPUB",
+   "name": "Z.AI Tokenized bStocks",
+   "asset_class": "crypto",
+   "cmc_id": 42952,
+   "cmc_slug": "zai-tokenized-bstocks",
+   "categories": [
+    "DeFi",
+    "Tokenized Stock"
+   ],
+   "status": "active",
+   "cmc_date_added": "2026-11-30T10:09:10Z",
+   "minted_at": "2026-12-01"
   },
   {
    "asset_id": "ZHIPUHKD",

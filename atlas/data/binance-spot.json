@@ -32440,6 +32440,25 @@
     "unified_id": "spot-MINA-USDT"
   },
   {
+    "id": "minimaxbusdt",
+    "type": "spot",
+    "base_coin": "MINIMAXB",
+    "quote_coin": "USDT",
+    "first_capture": "2026-12-01T18:30:46.292Z",
+    "internal_id": "spot-MINIMAXB-USDT",
+    "symbol": "MINIMAXB",
+    "denominator": "USDT",
+    "cmc_id": 42950,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "MINIMAXB",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-MINIMAXB-USDT"
+  },
+  {
     "id": "mirabnb",
     "type": "spot",
     "internal_id": "spot-MIRA-BNB",
@@ -48275,6 +48294,25 @@
     "quote_asset_id": "USDT"
   },
   {
+    "id": "tencentbusdt",
+    "type": "spot",
+    "base_coin": "TENCENTB",
+    "quote_coin": "USDT",
+    "first_capture": "2026-12-01T18:30:46.292Z",
+    "internal_id": "spot-TENCENTB-USDT",
+    "symbol": "TENCENTB",
+    "denominator": "USDT",
+    "cmc_id": 42951,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "TENCENTB",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-TENCENTB-USDT"
+  },
+  {
     "id": "tfuelbtc",
     "type": "spot",
     "internal_id": "spot-TFUEL-BTC",
@@ -50414,6 +50452,25 @@
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "unified_id": "spot-TST-USDT"
+  },
+  {
+    "id": "ttwobusdt",
+    "type": "spot",
+    "base_coin": "TTWOB",
+    "quote_coin": "USDT",
+    "first_capture": "2026-12-01T18:30:46.292Z",
+    "internal_id": "spot-TTWOB-USDT",
+    "symbol": "TTWOB",
+    "denominator": "USDT",
+    "cmc_id": 42925,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "TTWOB",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-TTWOB-USDT"
   },
   {
     "id": "turbofdusd",
@@ -57061,6 +57118,25 @@
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "unified_id": "spot-ZEN-USDT"
+  },
+  {
+    "id": "zhipubusdt",
+    "type": "spot",
+    "base_coin": "ZHIPUB",
+    "quote_coin": "USDT",
+    "first_capture": "2026-12-01T18:30:46.292Z",
+    "internal_id": "spot-ZHIPUB-USDT",
+    "symbol": "ZHIPUB",
+    "denominator": "USDT",
+    "cmc_id": 42952,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "ZHIPUB",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-ZHIPUB-USDT"
   },
   {
     "id": "zilbidr",

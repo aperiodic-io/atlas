@@ -4974,6 +4974,21 @@
     "margin": "USDT"
   },
   {
+    "id": "DECKSTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "DECKSTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.001,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-01T11:30:00Z",
+    "internal_id": "perpetual-DECKSTOCK-USDT:USDT",
+    "symbol": "DECKSTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "DEEP_USDT",
     "type": "perpetual",
     "base_coin": "DEEP",
@@ -15635,6 +15650,21 @@
     "margin": "USDT"
   },
   {
+    "id": "SMMTSTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "SMMTSTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-01T11:24:00Z",
+    "internal_id": "perpetual-SMMTSTOCK-USDT:USDT",
+    "symbol": "SMMTSTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "SMRSTOCK_USDT",
     "type": "perpetual",
     "base_coin": "SMRSTOCK",
@@ -19105,6 +19135,21 @@
     "first_capture": "2026-01-09T02:26:00Z",
     "internal_id": "perpetual-WOTAMALAILE-USDT:USDT",
     "symbol": "WOTAMALAILE",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "WULFSTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "WULFSTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-07-15T11:15:00Z",
+    "internal_id": "perpetual-WULFSTOCK-USDT:USDT",
+    "symbol": "WULFSTOCK",
     "denominator": "USDT",
     "margin": "USDT"
   },

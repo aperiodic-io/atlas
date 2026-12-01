@@ -16772,6 +16772,30 @@
     "quote_asset_id": "USDT"
   },
   {
+    "id": "RANTDUSDT",
+    "type": "spot",
+    "base_coin": "rANTD",
+    "quote_coin": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-11-27T07:07:43.479Z",
+    "internal_id": "spot-RANTD-USDT",
+    "symbol": "RANTD",
+    "denominator": "USDT",
+    "quote_asset_id": "USDT"
+  },
+  {
+    "id": "RANTOUSDT",
+    "type": "spot",
+    "base_coin": "rANTO",
+    "quote_coin": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-11-27T07:07:43.435Z",
+    "internal_id": "spot-RANTO-USDT",
+    "symbol": "RANTO",
+    "denominator": "USDT",
+    "quote_asset_id": "USDT"
+  },
+  {
     "id": "RANTUSDT",
     "type": "spot",
     "base_coin": "rANT",
@@ -17307,6 +17331,18 @@
     "symbol": "RARR",
     "denominator": "USDT",
     "first_capture": "2026-10-16T00:00:00.000Z",
+    "quote_asset_id": "USDT"
+  },
+  {
+    "id": "RARTYUSDT",
+    "type": "spot",
+    "base_coin": "rARTY",
+    "quote_coin": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-11-27T07:07:43.385Z",
+    "internal_id": "spot-RARTY-USDT",
+    "symbol": "RARTY",
+    "denominator": "USDT",
     "quote_asset_id": "USDT"
   },
   {

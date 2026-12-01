@@ -884,7 +884,7 @@
     "symbol": "BASECAT",
     "denominator": "USD",
     "margin": "USD",
-    "missing_since": "2026-11-30T10:57:48.345Z"
+    "end_date": "2026-11-30T10:57:48.345Z"
   },
   {
     "id": "BASEDUSD-PERP",
@@ -1521,8 +1521,7 @@
     "internal_id": "perpetual-COST-USD:USD",
     "symbol": "COST",
     "denominator": "USD",
-    "margin": "USD",
-    "end_date": "2026-11-20T09:35:28.917Z"
+    "margin": "USD"
   },
   {
     "id": "COTIUSD-PERP",
@@ -1778,7 +1777,7 @@
     "symbol": "DATAIP",
     "denominator": "USD",
     "margin": "USD",
-    "missing_since": "2026-11-30T10:57:48.345Z"
+    "end_date": "2026-11-30T10:57:48.345Z"
   },
   {
     "id": "DBRUSD-PERP",
@@ -5241,7 +5240,7 @@
     "symbol": "RNBW",
     "denominator": "USD",
     "margin": "USD",
-    "missing_since": "2026-11-30T10:57:48.345Z"
+    "end_date": "2026-11-30T10:57:48.345Z"
   },
   {
     "id": "RNDRUSD-PERP",

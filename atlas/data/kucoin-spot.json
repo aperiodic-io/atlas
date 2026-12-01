@@ -8898,6 +8898,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "GOOGLX-USDT",
+    "type": "spot",
+    "base_coin": "GOOGLX",
+    "quote_coin": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-01T10:00:00.000Z",
+    "internal_id": "spot-GOOGLX-USDT",
+    "symbol": "GOOGLX",
+    "denominator": "USDT"
+  },
+  {
     "id": "GORK-USDT",
     "type": "spot",
     "first_capture": "2025-05-05T00:00:00.000Z",
@@ -14235,6 +14246,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "MUX-USDT",
+    "type": "spot",
+    "base_coin": "MUX",
+    "quote_coin": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-01T11:00:00.000Z",
+    "internal_id": "spot-MUX-USDT",
+    "symbol": "MUX",
+    "denominator": "USDT"
+  },
+  {
     "id": "MV-USDT",
     "type": "spot",
     "first_capture": "2022-08-16T00:00:00.000Z",
@@ -17312,6 +17334,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "QQQX-USDT",
+    "type": "spot",
+    "base_coin": "QQQX",
+    "quote_coin": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-01T10:00:00.000Z",
+    "internal_id": "spot-QQQX-USDT",
+    "symbol": "QQQX",
+    "denominator": "USDT"
+  },
+  {
     "id": "QRDO-ETH",
     "type": "spot",
     "first_capture": "2022-08-16T00:00:00.000Z",
@@ -19115,6 +19148,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "SNDKX-USDT",
+    "type": "spot",
+    "base_coin": "SNDKX",
+    "quote_coin": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-01T11:00:00.000Z",
+    "internal_id": "spot-SNDKX-USDT",
+    "symbol": "SNDKX",
+    "denominator": "USDT"
+  },
+  {
     "id": "SNEK-USDT",
     "type": "spot",
     "base_coin": "SNEK",
@@ -19536,10 +19580,12 @@
     "id": "SPYX-USDT",
     "type": "spot",
     "first_capture": "2025-07-18T00:00:00.000Z",
-    "end_date": "2025-09-27T00:00:00.000Z",
     "internal_id": "spot-SPYX-USDT",
     "symbol": "SPYX",
-    "denominator": "USDT"
+    "denominator": "USDT",
+    "base_coin": "SPYX",
+    "quote_coin": "USDT",
+    "underlying": "equity"
   },
   {
     "id": "SQD-USDT",
@@ -23894,7 +23940,7 @@
     "internal_id": "spot-XMR-BTC",
     "symbol": "XMR",
     "denominator": "BTC",
-    "missing_since": "2026-11-30T11:01:26.702Z"
+    "end_date": "2026-11-30T11:01:26.702Z"
   },
   {
     "id": "XMR-ETH",
@@ -23906,7 +23952,7 @@
     "internal_id": "spot-XMR-ETH",
     "symbol": "XMR",
     "denominator": "ETH",
-    "missing_since": "2026-11-30T11:01:26.702Z"
+    "end_date": "2026-11-30T11:01:26.702Z"
   },
   {
     "id": "XMR-USDC",
@@ -23918,7 +23964,7 @@
     "internal_id": "spot-XMR-USDC",
     "symbol": "XMR",
     "denominator": "USDC",
-    "missing_since": "2026-11-30T11:01:26.702Z"
+    "end_date": "2026-11-30T11:01:26.702Z"
   },
   {
     "id": "XMR-USDT",
@@ -23930,7 +23976,7 @@
     "internal_id": "spot-XMR-USDT",
     "symbol": "XMR",
     "denominator": "USDT",
-    "missing_since": "2026-11-30T11:01:26.702Z"
+    "end_date": "2026-11-30T11:01:26.702Z"
   },
   {
     "id": "XNL-USDT",

@@ -4931,6 +4931,21 @@
     "margin": "USDT"
   },
   {
+    "id": "JEPQ-USDT",
+    "type": "perpetual",
+    "base_coin": "JEPQ",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-01T00:00:00.000Z",
+    "internal_id": "perpetual-JEPQ-USDT:USDT",
+    "symbol": "JEPQ",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "JIO-USDT",
     "type": "perpetual",
     "base_coin": "JIO",

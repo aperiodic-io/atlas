@@ -6539,6 +6539,20 @@
     "unified_id": "perpetual-NVDA-USDC:USDC"
   },
   {
+    "id": "io:NVDL",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-01T18:30:52.100Z",
+    "internal_id": "perpetual-IO:NVDL-USDC:USDC",
+    "symbol": "IO:NVDL",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC"
+  },
+  {
     "id": "io:OAI",
     "type": "perpetual",
     "internal_id": "perpetual-IO:OAI-USDC:USDC",
@@ -8530,6 +8544,20 @@
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-UNITREE-USDC:USDC"
+  },
+  {
+    "id": "para:VAR",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-01T18:30:52.100Z",
+    "internal_id": "perpetual-PARA:VAR-USDC:USDC",
+    "symbol": "PARA:VAR",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC"
   },
   {
     "id": "para:VST",
@@ -10796,6 +10824,7 @@
       "Tokenized Stock"
     ],
     "cmc_id": 42363,
+    "end_date": "2026-12-01T18:30:57.301Z",
     "base_asset_id": "OURA",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
