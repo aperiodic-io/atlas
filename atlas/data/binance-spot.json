@@ -32968,6 +32968,66 @@
     "quote_asset_id": "USDT"
   },
   {
+    "id": "montry",
+    "type": "spot",
+    "base_coin": "MON",
+    "quote_coin": "TRY",
+    "first_capture": "2026-12-02T23:45:19.059Z",
+    "internal_id": "spot-MON-TRY",
+    "symbol": "MON",
+    "denominator": "TRY",
+    "cmc_id": 30495,
+    "category": [
+      "DeFi",
+      "Layer 1",
+      "Smart Contracts"
+    ],
+    "base_asset_id": "MON",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "TRY",
+    "unified_id": "spot-MON-TRY"
+  },
+  {
+    "id": "monusdc",
+    "type": "spot",
+    "base_coin": "MON",
+    "quote_coin": "USDC",
+    "first_capture": "2026-12-02T23:45:19.059Z",
+    "internal_id": "spot-MON-USDC",
+    "symbol": "MON",
+    "denominator": "USDC",
+    "cmc_id": 30495,
+    "category": [
+      "DeFi",
+      "Layer 1",
+      "Smart Contracts"
+    ],
+    "base_asset_id": "MON",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDC",
+    "unified_id": "spot-MON-USDC"
+  },
+  {
+    "id": "monusdt",
+    "type": "spot",
+    "base_coin": "MON",
+    "quote_coin": "USDT",
+    "first_capture": "2026-12-02T23:45:19.059Z",
+    "internal_id": "spot-MON-USDT",
+    "symbol": "MON",
+    "denominator": "USDT",
+    "cmc_id": 30495,
+    "category": [
+      "DeFi",
+      "Layer 1",
+      "Smart Contracts"
+    ],
+    "base_asset_id": "MON",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-MON-USDT"
+  },
+  {
     "id": "morphobnb",
     "type": "spot",
     "internal_id": "spot-MORPHO-BNB",

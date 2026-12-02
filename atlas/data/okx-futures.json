@@ -13463,6 +13463,28 @@
     "unified_id": "future-BONK-USD:USD-20310725"
   },
   {
+    "id": "BRKB-USD_UM_XPERP-311205",
+    "type": "future",
+    "underlying": "equity",
+    "contract_size": 1.0,
+    "first_capture": "2026-12-02T09:30:00.231Z",
+    "internal_id": "future-BRKB-USD:USD-20311205",
+    "symbol": "BRKB",
+    "denominator": "USD",
+    "margin": "USD",
+    "delivery_date": "2031-12-05T00:00:00",
+    "cmc_id": 40016,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "BRKB",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USD",
+    "margin_asset_id": "USD",
+    "unified_id": "future-BRKB-USD:USD-20311205"
+  },
+  {
     "id": "BSB-USD_UM_XPERP-310718",
     "type": "future",
     "contract_size": 10.0,

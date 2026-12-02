@@ -3567,6 +3567,17 @@
     "denominator": "BTC"
   },
   {
+    "id": "BTC-RITUAL",
+    "type": "spot",
+    "base_coin": "RITUAL",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-02T23:49:27.209Z",
+    "internal_id": "spot-RITUAL-BTC",
+    "symbol": "RITUAL",
+    "denominator": "BTC"
+  },
+  {
     "id": "BTC-RLC",
     "type": "spot",
     "base_coin": "RLC",
@@ -4064,6 +4075,17 @@
     "denominator": "BTC"
   },
   {
+    "id": "BTC-SUSHI",
+    "type": "spot",
+    "base_coin": "SUSHI",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-02T23:49:27.209Z",
+    "internal_id": "spot-SUSHI-BTC",
+    "symbol": "SUSHI",
+    "denominator": "BTC"
+  },
+  {
     "id": "BTC-SWELL",
     "type": "spot",
     "base_coin": "SWELL",
@@ -4081,6 +4103,17 @@
     "end_date": "2026-03-14T00:00:00.000Z",
     "internal_id": "spot-SXP-BTC",
     "symbol": "SXP",
+    "denominator": "BTC"
+  },
+  {
+    "id": "BTC-SXT",
+    "type": "spot",
+    "base_coin": "SXT",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-02T23:49:27.209Z",
+    "internal_id": "spot-SXT-BTC",
+    "symbol": "SXT",
     "denominator": "BTC"
   },
   {
@@ -4176,6 +4209,17 @@
     "first_capture": "2026-05-18T00:00:00.000Z",
     "internal_id": "spot-TRAC-BTC",
     "symbol": "TRAC",
+    "denominator": "BTC"
+  },
+  {
+    "id": "BTC-TRB",
+    "type": "spot",
+    "base_coin": "TRB",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-02T23:49:27.209Z",
+    "internal_id": "spot-TRB-BTC",
+    "symbol": "TRB",
     "denominator": "BTC"
   },
   {
@@ -6812,6 +6856,17 @@
     "denominator": "KRW"
   },
   {
+    "id": "KRW-MEME2",
+    "type": "spot",
+    "base_coin": "MEME2",
+    "quote_coin": "KRW",
+    "underlying": "crypto",
+    "first_capture": "2026-12-02T23:49:27.209Z",
+    "internal_id": "spot-MEME2-KRW",
+    "symbol": "MEME2",
+    "denominator": "KRW"
+  },
+  {
     "id": "KRW-MET2",
     "type": "spot",
     "base_coin": "MET2",
@@ -7646,6 +7701,17 @@
     "end_date": "2023-09-27T00:00:00.000Z",
     "internal_id": "spot-RFR-KRW",
     "symbol": "RFR",
+    "denominator": "KRW"
+  },
+  {
+    "id": "KRW-RITUAL",
+    "type": "spot",
+    "base_coin": "RITUAL",
+    "quote_coin": "KRW",
+    "underlying": "crypto",
+    "first_capture": "2026-12-02T23:49:27.209Z",
+    "internal_id": "spot-RITUAL-KRW",
+    "symbol": "RITUAL",
     "denominator": "KRW"
   },
   {
@@ -10247,6 +10313,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "USDT-MEME2",
+    "type": "spot",
+    "base_coin": "MEME2",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-02T23:49:27.209Z",
+    "internal_id": "spot-MEME2-USDT",
+    "symbol": "MEME2",
+    "denominator": "USDT"
+  },
+  {
     "id": "USDT-MET2",
     "type": "spot",
     "base_coin": "MET2",
@@ -10924,6 +11001,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "USDT-RITUAL",
+    "type": "spot",
+    "base_coin": "RITUAL",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-02T23:49:27.209Z",
+    "internal_id": "spot-RITUAL-USDT",
+    "symbol": "RITUAL",
+    "denominator": "USDT"
+  },
+  {
     "id": "USDT-RLUSD",
     "type": "spot",
     "base_coin": "RLUSD",
@@ -11207,6 +11295,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "USDT-SUSHI",
+    "type": "spot",
+    "base_coin": "SUSHI",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-02T23:49:27.209Z",
+    "internal_id": "spot-SUSHI-USDT",
+    "symbol": "SUSHI",
+    "denominator": "USDT"
+  },
+  {
     "id": "USDT-SWELL",
     "type": "spot",
     "base_coin": "SWELL",
@@ -11215,6 +11314,17 @@
     "first_capture": "2024-12-05T00:00:00.000Z",
     "internal_id": "spot-SWELL-USDT",
     "symbol": "SWELL",
+    "denominator": "USDT"
+  },
+  {
+    "id": "USDT-SXT",
+    "type": "spot",
+    "base_coin": "SXT",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-02T23:49:27.209Z",
+    "internal_id": "spot-SXT-USDT",
+    "symbol": "SXT",
     "denominator": "USDT"
   },
   {
@@ -11281,6 +11391,17 @@
     "first_capture": "2026-05-18T00:00:00.000Z",
     "internal_id": "spot-TRAC-USDT",
     "symbol": "TRAC",
+    "denominator": "USDT"
+  },
+  {
+    "id": "USDT-TRB",
+    "type": "spot",
+    "base_coin": "TRB",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-02T23:49:27.209Z",
+    "internal_id": "spot-TRB-USDT",
+    "symbol": "TRB",
     "denominator": "USDT"
   },
   {

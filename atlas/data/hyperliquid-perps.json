@@ -6640,6 +6640,27 @@
     "unified_id": "perpetual-SNDK-USDC:USDC"
   },
   {
+    "id": "io:SOXL",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-02T23:45:23.570Z",
+    "internal_id": "perpetual-IO:SOXL-USDC:USDC",
+    "symbol": "IO:SOXL",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 39964,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "SOXL",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-SOXL-USDC:USDC"
+  },
+  {
     "id": "io:TCNT",
     "type": "perpetual",
     "contract_size": 1.0,

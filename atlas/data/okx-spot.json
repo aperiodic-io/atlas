@@ -32551,6 +32551,24 @@
     "quote_asset_id": "USDT"
   },
   {
+    "id": "XBRKB-USDC",
+    "type": "spot",
+    "underlying": "equity",
+    "first_capture": "2026-12-02T09:00:00.000Z",
+    "internal_id": "spot-XBRKB-USDC",
+    "symbol": "XBRKB",
+    "denominator": "USDC",
+    "cmc_id": 37020,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "BRKBX",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDC",
+    "unified_id": "spot-BRKBX-USDC"
+  },
+  {
     "id": "XBRKB-USDT",
     "type": "spot",
     "internal_id": "spot-XBRKB-USDT",
@@ -34263,6 +34281,24 @@
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "unified_id": "spot-MRVLX-USDT"
+  },
+  {
+    "id": "XMSFT-USDC",
+    "type": "spot",
+    "underlying": "equity",
+    "first_capture": "2026-12-02T09:30:00.000Z",
+    "internal_id": "spot-XMSFT-USDC",
+    "symbol": "XMSFT",
+    "denominator": "USDC",
+    "cmc_id": 37056,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "MSFTX",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDC",
+    "unified_id": "spot-MSFTX-USDC"
   },
   {
     "id": "XMSFT-USDT",

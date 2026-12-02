@@ -2438,6 +2438,22 @@
     "unified_id": "perpetual-ARX-USDT:USDT"
   },
   {
+    "id": "aseusdt",
+    "type": "perpetual",
+    "base_coin": "ASE",
+    "quote_coin": "USDT",
+    "contract_size": 1.0,
+    "margin_asset": "USDT",
+    "underlying": "unknown",
+    "first_capture": "2026-12-03T02:45:00.000Z",
+    "internal_id": "perpetual-ASE-USDT:USDT",
+    "symbol": "ASE",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT"
+  },
+  {
     "id": "asmlusdt",
     "type": "perpetual",
     "contract_size": 1.0,
@@ -9784,6 +9800,22 @@
     "unified_id": "perpetual-FORTH-USDT:USDT"
   },
   {
+    "id": "foxconnusdt",
+    "type": "perpetual",
+    "base_coin": "FOXCONN",
+    "quote_coin": "USDT",
+    "contract_size": 1.0,
+    "margin_asset": "USDT",
+    "underlying": "unknown",
+    "first_capture": "2026-12-03T02:40:00.000Z",
+    "internal_id": "perpetual-FOXCONN-USDT:USDT",
+    "symbol": "FOXCONN",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT"
+  },
+  {
     "id": "fraxusdt",
     "type": "perpetual",
     "contract_size": 1.0,
@@ -14273,6 +14305,22 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-MDT.MEDTRONIC_PLC_DERIVATIVES-USDT:USDT"
+  },
+  {
+    "id": "mediatekusdt",
+    "type": "perpetual",
+    "base_coin": "MEDIATEK",
+    "quote_coin": "USDT",
+    "contract_size": 1.0,
+    "margin_asset": "USDT",
+    "underlying": "unknown",
+    "first_capture": "2026-12-03T02:35:00.000Z",
+    "internal_id": "perpetual-MEDIATEK-USDT:USDT",
+    "symbol": "MEDIATEK",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT"
   },
   {
     "id": "megausdt",

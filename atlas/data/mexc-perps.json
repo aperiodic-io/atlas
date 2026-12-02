@@ -6878,6 +6878,21 @@
     "margin": "USDT"
   },
   {
+    "id": "FOXCONNSTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "FOXCONNSTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-02T14:47:00Z",
+    "internal_id": "perpetual-FOXCONNSTOCK-USDT:USDT",
+    "symbol": "FOXCONNSTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "FRAX_USDT",
     "type": "perpetual",
     "base_coin": "FRAX",
@@ -9144,6 +9159,21 @@
     "first_capture": "2025-01-30T01:28:27Z",
     "internal_id": "perpetual-JELLYJELLY-USDT:USDT",
     "symbol": "JELLYJELLY",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "JEMSTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "JEMSTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-02T12:12:00Z",
+    "internal_id": "perpetual-JEMSTOCK-USDT:USDT",
+    "symbol": "JEMSTOCK",
     "denominator": "USDT",
     "margin": "USDT"
   },
@@ -11772,6 +11802,21 @@
     "first_capture": "2025-07-03T08:20:00Z",
     "internal_id": "perpetual-M-USDT:USDT",
     "symbol": "M",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "NAIWA_USDT",
+    "type": "perpetual",
+    "base_coin": "NAIWA",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 10.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-02T12:00:00Z",
+    "internal_id": "perpetual-NAIWA-USDT:USDT",
+    "symbol": "NAIWA",
     "denominator": "USDT",
     "margin": "USDT"
   },
@@ -14514,8 +14559,7 @@
     "internal_id": "perpetual-RITUAL-USDT:USDT",
     "symbol": "RITUAL",
     "denominator": "USDT",
-    "margin": "USDT",
-    "end_date": "2026-11-14T08:30:42.631Z"
+    "margin": "USDT"
   },
   {
     "id": "RIVER_USDT",
