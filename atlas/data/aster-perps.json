@@ -4024,6 +4024,29 @@
     "unified_id": "perpetual-CSCO-USDT:USDT"
   },
   {
+    "id": "csopskhynix2lusdt",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "base_asset": "CSOPSKHYNIX2L",
+    "quote_asset": "USDT",
+    "margin_asset": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-03T16:35:00.000Z",
+    "internal_id": "perpetual-CSOPSKHYNIX2L-USDT:USDT",
+    "symbol": "CSOPSKHYNIX2L",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 41075,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "CSOPSKHYNIX2L",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-CSOPSKHYNIX2L-USDT:USDT"
+  },
+  {
     "id": "ctrusdt",
     "type": "perpetual",
     "contract_size": 1.0,
@@ -8580,6 +8603,30 @@
     "unified_id": "perpetual-MUU-USDT:USDT"
   },
   {
+    "id": "mvllusdt",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "base_asset": "MVLL",
+    "quote_asset": "USDT",
+    "margin_asset": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-03T16:35:00.000Z",
+    "internal_id": "perpetual-MVLL-USDT:USDT",
+    "symbol": "MVLL",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 40559,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "MVLL",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-MVLL-USDT:USDT"
+  },
+  {
     "id": "myxusdt",
     "type": "perpetual",
     "contract_size": 1.0,
@@ -11751,6 +11798,30 @@
     "unified_id": "perpetual-SOXL-USDT:USDT"
   },
   {
+    "id": "soxsusdt",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "base_asset": "SOXS",
+    "quote_asset": "USDT",
+    "margin_asset": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-03T16:35:00.000Z",
+    "internal_id": "perpetual-SOXS-USDT:USDT",
+    "symbol": "SOXS",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 40862,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "SOXS",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-SOXS-USDT:USDT"
+  },
+  {
     "id": "spaceusdt",
     "type": "perpetual",
     "contract_size": 1.0,
@@ -11934,6 +12005,30 @@
     "quote_asset_id": "USD1",
     "margin_asset_id": "USD1",
     "unified_id": "perpetual-SQQQ-USD1:USD1"
+  },
+  {
+    "id": "sqqqusdt",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "base_asset": "SQQQ",
+    "quote_asset": "USDT",
+    "margin_asset": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-03T14:30:00.000Z",
+    "internal_id": "perpetual-SQQQ-USDT:USDT",
+    "symbol": "SQQQ",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 40561,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "SQQQ",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-SQQQ-USDT:USDT"
   },
   {
     "id": "stableusdt",
@@ -14552,6 +14647,30 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-ZHIPU-USDT:USDT"
+  },
+  {
+    "id": "zhongjiusdt",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "base_asset": "ZHONGJI",
+    "quote_asset": "USDT",
+    "margin_asset": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-03T16:35:00.000Z",
+    "internal_id": "perpetual-ZHONGJI-USDT:USDT",
+    "symbol": "ZHONGJI",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 41778,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "ZHONGJI",
+    "base_asset_match": "cross_venue_consensus",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-ZHONGJI-USDT:USDT"
   },
   {
     "id": "zilusdt",

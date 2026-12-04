@@ -676,6 +676,22 @@
     "quote_asset_id": "USDC"
   },
   {
+    "id": "DIAM/USDC",
+    "type": "spot",
+    "first_capture": "2026-12-04T02:48:12.051Z",
+    "internal_id": "spot-DIAM-USDC",
+    "symbol": "DIAM",
+    "denominator": "USDC",
+    "cmc_id": 35728,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "DIAM",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDC",
+    "unified_id": "spot-DIAM-USDC"
+  },
+  {
     "id": "DIME/USDC",
     "type": "spot",
     "internal_id": "spot-DIME-USDC",

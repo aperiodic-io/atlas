@@ -5911,6 +5911,21 @@
     "margin": "USDT"
   },
   {
+    "id": "MEDIATEK-USDT",
+    "type": "perpetual",
+    "base_coin": "MEDIATEK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-03T00:00:00.000Z",
+    "internal_id": "perpetual-MEDIATEK-USDT:USDT",
+    "symbol": "MEDIATEK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "MEGA-USDT",
     "type": "perpetual",
     "first_capture": "2026-04-30T00:00:00.000Z",
@@ -6790,6 +6805,21 @@
     "first_capture": "2026-11-02T00:00:00.000Z",
     "internal_id": "perpetual-NU-USDT:USDT",
     "symbol": "NU",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "NVD-USDT",
+    "type": "perpetual",
+    "base_coin": "NVD",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-03T00:00:00.000Z",
+    "internal_id": "perpetual-NVD-USDT:USDT",
+    "symbol": "NVD",
     "denominator": "USDT",
     "margin": "USDT"
   },

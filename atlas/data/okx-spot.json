@@ -33728,6 +33728,24 @@
     "unified_id": "spot-IWMX-USDT"
   },
   {
+    "id": "XJNJ-USDC",
+    "type": "spot",
+    "underlying": "equity",
+    "first_capture": "2026-12-03T10:00:00.000Z",
+    "internal_id": "spot-XJNJ-USDC",
+    "symbol": "XJNJ",
+    "denominator": "USDC",
+    "cmc_id": 37030,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "JNJX",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDC",
+    "unified_id": "spot-JNJX-USDC"
+  },
+  {
     "id": "XJNJ-USDT",
     "type": "spot",
     "internal_id": "spot-XJNJ-USDT",
@@ -33846,6 +33864,24 @@
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "unified_id": "spot-LITEX-USDT"
+  },
+  {
+    "id": "XLLY-USDC",
+    "type": "spot",
+    "underlying": "equity",
+    "first_capture": "2026-12-03T09:30:00.000Z",
+    "internal_id": "spot-XLLY-USDC",
+    "symbol": "XLLY",
+    "denominator": "USDC",
+    "cmc_id": 37038,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "LLYX",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDC",
+    "unified_id": "spot-LLYX-USDC"
   },
   {
     "id": "XLLY-USDT",
@@ -36009,6 +36045,24 @@
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "unified_id": "spot-TSLLX-USDT"
+  },
+  {
+    "id": "XTSM-USDC",
+    "type": "spot",
+    "underlying": "equity",
+    "first_capture": "2026-12-03T09:00:00.000Z",
+    "internal_id": "spot-XTSM-USDC",
+    "symbol": "XTSM",
+    "denominator": "USDC",
+    "cmc_id": 40083,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "TSMX",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDC",
+    "unified_id": "spot-TSMX-USDC"
   },
   {
     "id": "XTSM-USDT",

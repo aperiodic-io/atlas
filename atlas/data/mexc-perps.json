@@ -1468,6 +1468,21 @@
     "end_date": "2026-10-20T07:03:19.706Z"
   },
   {
+    "id": "ARGXSTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "ARGXSTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.0001,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-03T14:50:00Z",
+    "internal_id": "perpetual-ARGXSTOCK-USDT:USDT",
+    "symbol": "ARGXSTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "ARIA_USDT",
     "type": "perpetual",
     "base_coin": "ARIA",
@@ -9979,6 +9994,21 @@
     "margin": "USDT"
   },
   {
+    "id": "LAESSTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "LAESSTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-03T11:24:00Z",
+    "internal_id": "perpetual-LAESSTOCK-USDT:USDT",
+    "symbol": "LAESSTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "LARGANSTOCK_USDT",
     "type": "perpetual",
     "base_coin": "LARGANSTOCK",
@@ -11548,6 +11578,21 @@
     "denominator": "USDT",
     "margin": "USDT",
     "end_date": "2026-11-13T09:01:09.146Z"
+  },
+  {
+    "id": "MSISTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "MSISTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.0001,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-03T14:50:00Z",
+    "internal_id": "perpetual-MSISTOCK-USDT:USDT",
+    "symbol": "MSISTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
   },
   {
     "id": "MSSTOCK_USDT",
@@ -14135,8 +14180,7 @@
     "internal_id": "perpetual-QBTSSTOCK-USDT:USDT",
     "symbol": "QBTSSTOCK",
     "denominator": "USDT",
-    "margin": "USDT",
-    "end_date": "2026-11-13T09:01:09.146Z"
+    "margin": "USDT"
   },
   {
     "id": "QCOMSTOCK_USDT",
@@ -16037,6 +16081,21 @@
     "first_capture": "2025-05-28T12:10:00Z",
     "internal_id": "perpetual-SOPH-USDT:USDT",
     "symbol": "SOPH",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "SOSTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "SOSTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.001,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-03T14:51:00Z",
+    "internal_id": "perpetual-SOSTOCK-USDT:USDT",
+    "symbol": "SOSTOCK",
     "denominator": "USDT",
     "margin": "USDT"
   },

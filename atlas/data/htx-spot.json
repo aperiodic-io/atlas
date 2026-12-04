@@ -10436,6 +10436,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "kmnousdt",
+    "type": "spot",
+    "base_coin": "KMNO",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-03T10:00:00.000Z",
+    "internal_id": "spot-KMNO-USDT",
+    "symbol": "KMNO",
+    "denominator": "USDT"
+  },
+  {
     "id": "kncbtc",
     "type": "spot",
     "base_coin": "KNC",

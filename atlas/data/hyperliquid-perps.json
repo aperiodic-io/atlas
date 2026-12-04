@@ -6543,14 +6543,21 @@
     "type": "perpetual",
     "contract_size": 1.0,
     "margin_asset": "USDC",
-    "underlying": "unknown",
+    "underlying": "equity",
     "first_capture": "2026-12-01T18:30:52.100Z",
     "internal_id": "perpetual-IO:NVDL-USDC:USDC",
     "symbol": "IO:NVDL",
     "denominator": "USDC",
     "margin": "USDC",
+    "cmc_id": 41947,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "NVDL",
+    "base_asset_match": "venue_reference",
     "quote_asset_id": "USDC",
-    "margin_asset_id": "USDC"
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-NVDL-USDC:USDC"
   },
   {
     "id": "io:OAI",
@@ -11005,6 +11012,20 @@
     "unified_id": "perpetual-QNTX-USDC:USDC"
   },
   {
+    "id": "xyz:RBLX",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-04T02:48:13.245Z",
+    "internal_id": "perpetual-XYZ:RBLX-USDC:USDC",
+    "symbol": "XYZ:RBLX",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC"
+  },
+  {
     "id": "xyz:RDDT",
     "type": "perpetual",
     "internal_id": "perpetual-XYZ:RDDT-USDC:USDC",
@@ -11201,6 +11222,20 @@
     "unified_id": "perpetual-SKHY-USDC:USDC"
   },
   {
+    "id": "xyz:SMCI",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-04T02:48:13.245Z",
+    "internal_id": "perpetual-XYZ:SMCI-USDC:USDC",
+    "symbol": "XYZ:SMCI",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC"
+  },
+  {
     "id": "xyz:SMH",
     "type": "perpetual",
     "internal_id": "perpetual-XYZ:SMH-USDC:USDC",
@@ -11279,6 +11314,20 @@
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-SNDK-USDC:USDC"
+  },
+  {
+    "id": "xyz:SNOW",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-04T02:48:13.245Z",
+    "internal_id": "perpetual-XYZ:SNOW-USDC:USDC",
+    "symbol": "XYZ:SNOW",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC"
   },
   {
     "id": "xyz:SNXX",
@@ -11761,6 +11810,20 @@
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-WHEAT-USDC:USDC"
+  },
+  {
+    "id": "xyz:WULF",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-04T02:48:13.245Z",
+    "internal_id": "perpetual-XYZ:WULF-USDC:USDC",
+    "symbol": "XYZ:WULF",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC"
   },
   {
     "id": "xyz:XBI",

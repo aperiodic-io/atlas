@@ -17150,6 +17150,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "PWT-USDT",
+    "type": "spot",
+    "base_coin": "PWT",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-03T09:00:00.000Z",
+    "internal_id": "spot-PWT-USDT",
+    "symbol": "PWT",
+    "denominator": "USDT"
+  },
+  {
     "id": "PYBOBO-USDT",
     "type": "spot",
     "base_coin": "PYBOBO",
