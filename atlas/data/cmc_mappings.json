@@ -21352,6 +21352,54 @@
       "cmc_id": null,
       "evidence": {
         "candidates": [],
+        "catalogue_issue": "",
+        "catalogue_trustworthy": true,
+        "confidence": "high",
+        "exchange_price": {
+          "base_units_per_contract": 1.0,
+          "instrument_id": "@1197",
+          "observed_at": "2026-11-29T12:19:15.186052Z",
+          "price": 63.2,
+          "quote_currency": "USDC",
+          "venue": "hyperliquid-spot"
+        },
+        "exchange_symbol": "CIGAR",
+        "hyperliquid_assets": [
+          {
+            "cmc_contract_checks": {},
+            "cmc_contract_matches": [],
+            "cmc_quote_source": "https://api.coinmarketcap.com/data-api/v3/cryptocurrency/detail",
+            "deployerTradingFeeShare": "1.0",
+            "evmContract": null,
+            "fullName": "Cigar",
+            "index": 1342,
+            "isCanonical": false,
+            "name": "CIGAR",
+            "pair": "@1197",
+            "quote": "USDC",
+            "szDecimals": 0,
+            "tokenId": "0x36c68389ad2a3d636071c0563e0db0bc",
+            "weiDecimals": 8
+          }
+        ],
+        "price_probe_status": "no_ticker_candidate",
+        "rationale": "CoinMarketCap lists no asset with this ticker."
+      },
+      "instrument": {
+        "exchange": "hyperliquid-spot",
+        "first_capture": "2026-11-29T09:46:32.957000Z",
+        "original_id": "CIGAR/USDC"
+      },
+      "method": "no_ticker_candidate",
+      "recorded_at": "2026-11-29T12:19:12.206022Z",
+      "slug": "",
+      "status": "unmapped",
+      "symbol": "CIGAR"
+    },
+    {
+      "cmc_id": null,
+      "evidence": {
+        "candidates": [],
         "catalogue_issue": "tolerated 1 unreadable of 8124 rows (1 duplicated, total moved by 1 mid-fetch): 0.0123%, within 0.500%",
         "catalogue_trustworthy": true,
         "confidence": "high",
