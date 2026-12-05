@@ -38,6 +38,49 @@
       "symbol": "LUNA"
     },
     {
+      "cmc_id": 39920,
+      "evidence": {
+        "candidates": [
+          {
+            "cmc_id": 39920,
+            "date_added": "2026-04-30T02:34:23Z",
+            "identity_match": null,
+            "is_active": true,
+            "last_updated": "2026-12-03T02:50:18.178000Z",
+            "name": "Asentum",
+            "price_issue": "",
+            "price_usd": 0.000683052341381863,
+            "relative_price_difference": 0.9999621996490656,
+            "slug": "asentum"
+          }
+        ],
+        "catalogue_issue": "tolerated 6 unreadable of 7767 rows (6 duplicated): 0.0772%, within 0.500%",
+        "catalogue_trustworthy": true,
+        "confidence": "low",
+        "exchange_price": {
+          "base_units_per_contract": 1.0,
+          "instrument_id": "ASEUSDT",
+          "observed_at": "2026-12-03T02:50:38.001000Z",
+          "price": 18.07,
+          "quote_currency": "USDT",
+          "venue": "binance-futures"
+        },
+        "exchange_symbol": "ASE",
+        "price_probe_status": "price_mismatch",
+        "rationale": "The exchange ticker ASE exactly matches the candidate symbol ASE for Asentum, but the significant price discrepancy and lack of additional identity evidence limit confidence. Price evidence disagrees by 100.00%. Holding for review because only the ticker and price agree, which cannot establish identity."
+      },
+      "instrument": {
+        "exchange": "binance-futures",
+        "first_capture": "2026-12-03T02:45:00Z",
+        "original_id": "aseusdt"
+      },
+      "method": "llm_adjudicated",
+      "recorded_at": "2026-12-03T02:50:44.563325Z",
+      "slug": "asentum",
+      "status": "uncertain",
+      "symbol": "ASE"
+    },
+    {
       "cmc_id": 42253,
       "evidence": {
         "candidates": [
@@ -165,6 +208,36 @@
       "slug": "dos-network",
       "status": "uncertain",
       "symbol": "DOS"
+    },
+    {
+      "cmc_id": null,
+      "evidence": {
+        "candidates": [],
+        "catalogue_issue": "tolerated 6 unreadable of 7767 rows (6 duplicated): 0.0772%, within 0.500%",
+        "catalogue_trustworthy": true,
+        "confidence": "high",
+        "exchange_price": {
+          "base_units_per_contract": 1.0,
+          "instrument_id": "FOXCONNUSDT",
+          "observed_at": "2026-12-03T02:50:26.026000Z",
+          "price": 6.882,
+          "quote_currency": "USDT",
+          "venue": "binance-futures"
+        },
+        "exchange_symbol": "FOXCONN",
+        "price_probe_status": "no_ticker_candidate",
+        "rationale": "CoinMarketCap lists no asset with this ticker."
+      },
+      "instrument": {
+        "exchange": "binance-futures",
+        "first_capture": "2026-12-03T02:40:00Z",
+        "original_id": "foxconnusdt"
+      },
+      "method": "no_ticker_candidate",
+      "recorded_at": "2026-12-03T02:50:44.563325Z",
+      "slug": "",
+      "status": "unmapped",
+      "symbol": "FOXCONN"
     },
     {
       "cmc_id": 40814,
@@ -320,6 +393,36 @@
       "slug": "marscoin-meme-bsc",
       "status": "approved",
       "symbol": "MARSCOIN"
+    },
+    {
+      "cmc_id": null,
+      "evidence": {
+        "candidates": [],
+        "catalogue_issue": "tolerated 6 unreadable of 7767 rows (6 duplicated): 0.0772%, within 0.500%",
+        "catalogue_trustworthy": true,
+        "confidence": "high",
+        "exchange_price": {
+          "base_units_per_contract": 1.0,
+          "instrument_id": "MEDIATEKUSDT",
+          "observed_at": "2026-12-03T02:50:34.936000Z",
+          "price": 122.6,
+          "quote_currency": "USDT",
+          "venue": "binance-futures"
+        },
+        "exchange_symbol": "MEDIATEK",
+        "price_probe_status": "no_ticker_candidate",
+        "rationale": "CoinMarketCap lists no asset with this ticker."
+      },
+      "instrument": {
+        "exchange": "binance-futures",
+        "first_capture": "2026-12-03T02:35:00Z",
+        "original_id": "mediatekusdt"
+      },
+      "method": "no_ticker_candidate",
+      "recorded_at": "2026-12-03T02:50:44.563325Z",
+      "slug": "",
+      "status": "unmapped",
+      "symbol": "MEDIATEK"
     },
     {
       "cmc_id": 40938,
