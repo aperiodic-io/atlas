@@ -19843,6 +19843,53 @@
       "cmc_id": null,
       "evidence": {
         "candidates": [],
+        "catalogue_issue": "tolerated 2 unreadable of 7763 rows (2 duplicated): 0.0258%, within 0.500%",
+        "catalogue_trustworthy": true,
+        "confidence": "high",
+        "exchange_price": {
+          "base_units_per_contract": 1.0,
+          "instrument_id": "@1199",
+          "observed_at": "2026-12-05T12:23:10.369980Z",
+          "price": 5.0,
+          "quote_currency": "USDC",
+          "venue": "hyperliquid-spot"
+        },
+        "exchange_symbol": "BACKKK",
+        "hyperliquid_assets": [
+          {
+            "cmc_contract_checks": {},
+            "cmc_contract_matches": [],
+            "deployerTradingFeeShare": "1.0",
+            "evmContract": null,
+            "fullName": null,
+            "index": 1344,
+            "isCanonical": false,
+            "name": "BACKKK",
+            "pair": "@1199",
+            "quote": "USDC",
+            "szDecimals": 2,
+            "tokenId": "0x1ed0d4f4d3ddde3c8da891478c6cb11b",
+            "weiDecimals": 8
+          }
+        ],
+        "price_probe_status": "no_ticker_candidate",
+        "rationale": "CoinMarketCap lists no asset with this ticker."
+      },
+      "instrument": {
+        "exchange": "hyperliquid-spot",
+        "first_capture": "2026-12-05T10:05:44.342000Z",
+        "original_id": "BACKKK/USDC"
+      },
+      "method": "no_ticker_candidate",
+      "recorded_at": "2026-12-05T12:23:06.875273Z",
+      "slug": "",
+      "status": "unmapped",
+      "symbol": "BACKKK"
+    },
+    {
+      "cmc_id": null,
+      "evidence": {
+        "candidates": [],
         "catalogue_issue": "tolerated 1 unreadable of 8124 rows (1 duplicated, total moved by 1 mid-fetch): 0.0123%, within 0.500%",
         "catalogue_trustworthy": true,
         "confidence": "high",
