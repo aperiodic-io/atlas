@@ -1050,7 +1050,8 @@
     "internal_id": "perpetual-AVNT-USDT:USDT",
     "symbol": "AVNT",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "end_date": "2026-12-04T08:00:00.000Z"
   },
   {
     "id": "AXIS-USDT",
@@ -1450,6 +1451,21 @@
     "end_date": "2026-04-28T00:00:00.000Z",
     "internal_id": "perpetual-BIGTIME-USDT:USDT",
     "symbol": "BIGTIME",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "BILI-USDT",
+    "type": "perpetual",
+    "base_coin": "BILI",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-04T00:00:00.000Z",
+    "internal_id": "perpetual-BILI-USDT:USDT",
+    "symbol": "BILI",
     "denominator": "USDT",
     "margin": "USDT"
   },
@@ -2930,7 +2946,8 @@
     "internal_id": "perpetual-DNA-USDT:USDT",
     "symbol": "DNA",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "end_date": "2026-12-04T08:00:00.000Z"
   },
   {
     "id": "DOGE-USDT",
@@ -4627,6 +4644,21 @@
     "first_capture": "2026-11-19T00:00:00.000Z",
     "internal_id": "perpetual-IGV-USDT:USDT",
     "symbol": "IGV",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "ILMN-USDT",
+    "type": "perpetual",
+    "base_coin": "ILMN",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-04T00:00:00.000Z",
+    "internal_id": "perpetual-ILMN-USDT:USDT",
+    "symbol": "ILMN",
     "denominator": "USDT",
     "margin": "USDT"
   },
@@ -7091,7 +7123,8 @@
     "internal_id": "perpetual-ONG-USDT:USDT",
     "symbol": "ONG",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "end_date": "2026-12-04T08:00:00.000Z"
   },
   {
     "id": "ONT-USDT",
@@ -9255,7 +9288,8 @@
     "internal_id": "perpetual-STRK-USDT:USDT",
     "symbol": "STRK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "end_date": "2026-12-04T08:00:00.000Z"
   },
   {
     "id": "STX-USDT",
@@ -11125,6 +11159,21 @@
     "end_date": "2025-08-02T00:00:00.000Z",
     "internal_id": "perpetual-YGG-USDT:USDT",
     "symbol": "YGG",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "YINN-USDT",
+    "type": "perpetual",
+    "base_coin": "YINN",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-04T00:00:00.000Z",
+    "internal_id": "perpetual-YINN-USDT:USDT",
+    "symbol": "YINN",
     "denominator": "USDT",
     "margin": "USDT"
   },

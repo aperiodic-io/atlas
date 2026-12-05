@@ -967,12 +967,12 @@
       "DeFi",
       "Tokenized Stock"
     ],
-    "cmc_id": 39496,
-    "base_asset_id": "ANTHROPIC",
+    "cmc_id": 42868,
+    "base_asset_id": "ANT.EQUITY",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
-    "unified_id": "perpetual-ANTHROPIC-USDT:USDT"
+    "unified_id": "perpetual-ANT.EQUITY-USDT:USDT"
   },
   {
     "id": "APE-USDT-SWAP",
@@ -2115,6 +2115,26 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-BIO-USDT:USDT"
+  },
+  {
+    "id": "BITO-USDT-SWAP",
+    "type": "perpetual",
+    "underlying": "equity",
+    "contract_size": 1.0,
+    "first_capture": "2026-12-04T09:45:00.000Z",
+    "internal_id": "perpetual-BITO-USDT:USDT",
+    "symbol": "BITO",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 40913,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "BITO",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-BITO-USDT:USDT"
   },
   {
     "id": "BLEND-USDT-SWAP",
@@ -6197,6 +6217,24 @@
     "unified_id": "perpetual-005380-USDT:USDT"
   },
   {
+    "id": "IBIT-USDT-SWAP",
+    "type": "perpetual",
+    "underlying": "equity",
+    "contract_size": 1.0,
+    "first_capture": "2026-12-04T09:30:00.000Z",
+    "internal_id": "perpetual-IBIT-USDT:USDT",
+    "symbol": "IBIT",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 42879,
+    "category": [],
+    "base_asset_id": "IBIT",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-IBIT-USDT:USDT"
+  },
+  {
     "id": "IBKR-USDT-SWAP",
     "type": "perpetual",
     "underlying": "equity",
@@ -9729,7 +9767,7 @@
     ],
     "cmc_id": 39485,
     "base_asset_id": "OPENAI",
-    "base_asset_match": "cmc_market_pair",
+    "base_asset_match": "cross_venue_consensus",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-OPENAI-USDT:USDT"
@@ -12227,6 +12265,7 @@
     "first_capture": "2025-05-28T00:00:00.000Z",
     "category": [],
     "cmc_id": 32087,
+    "missing_since": "2026-12-05T10:05:50.600Z",
     "base_asset_id": "SOPH",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",

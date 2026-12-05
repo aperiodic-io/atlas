@@ -32925,6 +32925,24 @@
     "quote_asset_id": "USDT"
   },
   {
+    "id": "XCSCO-USDC",
+    "type": "spot",
+    "underlying": "equity",
+    "first_capture": "2026-12-04T10:30:00.000Z",
+    "internal_id": "spot-XCSCO-USDC",
+    "symbol": "XCSCO",
+    "denominator": "USDC",
+    "cmc_id": 37032,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "CSCOX",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDC",
+    "unified_id": "spot-CSCOX-USDC"
+  },
+  {
     "id": "XCSCO-USDT",
     "type": "spot",
     "internal_id": "spot-XCSCO-USDT",
@@ -33792,6 +33810,24 @@
     "unified_id": "spot-KLACX-USDT"
   },
   {
+    "id": "XKO-USDC",
+    "type": "spot",
+    "underlying": "equity",
+    "first_capture": "2026-12-04T09:30:00.000Z",
+    "internal_id": "spot-XKO-USDC",
+    "symbol": "XKO",
+    "denominator": "USDC",
+    "cmc_id": 37033,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "KOX",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDC",
+    "unified_id": "spot-KOX-USDC"
+  },
+  {
     "id": "XKO-USDT",
     "type": "spot",
     "internal_id": "spot-XKO-USDT",
@@ -33799,7 +33835,15 @@
     "denominator": "USDT",
     "underlying": "equity",
     "first_capture": "2026-08-19T00:00:00.000Z",
-    "quote_asset_id": "USDT"
+    "cmc_id": 37033,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "KOX",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-KOX-USDT"
   },
   {
     "id": "XKORU-USDT",
@@ -34967,6 +35011,24 @@
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "unified_id": "spot-XPL-USDT"
+  },
+  {
+    "id": "XPLTR-USDC",
+    "type": "spot",
+    "underlying": "equity",
+    "first_capture": "2026-12-04T10:00:00.000Z",
+    "internal_id": "spot-XPLTR-USDC",
+    "symbol": "XPLTR",
+    "denominator": "USDC",
+    "cmc_id": 37062,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "PLTRX",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDC",
+    "unified_id": "spot-PLTRX-USDC"
   },
   {
     "id": "XPLTR-USDT",

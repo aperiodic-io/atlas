@@ -1287,6 +1287,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "ATH_USDT",
+    "type": "spot",
+    "base_coin": "ATH",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-04T08:00:00.000Z",
+    "internal_id": "spot-ATH-USDT",
+    "symbol": "ATH",
+    "denominator": "USDT"
+  },
+  {
     "id": "ATLAS_USDT",
     "type": "spot",
     "base_coin": "ATLAS",
@@ -26356,6 +26367,17 @@
     "end_date": "2025-10-24T00:00:00.000Z",
     "internal_id": "spot-ZACK-USDT",
     "symbol": "ZACK",
+    "denominator": "USDT"
+  },
+  {
+    "id": "ZAMA_USDT",
+    "type": "spot",
+    "base_coin": "ZAMA",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-04T07:30:00.000Z",
+    "internal_id": "spot-ZAMA-USDT",
+    "symbol": "ZAMA",
     "denominator": "USDT"
   },
   {

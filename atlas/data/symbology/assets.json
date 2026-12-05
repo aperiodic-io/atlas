@@ -2551,6 +2551,9 @@
     "DeFi",
     "Tokenized Stock"
    ],
+   "aliases": [
+    "ANTHROPIC"
+   ],
    "status": "active",
    "cmc_date_added": "2026-05-07T08:17:11Z",
    "minted_at": "2026-10-30"
@@ -3254,6 +3257,21 @@
    "status": "active",
    "cmc_date_added": "2026-05-08T09:22:30Z",
    "minted_at": "2026-10-14"
+  },
+  {
+   "asset_id": "ASE",
+   "ticker": "ASE",
+   "name": "ASE Technology Holding Co Ltd (Derivatives)",
+   "asset_class": "equity",
+   "cmc_id": 42986,
+   "cmc_slug": "ase-technology-holding-co-ltd-derivatives",
+   "categories": [
+    "DeFi",
+    "Tokenized Stock"
+   ],
+   "status": "active",
+   "cmc_date_added": "2026-12-04T13:00:50Z",
+   "minted_at": "2026-12-05"
   },
   {
    "asset_id": "ASK",
@@ -12160,6 +12178,21 @@
    "minted_at": "2026-10-14"
   },
   {
+   "asset_id": "FOXCONN",
+   "ticker": "FOXCONN",
+   "name": "Hon Hai Precision Industry Co Ltd (Derivatives)",
+   "asset_class": "equity",
+   "cmc_id": 42985,
+   "cmc_slug": "hon-hai-precision-industry-co-ltd-derivatives",
+   "categories": [
+    "DeFi",
+    "Tokenized Stock"
+   ],
+   "status": "active",
+   "cmc_date_added": "2026-12-04T12:39:59Z",
+   "minted_at": "2026-12-05"
+  },
+  {
    "asset_id": "FOXSY",
    "ticker": "FOXSY",
    "name": "Foxsy AI",
@@ -17390,6 +17423,9 @@
     "DeFi",
     "Tokenized Stock"
    ],
+   "aliases": [
+    "XKO"
+   ],
    "status": "active",
    "cmc_date_added": "2025-07-01T15:48:32Z",
    "minted_at": "2026-10-14"
@@ -19696,9 +19732,16 @@
   {
    "asset_id": "MEDIATEK",
    "ticker": "MEDIATEK",
-   "name": "MEDIATEK",
+   "name": "MediaTek Inc (Derivatives)",
    "asset_class": "equity",
+   "cmc_id": 42984,
+   "cmc_slug": "mediatek-inc-derivatives",
+   "categories": [
+    "DeFi",
+    "Tokenized Stock"
+   ],
    "status": "active",
+   "cmc_date_added": "2026-12-04T12:40:51Z",
    "minted_at": "2026-10-28"
   },
   {
@@ -36516,6 +36559,21 @@
    "asset_class": "commodity",
    "status": "active",
    "minted_at": "2026-10-19"
+  },
+  {
+   "asset_id": "WULF",
+   "ticker": "WULF",
+   "name": "Terawulf (Derivatives)",
+   "asset_class": "equity",
+   "cmc_id": 42994,
+   "cmc_slug": "terawulf-derivatives",
+   "categories": [
+    "DeFi",
+    "Tokenized Stock"
+   ],
+   "status": "untracked",
+   "cmc_date_added": "2026-01-08T15:44:18Z",
+   "minted_at": "2026-12-05"
   },
   {
    "asset_id": "WUXIAPPTEC",

@@ -1502,6 +1502,17 @@
     "denominator": "BTC"
   },
   {
+    "id": "BTC-FDUSD",
+    "type": "spot",
+    "base_coin": "FDUSD",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-05T10:09:49.498Z",
+    "internal_id": "spot-FDUSD-BTC",
+    "symbol": "FDUSD",
+    "denominator": "BTC"
+  },
+  {
     "id": "BTC-FIL",
     "type": "spot",
     "base_coin": "FIL",
@@ -3048,6 +3059,17 @@
     "denominator": "BTC"
   },
   {
+    "id": "BTC-OUSD",
+    "type": "spot",
+    "base_coin": "OUSD",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-05T10:09:49.498Z",
+    "internal_id": "spot-OUSD-BTC",
+    "symbol": "OUSD",
+    "denominator": "BTC"
+  },
+  {
     "id": "BTC-OXT",
     "type": "spot",
     "first_capture": "2021-03-03T00:00:00.000Z",
@@ -3950,6 +3972,17 @@
     "end_date": "2024-03-13T00:00:00.000Z",
     "internal_id": "spot-SSX-BTC",
     "symbol": "SSX",
+    "denominator": "BTC"
+  },
+  {
+    "id": "BTC-STABLE",
+    "type": "spot",
+    "base_coin": "STABLE",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-05T10:09:49.498Z",
+    "internal_id": "spot-STABLE-BTC",
+    "symbol": "STABLE",
     "denominator": "BTC"
   },
   {
@@ -8021,6 +8054,17 @@
     "denominator": "KRW"
   },
   {
+    "id": "KRW-STABLE",
+    "type": "spot",
+    "base_coin": "STABLE",
+    "quote_coin": "KRW",
+    "underlying": "crypto",
+    "first_capture": "2026-12-05T10:09:49.498Z",
+    "internal_id": "spot-STABLE-KRW",
+    "symbol": "STABLE",
+    "denominator": "KRW"
+  },
+  {
     "id": "KRW-STEEM",
     "type": "spot",
     "base_coin": "STEEM",
@@ -9762,6 +9806,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "USDT-FDUSD",
+    "type": "spot",
+    "base_coin": "FDUSD",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-05T10:09:49.498Z",
+    "internal_id": "spot-FDUSD-USDT",
+    "symbol": "FDUSD",
+    "denominator": "USDT"
+  },
+  {
     "id": "USDT-FF",
     "type": "spot",
     "base_coin": "FF",
@@ -10710,6 +10765,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "USDT-OUSD",
+    "type": "spot",
+    "base_coin": "OUSD",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-05T10:09:49.498Z",
+    "internal_id": "spot-OUSD-USDT",
+    "symbol": "OUSD",
+    "denominator": "USDT"
+  },
+  {
     "id": "USDT-OXT",
     "type": "spot",
     "first_capture": "2024-11-13T00:00:00.000Z",
@@ -11259,6 +11325,17 @@
     "first_capture": "2026-06-16T00:00:00.000Z",
     "internal_id": "spot-SPX-USDT",
     "symbol": "SPX",
+    "denominator": "USDT"
+  },
+  {
+    "id": "USDT-STABLE",
+    "type": "spot",
+    "base_coin": "STABLE",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-05T10:09:49.498Z",
+    "internal_id": "spot-STABLE-USDT",
+    "symbol": "STABLE",
     "denominator": "USDT"
   },
   {

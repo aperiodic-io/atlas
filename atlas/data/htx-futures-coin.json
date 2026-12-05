@@ -115,7 +115,8 @@
     "internal_id": "future-BTC-USD:BTC-20261204",
     "symbol": "BTC",
     "denominator": "USD",
-    "margin": "BTC"
+    "margin": "BTC",
+    "end_date": "2026-12-04T08:00:00.000Z"
   },
   {
     "id": "BTC261211",
@@ -129,6 +130,22 @@
     "delivery_date": "2026-12-11T08:00:00+00:00",
     "first_capture": "2026-11-27T00:00:00.000Z",
     "internal_id": "future-BTC-USD:BTC-20261211",
+    "symbol": "BTC",
+    "denominator": "USD",
+    "margin": "BTC"
+  },
+  {
+    "id": "BTC261218",
+    "type": "future",
+    "base_coin": "BTC",
+    "quote_coin": "USD",
+    "margin_asset": "BTC",
+    "contract_size": 100.0,
+    "quantity_unit": "quote",
+    "underlying": "crypto",
+    "delivery_date": "2026-12-18T08:00:00+00:00",
+    "first_capture": "2026-12-04T00:00:00.000Z",
+    "internal_id": "future-BTC-USD:BTC-20261218",
     "symbol": "BTC",
     "denominator": "USD",
     "margin": "BTC"
@@ -265,7 +282,8 @@
     "internal_id": "future-ETH-USD:ETH-20261204",
     "symbol": "ETH",
     "denominator": "USD",
-    "margin": "ETH"
+    "margin": "ETH",
+    "end_date": "2026-12-04T08:00:00.000Z"
   },
   {
     "id": "ETH261211",
@@ -279,6 +297,22 @@
     "delivery_date": "2026-12-11T08:00:00+00:00",
     "first_capture": "2026-11-27T00:00:00.000Z",
     "internal_id": "future-ETH-USD:ETH-20261211",
+    "symbol": "ETH",
+    "denominator": "USD",
+    "margin": "ETH"
+  },
+  {
+    "id": "ETH261218",
+    "type": "future",
+    "base_coin": "ETH",
+    "quote_coin": "USD",
+    "margin_asset": "ETH",
+    "contract_size": 10.0,
+    "quantity_unit": "quote",
+    "underlying": "crypto",
+    "delivery_date": "2026-12-18T08:00:00+00:00",
+    "first_capture": "2026-12-04T00:00:00.000Z",
+    "internal_id": "future-ETH-USD:ETH-20261218",
     "symbol": "ETH",
     "denominator": "USD",
     "margin": "ETH"
@@ -415,7 +449,8 @@
     "internal_id": "future-TRX-USD:TRX-20261204",
     "symbol": "TRX",
     "denominator": "USD",
-    "margin": "TRX"
+    "margin": "TRX",
+    "end_date": "2026-12-04T08:00:00.000Z"
   },
   {
     "id": "TRX261211",
@@ -429,6 +464,22 @@
     "delivery_date": "2026-12-11T08:00:00+00:00",
     "first_capture": "2026-11-27T00:00:00.000Z",
     "internal_id": "future-TRX-USD:TRX-20261211",
+    "symbol": "TRX",
+    "denominator": "USD",
+    "margin": "TRX"
+  },
+  {
+    "id": "TRX261218",
+    "type": "future",
+    "base_coin": "TRX",
+    "quote_coin": "USD",
+    "margin_asset": "TRX",
+    "contract_size": 10.0,
+    "quantity_unit": "quote",
+    "underlying": "crypto",
+    "delivery_date": "2026-12-18T08:00:00+00:00",
+    "first_capture": "2026-12-04T00:00:00.000Z",
+    "internal_id": "future-TRX-USD:TRX-20261218",
     "symbol": "TRX",
     "denominator": "USD",
     "margin": "TRX"

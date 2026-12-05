@@ -2408,18 +2408,18 @@
       "DeFi",
       "Tokenized Stock"
     ],
-    "cmc_id": 39496,
+    "cmc_id": 42868,
     "base_coin": "ANTHROPIC",
     "quote_coin": "USDT",
     "settle_coin": "USDT",
     "contract_size": 1.0,
     "underlying": "equity",
     "end_date": "2026-11-16T08:56:54.746Z",
-    "base_asset_id": "ANTHROPIC",
+    "base_asset_id": "ANT.EQUITY",
     "base_asset_match": "cross_venue_consensus",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
-    "unified_id": "perpetual-ANTHROPIC-USDT:USDT"
+    "unified_id": "perpetual-ANT.EQUITY-USDT:USDT"
   },
   {
     "id": "ANTUSDT",
@@ -9312,15 +9312,19 @@
     "margin": "USDT",
     "quantity_unit": "base",
     "first_capture": "2023-02-09T00:00:00.000Z",
-    "end_date": "2024-06-08T00:00:00.000Z",
     "category": [
       "Generative AI",
       "Collectibles & NFTs",
       "AI Agents"
     ],
     "cmc_id": 3773,
+    "base_coin": "FET",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "contract_size": 1.0,
+    "underlying": "crypto",
     "base_asset_id": "FET",
-    "base_asset_match": "venue_lineage",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-FET-USDT:USDT"

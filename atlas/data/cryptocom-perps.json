@@ -5705,7 +5705,8 @@
     "internal_id": "perpetual-SNXX-USD:USD",
     "symbol": "SNXX",
     "denominator": "USD",
-    "margin": "USD"
+    "margin": "USD",
+    "missing_since": "2026-12-05T10:06:07.267Z"
   },
   {
     "id": "SOFIUSD-PERP",
@@ -5926,7 +5927,7 @@
     "symbol": "STORJ",
     "denominator": "USD",
     "margin": "USD",
-    "missing_since": "2026-12-04T02:48:35.103Z"
+    "end_date": "2026-12-04T02:48:35.103Z"
   },
   {
     "id": "STPTUSD-PERP",

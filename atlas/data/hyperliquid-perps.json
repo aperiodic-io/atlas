@@ -3217,7 +3217,7 @@
     ],
     "cmc_id": 29335,
     "base_asset_id": "PIXEL",
-    "base_asset_match": "cmc_market_pair",
+    "base_asset_match": "cross_venue_consensus",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-PIXEL-USDC:USDC"
@@ -6666,6 +6666,28 @@
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-SOXL-USDC:USDC"
+  },
+  {
+    "id": "io:SOXS",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-05T10:05:45.379Z",
+    "internal_id": "perpetual-IO:SOXS-USDC:USDC",
+    "symbol": "IO:SOXS",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 40862,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "SOXS",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-SOXS-USDC:USDC"
   },
   {
     "id": "io:TCNT",
@@ -11822,8 +11844,16 @@
     "symbol": "XYZ:WULF",
     "denominator": "USDC",
     "margin": "USDC",
+    "cmc_id": 42994,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "WULF",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
-    "margin_asset_id": "USDC"
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-WULF-USDC:USDC"
   },
   {
     "id": "xyz:XBI",

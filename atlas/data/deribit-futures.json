@@ -2562,7 +2562,8 @@
     "internal_id": "future-AVAX-USDC:USDC-20261204",
     "symbol": "AVAX",
     "denominator": "USDC",
-    "margin": "USDC"
+    "margin": "USDC",
+    "end_date": "2026-12-04T08:00:00.000Z"
   },
   {
     "id": "AVAX_USDC-4JUL26",
@@ -2672,7 +2673,8 @@
     "internal_id": "future-AVAX-USDC:USDC-20261205",
     "symbol": "AVAX",
     "denominator": "USDC",
-    "margin": "USDC"
+    "margin": "USDC",
+    "end_date": "2026-12-05T08:00:00.000Z"
   },
   {
     "id": "AVAX_USDC-5JUL26",
@@ -2769,6 +2771,22 @@
     "delivery_date": "2026-08-06T00:00:00"
   },
   {
+    "id": "AVAX_USDC-6DEC26",
+    "type": "future",
+    "base_coin": "AVAX",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-04T08:00:15.000Z",
+    "delivery_date": "2026-12-06T08:00:00+00:00",
+    "internal_id": "future-AVAX-USDC:USDC-20261206",
+    "symbol": "AVAX",
+    "denominator": "USDC",
+    "margin": "USDC"
+  },
+  {
     "id": "AVAX_USDC-6JUL26",
     "type": "future",
     "first_capture": "2026-07-04T00:00:00.000Z",
@@ -2861,6 +2879,22 @@
     "denominator": "USDC",
     "margin": "USDC",
     "delivery_date": "2026-08-07T00:00:00"
+  },
+  {
+    "id": "AVAX_USDC-7DEC26",
+    "type": "future",
+    "base_coin": "AVAX",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-05T08:00:15.000Z",
+    "delivery_date": "2026-12-07T08:00:00+00:00",
+    "internal_id": "future-AVAX-USDC:USDC-20261207",
+    "symbol": "AVAX",
+    "denominator": "USDC",
+    "margin": "USDC"
   },
   {
     "id": "AVAX_USDC-7JUL26",
@@ -8181,7 +8215,8 @@
     "internal_id": "future-BTC-USD:BTC-20261204",
     "symbol": "BTC",
     "denominator": "USD",
-    "margin": "BTC"
+    "margin": "BTC",
+    "end_date": "2026-12-04T08:00:00.000Z"
   },
   {
     "id": "BTC-4FEB22",
@@ -8390,7 +8425,8 @@
     "internal_id": "future-BTC-USD:BTC-20261205",
     "symbol": "BTC",
     "denominator": "USD",
-    "margin": "BTC"
+    "margin": "BTC",
+    "end_date": "2026-12-05T08:00:00.000Z"
   },
   {
     "id": "BTC-5JAN24",
@@ -9004,6 +9040,22 @@
     "delivery_date": "2023-12-08T00:00:00"
   },
   {
+    "id": "BTC-8DEC26",
+    "type": "future",
+    "base_coin": "BTC",
+    "quote_coin": "USD",
+    "margin_asset": "BTC",
+    "contract_size": 10.0,
+    "quantity_unit": "quote",
+    "underlying": "crypto",
+    "first_capture": "2026-12-04T08:00:15.000Z",
+    "delivery_date": "2026-12-08T08:00:00+00:00",
+    "internal_id": "future-BTC-USD:BTC-20261208",
+    "symbol": "BTC",
+    "denominator": "USD",
+    "margin": "BTC"
+  },
+  {
     "id": "BTC-8JUL22",
     "type": "future",
     "first_capture": "2022-06-24T00:00:00.000Z",
@@ -9184,6 +9236,22 @@
     "denominator": "USD",
     "margin": "BTC",
     "delivery_date": "2022-12-09T00:00:00"
+  },
+  {
+    "id": "BTC-9DEC26",
+    "type": "future",
+    "base_coin": "BTC",
+    "quote_coin": "USD",
+    "margin_asset": "BTC",
+    "contract_size": 10.0,
+    "quantity_unit": "quote",
+    "underlying": "crypto",
+    "first_capture": "2026-12-05T08:00:15.000Z",
+    "delivery_date": "2026-12-09T08:00:00+00:00",
+    "internal_id": "future-BTC-USD:BTC-20261209",
+    "symbol": "BTC",
+    "denominator": "USD",
+    "margin": "BTC"
   },
   {
     "id": "BTC-9FEB24",
@@ -12492,7 +12560,8 @@
     "internal_id": "future-BTC-USDC:USDC-20261204",
     "symbol": "BTC",
     "denominator": "USDC",
-    "margin": "USDC"
+    "margin": "USDC",
+    "end_date": "2026-12-04T08:00:00.000Z"
   },
   {
     "id": "BTC_USDC-4JUL26",
@@ -12602,7 +12671,8 @@
     "internal_id": "future-BTC-USDC:USDC-20261205",
     "symbol": "BTC",
     "denominator": "USDC",
-    "margin": "USDC"
+    "margin": "USDC",
+    "end_date": "2026-12-05T08:00:00.000Z"
   },
   {
     "id": "BTC_USDC-5JUL26",
@@ -12919,6 +12989,22 @@
     "delivery_date": "2026-08-08T00:00:00"
   },
   {
+    "id": "BTC_USDC-8DEC26",
+    "type": "future",
+    "base_coin": "BTC",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 0.0001,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-04T08:00:15.000Z",
+    "delivery_date": "2026-12-08T08:00:00+00:00",
+    "internal_id": "future-BTC-USDC:USDC-20261208",
+    "symbol": "BTC",
+    "denominator": "USDC",
+    "margin": "USDC"
+  },
+  {
     "id": "BTC_USDC-8JUL26",
     "type": "future",
     "first_capture": "2026-07-04T00:00:00.000Z",
@@ -13011,6 +13097,22 @@
     "denominator": "USDC",
     "margin": "USDC",
     "delivery_date": "2026-08-09T00:00:00"
+  },
+  {
+    "id": "BTC_USDC-9DEC26",
+    "type": "future",
+    "base_coin": "BTC",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 0.0001,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-05T08:00:15.000Z",
+    "delivery_date": "2026-12-09T08:00:00+00:00",
+    "internal_id": "future-BTC-USDC:USDC-20261209",
+    "symbol": "BTC",
+    "denominator": "USDC",
+    "margin": "USDC"
   },
   {
     "id": "BTC_USDC-9JUL26",
@@ -18121,7 +18223,8 @@
     "internal_id": "future-ETH-USD:ETH-20261204",
     "symbol": "ETH",
     "denominator": "USD",
-    "margin": "ETH"
+    "margin": "ETH",
+    "end_date": "2026-12-04T08:00:00.000Z"
   },
   {
     "id": "ETH-4FEB22",
@@ -18330,7 +18433,8 @@
     "internal_id": "future-ETH-USD:ETH-20261205",
     "symbol": "ETH",
     "denominator": "USD",
-    "margin": "ETH"
+    "margin": "ETH",
+    "end_date": "2026-12-05T08:00:00.000Z"
   },
   {
     "id": "ETH-5JAN24",
@@ -18933,6 +19037,22 @@
     "delivery_date": "2023-12-08T00:00:00"
   },
   {
+    "id": "ETH-8DEC26",
+    "type": "future",
+    "base_coin": "ETH",
+    "quote_coin": "USD",
+    "margin_asset": "ETH",
+    "contract_size": 1.0,
+    "quantity_unit": "quote",
+    "underlying": "crypto",
+    "first_capture": "2026-12-04T08:00:14.000Z",
+    "delivery_date": "2026-12-08T08:00:00+00:00",
+    "internal_id": "future-ETH-USD:ETH-20261208",
+    "symbol": "ETH",
+    "denominator": "USD",
+    "margin": "ETH"
+  },
+  {
     "id": "ETH-8JUL22",
     "type": "future",
     "first_capture": "2022-06-24T00:00:00.000Z",
@@ -19113,6 +19233,22 @@
     "denominator": "USD",
     "margin": "ETH",
     "delivery_date": "2022-12-09T00:00:00"
+  },
+  {
+    "id": "ETH-9DEC26",
+    "type": "future",
+    "base_coin": "ETH",
+    "quote_coin": "USD",
+    "margin_asset": "ETH",
+    "contract_size": 1.0,
+    "quantity_unit": "quote",
+    "underlying": "crypto",
+    "first_capture": "2026-12-05T08:00:14.000Z",
+    "delivery_date": "2026-12-09T08:00:00+00:00",
+    "internal_id": "future-ETH-USD:ETH-20261209",
+    "symbol": "ETH",
+    "denominator": "USD",
+    "margin": "ETH"
   },
   {
     "id": "ETH-9FEB24",
@@ -21909,7 +22045,8 @@
     "internal_id": "future-ETH-USDC:USDC-20261204",
     "symbol": "ETH",
     "denominator": "USDC",
-    "margin": "USDC"
+    "margin": "USDC",
+    "end_date": "2026-12-04T08:00:00.000Z"
   },
   {
     "id": "ETH_USDC-4JUL26",
@@ -22019,7 +22156,8 @@
     "internal_id": "future-ETH-USDC:USDC-20261205",
     "symbol": "ETH",
     "denominator": "USDC",
-    "margin": "USDC"
+    "margin": "USDC",
+    "end_date": "2026-12-05T08:00:00.000Z"
   },
   {
     "id": "ETH_USDC-5JUL26",
@@ -22336,6 +22474,22 @@
     "delivery_date": "2026-08-08T00:00:00"
   },
   {
+    "id": "ETH_USDC-8DEC26",
+    "type": "future",
+    "base_coin": "ETH",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 0.001,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-04T08:00:15.000Z",
+    "delivery_date": "2026-12-08T08:00:00+00:00",
+    "internal_id": "future-ETH-USDC:USDC-20261208",
+    "symbol": "ETH",
+    "denominator": "USDC",
+    "margin": "USDC"
+  },
+  {
     "id": "ETH_USDC-8JUL26",
     "type": "future",
     "first_capture": "2026-07-04T00:00:00.000Z",
@@ -22428,6 +22582,22 @@
     "denominator": "USDC",
     "margin": "USDC",
     "delivery_date": "2026-08-09T00:00:00"
+  },
+  {
+    "id": "ETH_USDC-9DEC26",
+    "type": "future",
+    "base_coin": "ETH",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 0.001,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-05T08:00:15.000Z",
+    "delivery_date": "2026-12-09T08:00:00+00:00",
+    "internal_id": "future-ETH-USDC:USDC-20261209",
+    "symbol": "ETH",
+    "denominator": "USDC",
+    "margin": "USDC"
   },
   {
     "id": "ETH_USDC-9JUL26",
@@ -24327,7 +24497,8 @@
     "internal_id": "future-HYPE-USDC:USDC-20261204",
     "symbol": "HYPE",
     "denominator": "USDC",
-    "margin": "USDC"
+    "margin": "USDC",
+    "end_date": "2026-12-04T08:00:00.000Z"
   },
   {
     "id": "HYPE_USDC-4JUL26",
@@ -24404,7 +24575,8 @@
     "internal_id": "future-HYPE-USDC:USDC-20261205",
     "symbol": "HYPE",
     "denominator": "USDC",
-    "margin": "USDC"
+    "margin": "USDC",
+    "end_date": "2026-12-05T08:00:00.000Z"
   },
   {
     "id": "HYPE_USDC-5JUL26",
@@ -24468,6 +24640,22 @@
     "delivery_date": "2026-08-06T00:00:00"
   },
   {
+    "id": "HYPE_USDC-6DEC26",
+    "type": "future",
+    "base_coin": "HYPE",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-04T08:00:15.000Z",
+    "delivery_date": "2026-12-06T08:00:00+00:00",
+    "internal_id": "future-HYPE-USDC:USDC-20261206",
+    "symbol": "HYPE",
+    "denominator": "USDC",
+    "margin": "USDC"
+  },
+  {
     "id": "HYPE_USDC-6JUL26",
     "type": "future",
     "first_capture": "2026-07-04T00:00:00.000Z",
@@ -24527,6 +24715,22 @@
     "denominator": "USDC",
     "margin": "USDC",
     "delivery_date": "2026-08-07T00:00:00"
+  },
+  {
+    "id": "HYPE_USDC-7DEC26",
+    "type": "future",
+    "base_coin": "HYPE",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-05T08:00:16.000Z",
+    "delivery_date": "2026-12-07T08:00:00+00:00",
+    "internal_id": "future-HYPE-USDC:USDC-20261207",
+    "symbol": "HYPE",
+    "denominator": "USDC",
+    "margin": "USDC"
   },
   {
     "id": "HYPE_USDC-7JUL26",
@@ -27725,7 +27929,8 @@
     "internal_id": "future-SOL-USDC:USDC-20261204",
     "symbol": "SOL",
     "denominator": "USDC",
-    "margin": "USDC"
+    "margin": "USDC",
+    "end_date": "2026-12-04T08:00:00.000Z"
   },
   {
     "id": "SOL_USDC-4JUL26",
@@ -27835,7 +28040,8 @@
     "internal_id": "future-SOL-USDC:USDC-20261205",
     "symbol": "SOL",
     "denominator": "USDC",
-    "margin": "USDC"
+    "margin": "USDC",
+    "end_date": "2026-12-05T08:00:00.000Z"
   },
   {
     "id": "SOL_USDC-5JUL26",
@@ -27932,6 +28138,22 @@
     "delivery_date": "2026-08-06T00:00:00"
   },
   {
+    "id": "SOL_USDC-6DEC26",
+    "type": "future",
+    "base_coin": "SOL",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-04T08:00:16.000Z",
+    "delivery_date": "2026-12-06T08:00:00+00:00",
+    "internal_id": "future-SOL-USDC:USDC-20261206",
+    "symbol": "SOL",
+    "denominator": "USDC",
+    "margin": "USDC"
+  },
+  {
     "id": "SOL_USDC-6JUL26",
     "type": "future",
     "first_capture": "2026-07-04T00:00:00.000Z",
@@ -28024,6 +28246,22 @@
     "denominator": "USDC",
     "margin": "USDC",
     "delivery_date": "2026-08-07T00:00:00"
+  },
+  {
+    "id": "SOL_USDC-7DEC26",
+    "type": "future",
+    "base_coin": "SOL",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-05T08:00:16.000Z",
+    "delivery_date": "2026-12-07T08:00:00+00:00",
+    "internal_id": "future-SOL-USDC:USDC-20261207",
+    "symbol": "SOL",
+    "denominator": "USDC",
+    "margin": "USDC"
   },
   {
     "id": "SOL_USDC-7JUL26",
@@ -30848,7 +31086,8 @@
     "internal_id": "future-TRX-USDC:USDC-20261204",
     "symbol": "TRX",
     "denominator": "USDC",
-    "margin": "USDC"
+    "margin": "USDC",
+    "end_date": "2026-12-04T08:00:00.000Z"
   },
   {
     "id": "TRX_USDC-4JUL26",
@@ -30958,7 +31197,8 @@
     "internal_id": "future-TRX-USDC:USDC-20261205",
     "symbol": "TRX",
     "denominator": "USDC",
-    "margin": "USDC"
+    "margin": "USDC",
+    "end_date": "2026-12-05T08:00:00.000Z"
   },
   {
     "id": "TRX_USDC-5JUL26",
@@ -31055,6 +31295,22 @@
     "delivery_date": "2026-08-06T00:00:00"
   },
   {
+    "id": "TRX_USDC-6DEC26",
+    "type": "future",
+    "base_coin": "TRX",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 2.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-04T08:00:16.000Z",
+    "delivery_date": "2026-12-06T08:00:00+00:00",
+    "internal_id": "future-TRX-USDC:USDC-20261206",
+    "symbol": "TRX",
+    "denominator": "USDC",
+    "margin": "USDC"
+  },
+  {
     "id": "TRX_USDC-6JUL26",
     "type": "future",
     "first_capture": "2026-07-04T00:00:00.000Z",
@@ -31147,6 +31403,22 @@
     "denominator": "USDC",
     "margin": "USDC",
     "delivery_date": "2026-08-07T00:00:00"
+  },
+  {
+    "id": "TRX_USDC-7DEC26",
+    "type": "future",
+    "base_coin": "TRX",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 2.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-05T08:00:16.000Z",
+    "delivery_date": "2026-12-07T08:00:00+00:00",
+    "internal_id": "future-TRX-USDC:USDC-20261207",
+    "symbol": "TRX",
+    "denominator": "USDC",
+    "margin": "USDC"
   },
   {
     "id": "TRX_USDC-7JUL26",
@@ -33971,7 +34243,8 @@
     "internal_id": "future-XRP-USDC:USDC-20261204",
     "symbol": "XRP",
     "denominator": "USDC",
-    "margin": "USDC"
+    "margin": "USDC",
+    "end_date": "2026-12-04T08:00:00.000Z"
   },
   {
     "id": "XRP_USDC-4JUL26",
@@ -34081,7 +34354,8 @@
     "internal_id": "future-XRP-USDC:USDC-20261205",
     "symbol": "XRP",
     "denominator": "USDC",
-    "margin": "USDC"
+    "margin": "USDC",
+    "end_date": "2026-12-05T08:00:00.000Z"
   },
   {
     "id": "XRP_USDC-5JUL26",
@@ -34178,6 +34452,22 @@
     "delivery_date": "2026-08-06T00:00:00"
   },
   {
+    "id": "XRP_USDC-6DEC26",
+    "type": "future",
+    "base_coin": "XRP",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-04T08:00:16.000Z",
+    "delivery_date": "2026-12-06T08:00:00+00:00",
+    "internal_id": "future-XRP-USDC:USDC-20261206",
+    "symbol": "XRP",
+    "denominator": "USDC",
+    "margin": "USDC"
+  },
+  {
     "id": "XRP_USDC-6JUL26",
     "type": "future",
     "first_capture": "2026-07-04T00:00:00.000Z",
@@ -34270,6 +34560,22 @@
     "denominator": "USDC",
     "margin": "USDC",
     "delivery_date": "2026-08-07T00:00:00"
+  },
+  {
+    "id": "XRP_USDC-7DEC26",
+    "type": "future",
+    "base_coin": "XRP",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-05T08:00:16.000Z",
+    "delivery_date": "2026-12-07T08:00:00+00:00",
+    "internal_id": "future-XRP-USDC:USDC-20261207",
+    "symbol": "XRP",
+    "denominator": "USDC",
+    "margin": "USDC"
   },
   {
     "id": "XRP_USDC-7JUL26",

@@ -4750,12 +4750,12 @@
       "DeFi",
       "Tokenized Stock"
     ],
-    "cmc_id": 39496,
-    "base_asset_id": "ANTHROPIC",
-    "base_asset_match": "cmc_market_pair",
+    "cmc_id": 42868,
+    "base_asset_id": "ANT.EQUITY",
+    "base_asset_match": "venue_lineage",
     "quote_asset_id": "USD",
     "margin_asset_id": "USD",
-    "unified_id": "future-ANTHROPIC-USD:USD-20310912"
+    "unified_id": "future-ANT.EQUITY-USD:USD-20310912"
   },
   {
     "id": "APE-USD_UM_XPERP-311003",
@@ -102081,7 +102081,7 @@
     ],
     "cmc_id": 39485,
     "base_asset_id": "OPENAI",
-    "base_asset_match": "venue_lineage",
+    "base_asset_match": "cross_venue_consensus",
     "quote_asset_id": "USD",
     "margin_asset_id": "USD",
     "unified_id": "future-OPENAI-USD:USD-20310905"
@@ -104084,6 +104084,7 @@
     "first_capture": "2026-09-09T00:00:00.000Z",
     "category": [],
     "cmc_id": 32087,
+    "missing_since": "2026-12-05T10:05:51.002Z",
     "base_asset_id": "SOPH",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USD",

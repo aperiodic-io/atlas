@@ -1691,7 +1691,8 @@
     "internal_id": "perpetual-ASTER-USD1:USD1",
     "symbol": "ASTER",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-05T10:06:04.727Z"
   },
   {
     "id": "ASTER_USDT",
@@ -2870,7 +2871,8 @@
     "internal_id": "perpetual-BNB-USD1:USD1",
     "symbol": "BNB",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-05T10:06:04.727Z"
   },
   {
     "id": "BNB_USDC",
@@ -3459,7 +3461,8 @@
     "internal_id": "perpetual-CARTSTOCK-USDT:USDT",
     "symbol": "CARTSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-05T10:06:04.727Z"
   },
   {
     "id": "CARV_USDT",
@@ -5333,7 +5336,8 @@
     "internal_id": "perpetual-DOGE-USD1:USD1",
     "symbol": "DOGE",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-05T10:06:04.727Z"
   },
   {
     "id": "DOGE_USDC",
@@ -5454,7 +5458,8 @@
     "internal_id": "perpetual-DOT-USD1:USD1",
     "symbol": "DOT",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-05T10:06:04.727Z"
   },
   {
     "id": "DOT_USDC",
@@ -5605,6 +5610,21 @@
     "first_capture": "2026-08-11T12:50:00Z",
     "internal_id": "perpetual-DVNSTOCK-USDT:USDT",
     "symbol": "DVNSTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "DXCMSTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "DXCMSTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-08-04T10:30:00Z",
+    "internal_id": "perpetual-DXCMSTOCK-USDT:USDT",
+    "symbol": "DXCMSTOCK",
     "denominator": "USDT",
     "margin": "USDT"
   },
@@ -6996,7 +7016,8 @@
     "internal_id": "perpetual-FTAISTOCK-USDT:USDT",
     "symbol": "FTAISTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-05T10:06:04.727Z"
   },
   {
     "id": "FTNTSTOCK_USDT",
@@ -7509,7 +7530,8 @@
     "internal_id": "perpetual-GPNSTOCK-USDT:USDT",
     "symbol": "GPNSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-05T10:06:04.727Z"
   },
   {
     "id": "GPROSTOCK_USDT",
@@ -9825,7 +9847,8 @@
     "internal_id": "perpetual-KORU-USD1:USD1",
     "symbol": "KORU",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-05T10:06:04.727Z"
   },
   {
     "id": "KORU_USDT",
@@ -10187,7 +10210,8 @@
     "internal_id": "perpetual-LINK-USD1:USD1",
     "symbol": "LINK",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-05T10:06:04.727Z"
   },
   {
     "id": "LINK_USDC",
@@ -11682,7 +11706,8 @@
     "internal_id": "perpetual-MTZSTOCK-USDT:USDT",
     "symbol": "MTZSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-05T10:06:04.727Z"
   },
   {
     "id": "MUBARAK_USDT",
@@ -12284,7 +12309,8 @@
     "internal_id": "perpetual-NIUBI-USDT:USDT",
     "symbol": "NIUBI",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-05T10:06:04.727Z"
   },
   {
     "id": "NIULAI_USDT",
@@ -12464,6 +12490,21 @@
     "first_capture": "2026-08-10T13:00:00Z",
     "internal_id": "perpetual-NTRASTOCK-USDT:USDT",
     "symbol": "NTRASTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "NTSKSTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "NTSKSTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-04T11:44:00Z",
+    "internal_id": "perpetual-NTSKSTOCK-USDT:USDT",
+    "symbol": "NTSKSTOCK",
     "denominator": "USDT",
     "margin": "USDT"
   },
@@ -13422,7 +13463,8 @@
     "internal_id": "perpetual-PEPE-USD1:USD1",
     "symbol": "PEPE",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-05T10:06:04.727Z"
   },
   {
     "id": "PEPE_USDC",
@@ -14814,7 +14856,8 @@
     "internal_id": "perpetual-RRCSTOCK-USDT:USDT",
     "symbol": "RRCSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-05T10:06:04.727Z"
   },
   {
     "id": "RSR_USDT",
@@ -15009,7 +15052,8 @@
     "internal_id": "perpetual-SANTOS-USDT:USDT",
     "symbol": "SANTOS",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-05T10:06:04.727Z"
   },
   {
     "id": "SAPIEN_USDT",
@@ -15510,7 +15554,8 @@
     "internal_id": "perpetual-SKHYSTOCK-USD1:USD1",
     "symbol": "SKHYSTOCK",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-05T10:06:04.727Z"
   },
   {
     "id": "SKHYSTOCK_USDT",
@@ -16202,7 +16247,8 @@
     "internal_id": "perpetual-SPCXSTOCK-USD1:USD1",
     "symbol": "SPCXSTOCK",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-05T10:06:04.727Z"
   },
   {
     "id": "SPCXSTOCK_USDC",
@@ -16716,7 +16762,8 @@
     "internal_id": "perpetual-SUI-USD1:USD1",
     "symbol": "SUI",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-05T10:06:04.727Z"
   },
   {
     "id": "SUI_USDC",
@@ -16882,7 +16929,8 @@
     "internal_id": "perpetual-SYN-USDT:USDT",
     "symbol": "SYN",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-05T10:06:04.727Z"
   },
   {
     "id": "SYRUP_USDT",
@@ -17771,7 +17819,8 @@
     "internal_id": "perpetual-TSNSTOCK-USDT:USDT",
     "symbol": "TSNSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-05T10:06:04.727Z"
   },
   {
     "id": "TSTOCK_USDT",

@@ -46627,15 +46627,7 @@
     "symbol": "NFLXON",
     "denominator": "USDT",
     "first_capture": "2025-09-03T00:00:00.000Z",
-    "cmc_id": 38032,
-    "category": [
-      "DeFi",
-      "Tokenized Stock"
-    ],
-    "base_asset_id": "NFLXON",
-    "base_asset_match": "cmc_market_pair",
-    "quote_asset_id": "USDT",
-    "unified_id": "spot-NFLXON-USDT"
+    "quote_asset_id": "USDT"
   },
   {
     "id": "NFLXX_USDT",
@@ -76663,7 +76655,7 @@
     "cmc_id": 42688,
     "category": [],
     "base_asset_id": "XTEN",
-    "base_asset_match": "cross_venue_consensus",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "unified_id": "spot-XTEN-USDT"
   },
