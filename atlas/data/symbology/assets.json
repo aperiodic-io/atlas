@@ -2614,7 +2614,7 @@
   {
    "asset_id": "ANTHROPIC",
    "ticker": "ANTHROPIC",
-   "name": "Anthropic (Derivatives)",
+   "name": "Anthropic Pre-market (Derivatives)",
    "asset_class": "equity",
    "cmc_id": 39496,
    "cmc_slug": "anthropic-derivatives",
@@ -11151,7 +11151,7 @@
    "asset_class": "crypto",
    "cmc_id": 29635,
    "cmc_slug": "devomon",
-   "status": "active",
+   "status": "untracked",
    "cmc_date_added": "2024-03-05T05:58:39Z",
    "minted_at": "2026-10-14"
   },
@@ -12658,7 +12658,7 @@
    "asset_class": "crypto",
    "cmc_id": 11529,
    "cmc_slug": "clube-atletico-mineiro-fan-token",
-   "status": "active",
+   "status": "untracked",
    "cmc_date_added": "2021-09-01T06:35:10Z",
    "minted_at": "2026-10-14"
   },
@@ -14364,7 +14364,7 @@
    "asset_class": "crypto",
    "cmc_id": 35720,
    "cmc_slug": "heurist-ai",
-   "status": "active",
+   "status": "untracked",
    "cmc_date_added": "2025-02-12T06:11:50Z",
    "minted_at": "2026-10-14"
   },
@@ -17552,7 +17552,7 @@
    "asset_class": "crypto",
    "cmc_id": 18005,
    "cmc_slug": "kingdomx",
-   "status": "active",
+   "status": "untracked",
    "cmc_date_added": "2022-02-10T04:38:23Z",
    "minted_at": "2026-10-14"
   },
@@ -19302,7 +19302,7 @@
    "asset_class": "crypto",
    "cmc_id": 23862,
    "cmc_slug": "massa",
-   "status": "active",
+   "status": "untracked",
    "cmc_date_added": "2024-04-16T14:26:15Z",
    "minted_at": "2026-10-14"
   },
@@ -37473,6 +37473,9 @@
    "asset_class": "crypto",
    "cmc_id": 42688,
    "cmc_slug": "extended",
+   "categories": [
+    "DeFi"
+   ],
    "status": "active",
    "cmc_date_added": "2026-10-27T09:16:35Z",
    "minted_at": "2026-10-28"
