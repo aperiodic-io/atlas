@@ -1212,7 +1212,8 @@
     "first_capture": "2021-03-03T00:00:00.000Z",
     "internal_id": "spot-DNT-BTC",
     "symbol": "DNT",
-    "denominator": "BTC"
+    "denominator": "BTC",
+    "missing_since": "2026-12-07T10:58:46.712Z"
   },
   {
     "id": "BTC-DOGE",
@@ -1811,7 +1812,8 @@
     "first_capture": "2021-03-03T00:00:00.000Z",
     "internal_id": "spot-HBD-BTC",
     "symbol": "HBD",
-    "denominator": "BTC"
+    "denominator": "BTC",
+    "missing_since": "2026-12-07T10:58:46.712Z"
   },
   {
     "id": "BTC-HIFI",
@@ -3712,6 +3714,17 @@
     "first_capture": "2021-03-03T00:00:00.000Z",
     "internal_id": "spot-SAND-BTC",
     "symbol": "SAND",
+    "denominator": "BTC"
+  },
+  {
+    "id": "BTC-SAPIEN",
+    "type": "spot",
+    "base_coin": "SAPIEN",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-07T10:58:46.712Z",
+    "internal_id": "spot-SAPIEN-BTC",
+    "symbol": "SAPIEN",
     "denominator": "BTC"
   },
   {
@@ -8135,10 +8148,12 @@
     "id": "KRW-STRK",
     "type": "spot",
     "first_capture": "2021-03-31T00:00:00.000Z",
-    "end_date": "2024-02-17T00:00:00.000Z",
     "internal_id": "spot-STRK-KRW",
     "symbol": "STRK",
-    "denominator": "KRW"
+    "denominator": "KRW",
+    "base_coin": "STRK",
+    "quote_coin": "KRW",
+    "underlying": "crypto"
   },
   {
     "id": "KRW-STX",
@@ -11159,6 +11174,17 @@
     "first_capture": "2026-11-13T09:04:52.159Z",
     "internal_id": "spot-SANC-USDT",
     "symbol": "SANC",
+    "denominator": "USDT"
+  },
+  {
+    "id": "USDT-SAPIEN",
+    "type": "spot",
+    "base_coin": "SAPIEN",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-07T10:58:46.712Z",
+    "internal_id": "spot-SAPIEN-USDT",
+    "symbol": "SAPIEN",
     "denominator": "USDT"
   },
   {

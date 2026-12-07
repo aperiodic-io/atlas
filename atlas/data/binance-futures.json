@@ -1886,6 +1886,25 @@
     "unified_id": "perpetual-ANC-USDT:USDT"
   },
   {
+    "id": "anddusdt",
+    "type": "perpetual",
+    "base_coin": "ANDD",
+    "quote_coin": "USDT",
+    "contract_size": 1.0,
+    "margin_asset": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-08T09:40:00.000Z",
+    "internal_id": "perpetual-ANDD-USDT:USDT",
+    "symbol": "ANDD",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "ANDD",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-ANDD-USDT:USDT"
+  },
+  {
     "id": "anetusdt",
     "type": "perpetual",
     "contract_size": 1.0,
@@ -2004,6 +2023,25 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-ANT.EQUITY-USDT:USDT"
+  },
+  {
+    "id": "anuuusdt",
+    "type": "perpetual",
+    "base_coin": "ANUU",
+    "quote_coin": "USDT",
+    "contract_size": 1.0,
+    "margin_asset": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-08T09:45:00.000Z",
+    "internal_id": "perpetual-ANUU-USDT:USDT",
+    "symbol": "ANUU",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "ANUU",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-ANUU-USDT:USDT"
   },
   {
     "id": "apebusd",
@@ -6967,6 +7005,25 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-CYS-USDT:USDT"
+  },
+  {
+    "id": "damdusdt",
+    "type": "perpetual",
+    "base_coin": "DAMD",
+    "quote_coin": "USDT",
+    "contract_size": 1.0,
+    "margin_asset": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-08T09:30:00.000Z",
+    "internal_id": "perpetual-DAMD-USDT:USDT",
+    "symbol": "DAMD",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "DAMD",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-DAMD-USDT:USDT"
   },
   {
     "id": "damusdt",
@@ -16037,6 +16094,25 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-NVDL-USDT:USDT"
+  },
+  {
+    "id": "nvdusdt",
+    "type": "perpetual",
+    "base_coin": "NVD",
+    "quote_coin": "USDT",
+    "contract_size": 1.0,
+    "margin_asset": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-08T09:35:00.000Z",
+    "internal_id": "perpetual-NVD-USDT:USDT",
+    "symbol": "NVD",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "NVD",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-NVD-USDT:USDT"
   },
   {
     "id": "nvousdt",
