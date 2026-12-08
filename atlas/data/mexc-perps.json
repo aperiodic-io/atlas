@@ -1134,6 +1134,21 @@
     "end_date": "2026-11-17T10:04:19.505Z"
   },
   {
+    "id": "ANDD_USDT",
+    "type": "perpetual",
+    "base_coin": "ANDD",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-07T13:28:00Z",
+    "internal_id": "perpetual-ANDD-USDT:USDT",
+    "symbol": "ANDD",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "ANETSTOCK_USDT",
     "type": "perpetual",
     "base_coin": "ANETSTOCK",
@@ -3163,6 +3178,21 @@
     "margin": "USDT"
   },
   {
+    "id": "BSTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "BSTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-08T11:28:00Z",
+    "internal_id": "perpetual-BSTOCK-USDT:USDT",
+    "symbol": "BSTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "BSV_USDT",
     "type": "perpetual",
     "base_coin": "BSV",
@@ -3461,7 +3491,8 @@
     "internal_id": "perpetual-CARTSTOCK-USDT:USDT",
     "symbol": "CARTSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-08T12:45:26.981Z"
   },
   {
     "id": "CARV_USDT",
@@ -4880,6 +4911,21 @@
     "first_capture": "2026-09-22T12:10:00Z",
     "internal_id": "perpetual-DALSTOCK-USDT:USDT",
     "symbol": "DALSTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "DAMD_USDT",
+    "type": "perpetual",
+    "base_coin": "DAMD",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-07T13:29:00Z",
+    "internal_id": "perpetual-DAMD-USDT:USDT",
+    "symbol": "DAMD",
     "denominator": "USDT",
     "margin": "USDT"
   },
@@ -6323,6 +6369,21 @@
     "margin": "USDT"
   },
   {
+    "id": "EWSTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "EWSTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.001,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-07T13:28:00Z",
+    "internal_id": "perpetual-EWSTOCK-USDT:USDT",
+    "symbol": "EWSTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "EWT_USDT",
     "type": "perpetual",
     "base_coin": "EWT",
@@ -6515,6 +6576,21 @@
     "first_capture": "2023-02-06T03:53:21Z",
     "internal_id": "perpetual-FET-USDT:USDT",
     "symbol": "FET",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "FFIVSTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "FFIVSTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.001,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-07T13:29:00Z",
+    "internal_id": "perpetual-FFIVSTOCK-USDT:USDT",
+    "symbol": "FFIVSTOCK",
     "denominator": "USDT",
     "margin": "USDT"
   },
@@ -7015,7 +7091,8 @@
     "internal_id": "perpetual-FTAISTOCK-USDT:USDT",
     "symbol": "FTAISTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-08T12:45:26.981Z"
   },
   {
     "id": "FTNTSTOCK_USDT",
@@ -7528,7 +7605,8 @@
     "internal_id": "perpetual-GPNSTOCK-USDT:USDT",
     "symbol": "GPNSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-08T12:45:26.981Z"
   },
   {
     "id": "GPROSTOCK_USDT",
@@ -9875,7 +9953,8 @@
     "internal_id": "perpetual-KOR-USDT:USDT",
     "symbol": "KOR",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-08T12:45:26.981Z"
   },
   {
     "id": "KOSPI_USDT",
@@ -11313,6 +11392,21 @@
     "margin": "USDT"
   },
   {
+    "id": "MODSTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "MODSTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.001,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-08T11:28:00Z",
+    "internal_id": "perpetual-MODSTOCK-USDT:USDT",
+    "symbol": "MODSTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "MONAD_USDT",
     "type": "perpetual",
     "base_coin": "MONAD",
@@ -11703,7 +11797,8 @@
     "internal_id": "perpetual-MTZSTOCK-USDT:USDT",
     "symbol": "MTZSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-08T12:45:26.981Z"
   },
   {
     "id": "MUBARAK_USDT",
@@ -14852,7 +14947,8 @@
     "internal_id": "perpetual-RRCSTOCK-USDT:USDT",
     "symbol": "RRCSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-08T12:45:26.981Z"
   },
   {
     "id": "RSR_USDT",
@@ -16487,6 +16583,21 @@
     "margin": "USDT"
   },
   {
+    "id": "SSTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "SSTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-07T13:28:00Z",
+    "internal_id": "perpetual-SSTOCK-USDT:USDT",
+    "symbol": "SSTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "SSV_USDT",
     "type": "perpetual",
     "base_coin": "SSV",
@@ -17814,7 +17925,8 @@
     "internal_id": "perpetual-TSNSTOCK-USDT:USDT",
     "symbol": "TSNSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-08T12:45:26.981Z"
   },
   {
     "id": "TSTOCK_USDT",

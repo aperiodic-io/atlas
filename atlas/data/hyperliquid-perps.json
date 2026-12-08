@@ -3217,7 +3217,7 @@
     ],
     "cmc_id": 29335,
     "base_asset_id": "PIXEL",
-    "base_asset_match": "cross_venue_consensus",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-PIXEL-USDC:USDC"
@@ -6559,7 +6559,7 @@
       "DeFi"
     ],
     "base_asset_id": "NVDL",
-    "base_asset_match": "venue_reference",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-NVDL-USDC:USDC"
@@ -6705,11 +6705,16 @@
     "margin": "USDC",
     "underlying": "equity",
     "first_capture": "2026-10-05T00:00:00.000Z",
-    "base_asset_id": "TCNT",
-    "base_asset_match": "venue_reference",
+    "cmc_id": 39961,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "TENCENT",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
-    "unified_id": "perpetual-TCNT-USDC:USDC"
+    "unified_id": "perpetual-TENCENT-USDC:USDC"
   },
   {
     "id": "io:XIAOMI",
@@ -8191,6 +8196,20 @@
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-H100-USDC:USDC"
+  },
+  {
+    "id": "para:HYPE2",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-08T12:45:07.878Z",
+    "internal_id": "perpetual-PARA:HYPE2-USDC:USDC",
+    "symbol": "PARA:HYPE2",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC"
   },
   {
     "id": "para:IGV",

@@ -1898,8 +1898,12 @@
     "symbol": "ANDD",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 43003,
+    "category": [
+      "DeFi"
+    ],
     "base_asset_id": "ANDD",
-    "base_asset_match": "venue_reference",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-ANDD-USDT:USDT"
@@ -2037,8 +2041,12 @@
     "symbol": "ANUU",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 43004,
+    "category": [
+      "DeFi"
+    ],
     "base_asset_id": "ANUU",
-    "base_asset_match": "venue_reference",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-ANUU-USDT:USDT"
@@ -7019,8 +7027,12 @@
     "symbol": "DAMD",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 43001,
+    "category": [
+      "DeFi"
+    ],
     "base_asset_id": "DAMD",
-    "base_asset_match": "venue_reference",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-DAMD-USDT:USDT"
@@ -16108,8 +16120,12 @@
     "symbol": "NVD",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 43002,
+    "category": [
+      "DeFi"
+    ],
     "base_asset_id": "NVD",
-    "base_asset_match": "venue_reference",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-NVD-USDT:USDT"

@@ -2295,8 +2295,12 @@
     "symbol": "ANDD",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 43003,
+    "category": [
+      "DeFi"
+    ],
     "base_asset_id": "ANDD",
-    "base_asset_match": "venue_reference",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-ANDD-USDT:USDT"
@@ -2445,6 +2449,30 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-ANT.EQUITY-USDT:USDT"
+  },
+  {
+    "id": "ANUUUSDT",
+    "type": "perpetual",
+    "base_coin": "ANUU",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "equity",
+    "first_capture": "2026-12-08T09:29:53.000Z",
+    "internal_id": "perpetual-ANUU-USDT:USDT",
+    "symbol": "ANUU",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 43004,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "ANUU",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-ANUU-USDT:USDT"
   },
   {
     "id": "APEPERP",
@@ -7366,6 +7394,30 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-CYS-USDT:USDT"
+  },
+  {
+    "id": "DAMDUSDT",
+    "type": "perpetual",
+    "base_coin": "DAMD",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "equity",
+    "first_capture": "2026-12-08T09:32:21.000Z",
+    "internal_id": "perpetual-DAMD-USDT:USDT",
+    "symbol": "DAMD",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 43001,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "DAMD",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-DAMD-USDT:USDT"
   },
   {
     "id": "DAMUSDT",
@@ -17109,8 +17161,12 @@
     "symbol": "NVD",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 43002,
+    "category": [
+      "DeFi"
+    ],
     "base_asset_id": "NVD",
-    "base_asset_match": "venue_reference",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-NVD-USDT:USDT"
@@ -19554,6 +19610,31 @@
     "unified_id": "perpetual-PYTH-USDT:USDT"
   },
   {
+    "id": "QBTSUSDT",
+    "type": "perpetual",
+    "base_coin": "QBTS",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "equity",
+    "first_capture": "2026-12-08T09:31:31.000Z",
+    "internal_id": "perpetual-QBTS-USDT:USDT",
+    "symbol": "QBTS",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 41934,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "QBTS",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-QBTS-USDT:USDT"
+  },
+  {
     "id": "QCOMUSDT",
     "type": "perpetual",
     "internal_id": "perpetual-QCOM-USDT:USDT",
@@ -19878,6 +19959,26 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-RAY-USDT:USDT"
+  },
+  {
+    "id": "RBLXUSDT",
+    "type": "perpetual",
+    "base_coin": "RBLX",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "equity",
+    "first_capture": "2026-12-08T09:34:14.000Z",
+    "internal_id": "perpetual-RBLX-USDT:USDT",
+    "symbol": "RBLX",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "RBLX",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-RBLX-USDT:USDT"
   },
   {
     "id": "RDDTUSDT",

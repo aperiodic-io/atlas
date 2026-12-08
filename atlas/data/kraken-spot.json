@@ -1468,6 +1468,17 @@
     "denominator": "BTC"
   },
   {
+    "id": "ANTS/USD",
+    "type": "spot",
+    "base_coin": "ANTS",
+    "quote_coin": "USD",
+    "underlying": "crypto",
+    "first_capture": "2026-12-08T12:49:06.794Z",
+    "internal_id": "spot-ANTS-USD",
+    "symbol": "ANTS",
+    "denominator": "USD"
+  },
+  {
     "id": "ANTSPV/USD",
     "type": "spot",
     "base_coin": "ANTSPV",
@@ -21276,6 +21287,17 @@
     "denominator": "USD"
   },
   {
+    "id": "VERONA/USD",
+    "type": "spot",
+    "base_coin": "VERONA",
+    "quote_coin": "USD",
+    "underlying": "crypto",
+    "first_capture": "2026-12-08T12:49:06.794Z",
+    "internal_id": "spot-VERONA-USD",
+    "symbol": "VERONA",
+    "denominator": "USD"
+  },
+  {
     "id": "VERSE/EUR",
     "type": "spot",
     "first_capture": "2025-10-02T00:00:00.000Z",
@@ -22650,7 +22672,8 @@
     "first_capture": "2025-09-12T00:00:00.000Z",
     "internal_id": "spot-XION-EUR",
     "symbol": "XION",
-    "denominator": "EUR"
+    "denominator": "EUR",
+    "missing_since": "2026-12-08T12:49:06.794Z"
   },
   {
     "id": "XION/USD",
@@ -22661,7 +22684,8 @@
     "first_capture": "2025-09-12T00:00:00.000Z",
     "internal_id": "spot-XION-USD",
     "symbol": "XION",
-    "denominator": "USD"
+    "denominator": "USD",
+    "missing_since": "2026-12-08T12:49:06.794Z"
   },
   {
     "id": "XL1/EUR",

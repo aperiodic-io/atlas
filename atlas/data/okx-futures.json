@@ -101356,6 +101356,28 @@
     "unified_id": "future-ME-USDT:USDT-20250523"
   },
   {
+    "id": "MEME-USD_UM_XPERP-311212",
+    "type": "future",
+    "underlying": "crypto",
+    "contract_size": 100.0,
+    "first_capture": "2026-12-08T10:30:00.215Z",
+    "internal_id": "future-MEME-USD:USD-20311212",
+    "symbol": "MEME",
+    "denominator": "USD",
+    "margin": "USD",
+    "delivery_date": "2031-12-12T00:00:00",
+    "cmc_id": 28301,
+    "category": [
+      "Collectibles & NFTs",
+      "Memes"
+    ],
+    "base_asset_id": "MEME",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USD",
+    "margin_asset_id": "USD",
+    "unified_id": "future-MEME-USD:USD-20311212"
+  },
+  {
     "id": "MEMEFI-USDT-250425",
     "type": "future",
     "internal_id": "future-MEMEFI-USDT:USDT-20250425",
@@ -102081,7 +102103,7 @@
     ],
     "cmc_id": 39485,
     "base_asset_id": "OPENAI",
-    "base_asset_match": "cross_venue_consensus",
+    "base_asset_match": "venue_lineage",
     "quote_asset_id": "USD",
     "margin_asset_id": "USD",
     "unified_id": "future-OPENAI-USD:USD-20310905"
@@ -104155,6 +104177,27 @@
     "quote_asset_id": "USD",
     "margin_asset_id": "USD",
     "unified_id": "future-SOXS-USD:USD-20310912"
+  },
+  {
+    "id": "SOXX-USD_UM_XPERP-311212",
+    "type": "future",
+    "underlying": "equity",
+    "contract_size": 1.0,
+    "first_capture": "2026-12-08T09:30:00.289Z",
+    "internal_id": "future-SOXX-USD:USD-20311212",
+    "symbol": "SOXX",
+    "denominator": "USD",
+    "margin": "USD",
+    "delivery_date": "2031-12-12T00:00:00",
+    "cmc_id": 42766,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "SOXX.EQUITY",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USD",
+    "margin_asset_id": "USD",
+    "unified_id": "future-SOXX.EQUITY-USD:USD-20311212"
   },
   {
     "id": "SPCX-USD_UM_XPERP-310613",
@@ -122877,6 +122920,29 @@
     "unified_id": "future-ZEN-USD:USD-20310912"
   },
   {
+    "id": "ZETA-USD_UM_XPERP-311212",
+    "type": "future",
+    "underlying": "crypto",
+    "contract_size": 10.0,
+    "first_capture": "2026-12-08T10:15:00.206Z",
+    "internal_id": "future-ZETA-USD:USD-20311212",
+    "symbol": "ZETA",
+    "denominator": "USD",
+    "margin": "USD",
+    "delivery_date": "2031-12-12T00:00:00",
+    "cmc_id": 21259,
+    "category": [
+      "Layer 1",
+      "Smart Contracts",
+      "Interoperability"
+    ],
+    "base_asset_id": "ZETA",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USD",
+    "margin_asset_id": "USD",
+    "unified_id": "future-ZETA-USD:USD-20311212"
+  },
+  {
     "id": "ZHIPU-USD_UM_XPERP-310926",
     "type": "future",
     "contract_size": 1.0,
@@ -122920,6 +122986,28 @@
     "quote_asset_id": "USD",
     "margin_asset_id": "USD",
     "unified_id": "future-ZIL-USD:USD-20310801"
+  },
+  {
+    "id": "ZK-USD_UM_XPERP-311212",
+    "type": "future",
+    "underlying": "crypto",
+    "contract_size": 10.0,
+    "first_capture": "2026-12-08T10:00:00.201Z",
+    "internal_id": "future-ZK-USD:USD-20311212",
+    "symbol": "ZK",
+    "denominator": "USD",
+    "margin": "USD",
+    "delivery_date": "2031-12-12T00:00:00",
+    "cmc_id": 24091,
+    "category": [
+      "Layer 2",
+      "Privacy"
+    ],
+    "base_asset_id": "ZK",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USD",
+    "margin_asset_id": "USD",
+    "unified_id": "future-ZK-USD:USD-20311212"
   },
   {
     "id": "ZKP-USD_UM_XPERP-310905",

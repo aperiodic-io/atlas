@@ -3396,6 +3396,28 @@
     "unified_id": "perpetual-CYBER-USDC:USDC"
   },
   {
+    "id": "CYPH",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "equity",
+    "first_capture": "2026-12-08T12:45:31.615Z",
+    "internal_id": "perpetual-CYPH-USDC:USDC",
+    "symbol": "CYPH",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 42323,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "CYPH",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-CYPH-USDC:USDC"
+  },
+  {
     "id": "CYS",
     "type": "perpetual",
     "contract_size": 1.0,
@@ -3457,6 +3479,28 @@
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-DBR-USDC:USDC"
+  },
+  {
+    "id": "DDOG",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "equity",
+    "first_capture": "2026-12-08T12:45:31.615Z",
+    "internal_id": "perpetual-DDOG-USDC:USDC",
+    "symbol": "DDOG",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 41970,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "DDOG.DATADOG_INC_DERIVATIVES",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-DDOG.DATADOG_INC_DERIVATIVES-USDC:USDC"
   },
   {
     "id": "DEEP",
@@ -4037,6 +4081,27 @@
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-ENSO-USDC:USDC"
+  },
+  {
+    "id": "EQT",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "equity",
+    "first_capture": "2026-12-08T12:45:31.615Z",
+    "internal_id": "perpetual-EQT-USDC:USDC",
+    "symbol": "EQT",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 42677,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "EQT.EQT_CORPORATION_DERIVATIVES",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-EQT.EQT_CORPORATION_DERIVATIVES-USDC:USDC"
   },
   {
     "id": "ERA",
@@ -8051,6 +8116,28 @@
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-TAKE-USDC:USDC"
+  },
+  {
+    "id": "OXY",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "equity",
+    "first_capture": "2026-12-08T12:45:31.615Z",
+    "internal_id": "perpetual-OXY-USDC:USDC",
+    "symbol": "OXY",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 42696,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "OXY.OCCIDENTAL_PETROLEUM_CORPORATION_DERIVATIVE",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-OXY.OCCIDENTAL_PETROLEUM_CORPORATION_DERIVATIVE-USDC:USDC"
   },
   {
     "id": "PARTI",
