@@ -2441,6 +2441,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "BIO_USDT",
+    "type": "spot",
+    "base_coin": "BIO",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T09:30:00.000Z",
+    "internal_id": "spot-BIO-USDT",
+    "symbol": "BIO",
+    "denominator": "USDT"
+  },
+  {
     "id": "BIRDDOG_USDT",
     "type": "spot",
     "first_capture": "2024-05-31T00:00:00.000Z",
@@ -10656,6 +10667,17 @@
     "denominator": "TRX"
   },
   {
+    "id": "KITE_USDT",
+    "type": "spot",
+    "base_coin": "KITE",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T09:30:00.000Z",
+    "internal_id": "spot-KITE-USDT",
+    "symbol": "KITE",
+    "denominator": "USDT"
+  },
+  {
     "id": "KITTY_USDT",
     "type": "spot",
     "first_capture": "2024-05-14T00:00:00.000Z",
@@ -16459,6 +16481,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "RIVER_USDT",
+    "type": "spot",
+    "base_coin": "RIVER",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T09:30:00.000Z",
+    "internal_id": "spot-RIVER-USDT",
+    "symbol": "RIVER",
+    "denominator": "USDT"
+  },
+  {
     "id": "RIVUS_USDT",
     "type": "spot",
     "first_capture": "2024-04-10T00:00:00.000Z",
@@ -18125,6 +18158,17 @@
     "first_capture": "2022-08-24T00:00:00.000Z",
     "internal_id": "spot-SSV-USDT",
     "symbol": "SSV",
+    "denominator": "USDT"
+  },
+  {
+    "id": "STABLE_USDT",
+    "type": "spot",
+    "base_coin": "STABLE",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T09:30:00.000Z",
+    "internal_id": "spot-STABLE-USDT",
+    "symbol": "STABLE",
     "denominator": "USDT"
   },
   {

@@ -23157,6 +23157,23 @@
     "unified_id": "perpetual-STRK-USDT:USDT"
   },
   {
+    "id": "STRNUSDT",
+    "type": "perpetual",
+    "base_coin": "STRN",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T12:20:41.000Z",
+    "internal_id": "perpetual-STRN-USDT:USDT",
+    "symbol": "STRN",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT"
+  },
+  {
     "id": "STXUSDT",
     "type": "perpetual",
     "internal_id": "perpetual-STX-USDT:USDT",

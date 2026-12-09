@@ -14133,6 +14133,7 @@
       "Tokenized Stock"
     ],
     "first_capture": "2026-05-28T00:00:00.000Z",
+    "missing_since": "2026-12-09T14:09:19.788Z",
     "base_asset_id": "PRESPCX",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -54865,6 +54866,18 @@
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "unified_id": "spot-STRK-USDT"
+  },
+  {
+    "id": "STRNUSDT",
+    "type": "spot",
+    "base_coin": "STRN",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T12:00:00.000Z",
+    "internal_id": "spot-STRN-USDT",
+    "symbol": "STRN",
+    "denominator": "USDT",
+    "quote_asset_id": "USDT"
   },
   {
     "id": "STXUSDC",

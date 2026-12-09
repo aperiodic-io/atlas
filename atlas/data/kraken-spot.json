@@ -18657,6 +18657,17 @@
     "denominator": "USD"
   },
   {
+    "id": "STRN/USD",
+    "type": "spot",
+    "base_coin": "STRN",
+    "quote_coin": "USD",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T14:12:59.593Z",
+    "internal_id": "spot-STRN-USD",
+    "symbol": "STRN",
+    "denominator": "USD"
+  },
+  {
     "id": "STX/EUR",
     "type": "spot",
     "base_coin": "STX",
@@ -22673,7 +22684,7 @@
     "internal_id": "spot-XION-EUR",
     "symbol": "XION",
     "denominator": "EUR",
-    "missing_since": "2026-12-08T12:49:06.794Z"
+    "end_date": "2026-12-08T12:49:06.794Z"
   },
   {
     "id": "XION/USD",
@@ -22685,7 +22696,7 @@
     "internal_id": "spot-XION-USD",
     "symbol": "XION",
     "denominator": "USD",
-    "missing_since": "2026-12-08T12:49:06.794Z"
+    "end_date": "2026-12-08T12:49:06.794Z"
   },
   {
     "id": "XL1/EUR",

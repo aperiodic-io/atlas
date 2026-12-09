@@ -707,6 +707,21 @@
     "end_date": "2026-11-18T08:00:00.000Z"
   },
   {
+    "id": "ANUU-USDT",
+    "type": "perpetual",
+    "base_coin": "ANUU",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T00:00:00.000Z",
+    "internal_id": "perpetual-ANUU-USDT:USDT",
+    "symbol": "ANUU",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "APD-USDT",
     "type": "perpetual",
     "base_coin": "APD",
@@ -2790,6 +2805,21 @@
     "first_capture": "2026-09-20T00:00:00.000Z",
     "internal_id": "perpetual-CYPH-USDT:USDT",
     "symbol": "CYPH",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "DAMD-USDT",
+    "type": "perpetual",
+    "base_coin": "DAMD",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T00:00:00.000Z",
+    "internal_id": "perpetual-DAMD-USDT:USDT",
+    "symbol": "DAMD",
     "denominator": "USDT",
     "margin": "USDT"
   },
@@ -8023,6 +8053,21 @@
     "denominator": "USDT",
     "margin": "USDT",
     "end_date": "2026-11-20T08:00:00.000Z"
+  },
+  {
+    "id": "RBLX-USDT",
+    "type": "perpetual",
+    "base_coin": "RBLX",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T00:00:00.000Z",
+    "internal_id": "perpetual-RBLX-USDT:USDT",
+    "symbol": "RBLX",
+    "denominator": "USDT",
+    "margin": "USDT"
   },
   {
     "id": "RDDT-USDT",

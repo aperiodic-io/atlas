@@ -1744,6 +1744,30 @@
     "unified_id": "perpetual-AMZU-USDT:USDT"
   },
   {
+    "id": "ANDDUSDT",
+    "type": "perpetual",
+    "base_coin": "ANDD",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-08T11:39:53.229Z",
+    "internal_id": "perpetual-ANDD-USDT:USDT",
+    "symbol": "ANDD",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 43003,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "ANDD",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-ANDD-USDT:USDT"
+  },
+  {
     "id": "ANETUSDT",
     "type": "perpetual",
     "base_coin": "ANET",
@@ -1907,6 +1931,30 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-ANT.EQUITY-USDT:USDT"
+  },
+  {
+    "id": "ANUUUSDT",
+    "type": "perpetual",
+    "base_coin": "ANUU",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-08T11:39:50.112Z",
+    "internal_id": "perpetual-ANUU-USDT:USDT",
+    "symbol": "ANUU",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 43004,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "ANUU",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-ANUU-USDT:USDT"
   },
   {
     "id": "APDUSDT",
@@ -2840,6 +2888,26 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-AVNT-USDT:USDT"
+  },
+  {
+    "id": "AVUVUSDT",
+    "type": "perpetual",
+    "base_coin": "AVUV",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-08T11:39:35.590Z",
+    "internal_id": "perpetual-AVUV-USDT:USDT",
+    "symbol": "AVUV",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "AVUV",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-AVUV-USDT:USDT"
   },
   {
     "id": "AWEUSDT",
@@ -6670,6 +6738,30 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-CYS-USDT:USDT"
+  },
+  {
+    "id": "DAMDUSDT",
+    "type": "perpetual",
+    "base_coin": "DAMD",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-08T11:39:57.979Z",
+    "internal_id": "perpetual-DAMD-USDT:USDT",
+    "symbol": "DAMD",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 43001,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "DAMD",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-DAMD-USDT:USDT"
   },
   {
     "id": "DARKUSDT",
@@ -16100,6 +16192,30 @@
     "unified_id": "perpetual-NVDL-USDT:USDT"
   },
   {
+    "id": "NVDUSDT",
+    "type": "perpetual",
+    "base_coin": "NVD",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-08T11:39:55.368Z",
+    "internal_id": "perpetual-NVD-USDT:USDT",
+    "symbol": "NVD",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 43002,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "NVD",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-NVD-USDT:USDT"
+  },
+  {
     "id": "NVOUSDT",
     "type": "perpetual",
     "base_coin": "NVO",
@@ -20984,6 +21100,26 @@
     "unified_id": "perpetual-SPK-USDT:USDT"
   },
   {
+    "id": "SPMOUSDT",
+    "type": "perpetual",
+    "base_coin": "SPMO",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-08T11:39:37.904Z",
+    "internal_id": "perpetual-SPMO-USDT:USDT",
+    "symbol": "SPMO",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "SPMO",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-SPMO-USDT:USDT"
+  },
+  {
     "id": "SPOTUSDT",
     "type": "perpetual",
     "base_coin": "SPOT",
@@ -21026,6 +21162,26 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-SPX-USDT:USDT"
+  },
+  {
+    "id": "SPYMUSDT",
+    "type": "perpetual",
+    "base_coin": "SPYM",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-08T11:39:40.596Z",
+    "internal_id": "perpetual-SPYM-USDT:USDT",
+    "symbol": "SPYM",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "SPYM",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-SPYM-USDT:USDT"
   },
   {
     "id": "SPYUSDT",
@@ -24075,6 +24231,26 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-VVV-USDT:USDT"
+  },
+  {
+    "id": "VXUSUSDT",
+    "type": "perpetual",
+    "base_coin": "VXUS",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-08T11:39:33.379Z",
+    "internal_id": "perpetual-VXUS-USDT:USDT",
+    "symbol": "VXUS",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "VXUS",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-VXUS-USDT:USDT"
   },
   {
     "id": "WALSINUSDT",

@@ -3217,7 +3217,7 @@
     ],
     "cmc_id": 29335,
     "base_asset_id": "PIXEL",
-    "base_asset_match": "cmc_market_pair",
+    "base_asset_match": "cross_venue_consensus",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-PIXEL-USDC:USDC"
@@ -9108,6 +9108,20 @@
     "unified_id": "perpetual-ANT.EQUITY-USDC:USDC"
   },
   {
+    "id": "xyz:APP",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-09T14:08:58.963Z",
+    "internal_id": "perpetual-XYZ:APP-USDC:USDC",
+    "symbol": "XYZ:APP",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC"
+  },
+  {
     "id": "xyz:ARM",
     "type": "perpetual",
     "internal_id": "perpetual-XYZ:ARM-USDC:USDC",
@@ -9430,6 +9444,20 @@
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-CL-USDC:USDC"
+  },
+  {
+    "id": "xyz:COHR",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-09T14:08:58.963Z",
+    "internal_id": "perpetual-XYZ:COHR-USDC:USDC",
+    "symbol": "XYZ:COHR",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC"
   },
   {
     "id": "xyz:COIN",
@@ -11542,6 +11570,20 @@
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-STRC-USDC:USDC"
+  },
+  {
+    "id": "xyz:STX",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-09T14:08:58.963Z",
+    "internal_id": "perpetual-XYZ:STX-USDC:USDC",
+    "symbol": "XYZ:STX",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC"
   },
   {
     "id": "xyz:TLT",

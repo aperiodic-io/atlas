@@ -1239,6 +1239,21 @@
     "margin": "USDT"
   },
   {
+    "id": "ANUU_USDT",
+    "type": "perpetual",
+    "base_coin": "ANUU",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-09T10:43:00Z",
+    "internal_id": "perpetual-ANUU-USDT:USDT",
+    "symbol": "ANUU",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "AONSTOCK_USDT",
     "type": "perpetual",
     "base_coin": "AONSTOCK",
@@ -3492,7 +3507,7 @@
     "symbol": "CARTSTOCK",
     "denominator": "USDT",
     "margin": "USDT",
-    "missing_since": "2026-12-08T12:45:26.981Z"
+    "end_date": "2026-12-08T12:45:26.981Z"
   },
   {
     "id": "CARV_USDT",
@@ -7092,7 +7107,7 @@
     "symbol": "FTAISTOCK",
     "denominator": "USDT",
     "margin": "USDT",
-    "missing_since": "2026-12-08T12:45:26.981Z"
+    "end_date": "2026-12-08T12:45:26.981Z"
   },
   {
     "id": "FTNTSTOCK_USDT",
@@ -7606,7 +7621,7 @@
     "symbol": "GPNSTOCK",
     "denominator": "USDT",
     "margin": "USDT",
-    "missing_since": "2026-12-08T12:45:26.981Z"
+    "end_date": "2026-12-08T12:45:26.981Z"
   },
   {
     "id": "GPROSTOCK_USDT",
@@ -9954,7 +9969,7 @@
     "symbol": "KOR",
     "denominator": "USDT",
     "margin": "USDT",
-    "missing_since": "2026-12-08T12:45:26.981Z"
+    "end_date": "2026-12-08T12:45:26.981Z"
   },
   {
     "id": "KOSPI_USDT",
@@ -11798,7 +11813,7 @@
     "symbol": "MTZSTOCK",
     "denominator": "USDT",
     "margin": "USDT",
-    "missing_since": "2026-12-08T12:45:26.981Z"
+    "end_date": "2026-12-08T12:45:26.981Z"
   },
   {
     "id": "MUBARAK_USDT",
@@ -14948,7 +14963,7 @@
     "symbol": "RRCSTOCK",
     "denominator": "USDT",
     "margin": "USDT",
-    "missing_since": "2026-12-08T12:45:26.981Z"
+    "end_date": "2026-12-08T12:45:26.981Z"
   },
   {
     "id": "RSR_USDT",
@@ -16811,6 +16826,21 @@
     "margin": "USDT"
   },
   {
+    "id": "STRN_USDT",
+    "type": "perpetual",
+    "base_coin": "STRN",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T11:10:00Z",
+    "internal_id": "perpetual-STRN-USDT:USDT",
+    "symbol": "STRN",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "STXSTOCK_USDT",
     "type": "perpetual",
     "base_coin": "STXSTOCK",
@@ -17926,7 +17956,7 @@
     "symbol": "TSNSTOCK",
     "denominator": "USDT",
     "margin": "USDT",
-    "missing_since": "2026-12-08T12:45:26.981Z"
+    "end_date": "2026-12-08T12:45:26.981Z"
   },
   {
     "id": "TSTOCK_USDT",
@@ -18727,6 +18757,21 @@
     "first_capture": "2025-07-10T10:13:00Z",
     "internal_id": "perpetual-VELVET-USDT:USDT",
     "symbol": "VELVET",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "VERONA_USDT",
+    "type": "perpetual",
+    "base_coin": "VERONA",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T11:14:00Z",
+    "internal_id": "perpetual-VERONA-USDT:USDT",
+    "symbol": "VERONA",
     "denominator": "USDT",
     "margin": "USDT"
   },

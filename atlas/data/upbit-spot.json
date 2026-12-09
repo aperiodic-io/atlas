@@ -952,6 +952,17 @@
     "denominator": "BTC"
   },
   {
+    "id": "BTC-CLEAR",
+    "type": "spot",
+    "base_coin": "CLEAR",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T14:13:01.141Z",
+    "internal_id": "spot-CLEAR-BTC",
+    "symbol": "CLEAR",
+    "denominator": "BTC"
+  },
+  {
     "id": "BTC-COMP",
     "type": "spot",
     "base_coin": "COMP",
@@ -993,7 +1004,8 @@
     "first_capture": "2025-10-22T00:00:00.000Z",
     "internal_id": "spot-CPOOL-BTC",
     "symbol": "CPOOL",
-    "denominator": "BTC"
+    "denominator": "BTC",
+    "missing_since": "2026-12-09T14:13:01.141Z"
   },
   {
     "id": "BTC-CRO",
@@ -2096,6 +2108,17 @@
     "end_date": "2026-09-15T00:00:00.000Z",
     "internal_id": "spot-JASMY-BTC",
     "symbol": "JASMY",
+    "denominator": "BTC"
+  },
+  {
+    "id": "BTC-JOE",
+    "type": "spot",
+    "base_coin": "JOE",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T14:13:01.141Z",
+    "internal_id": "spot-JOE-BTC",
+    "symbol": "JOE",
     "denominator": "BTC"
   },
   {
@@ -4503,6 +4526,17 @@
     "denominator": "BTC"
   },
   {
+    "id": "BTC-VERONA",
+    "type": "spot",
+    "base_coin": "VERONA",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T14:13:01.141Z",
+    "internal_id": "spot-VERONA-BTC",
+    "symbol": "VERONA",
+    "denominator": "BTC"
+  },
+  {
     "id": "BTC-VET",
     "type": "spot",
     "base_coin": "VET",
@@ -5663,6 +5697,17 @@
     "denominator": "KRW"
   },
   {
+    "id": "KRW-CLEAR",
+    "type": "spot",
+    "base_coin": "CLEAR",
+    "quote_coin": "KRW",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T14:13:01.141Z",
+    "internal_id": "spot-CLEAR-KRW",
+    "symbol": "CLEAR",
+    "denominator": "KRW"
+  },
+  {
     "id": "KRW-COMP",
     "type": "spot",
     "base_coin": "COMP",
@@ -5704,7 +5749,8 @@
     "first_capture": "2025-10-22T00:00:00.000Z",
     "internal_id": "spot-CPOOL-KRW",
     "symbol": "CPOOL",
-    "denominator": "KRW"
+    "denominator": "KRW",
+    "missing_since": "2026-12-09T14:13:01.141Z"
   },
   {
     "id": "KRW-CRE",
@@ -6519,6 +6565,17 @@
     "first_capture": "2021-03-03T00:00:00.000Z",
     "internal_id": "spot-IOTA-KRW",
     "symbol": "IOTA",
+    "denominator": "KRW"
+  },
+  {
+    "id": "KRW-IOTX",
+    "type": "spot",
+    "base_coin": "IOTX",
+    "quote_coin": "KRW",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T14:13:01.141Z",
+    "internal_id": "spot-IOTX-KRW",
+    "symbol": "IOTX",
     "denominator": "KRW"
   },
   {
@@ -9460,6 +9517,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "USDT-CLEAR",
+    "type": "spot",
+    "base_coin": "CLEAR",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T14:13:01.141Z",
+    "internal_id": "spot-CLEAR-USDT",
+    "symbol": "CLEAR",
+    "denominator": "USDT"
+  },
+  {
     "id": "USDT-COW",
     "type": "spot",
     "base_coin": "COW",
@@ -9490,7 +9558,8 @@
     "first_capture": "2025-10-22T00:00:00.000Z",
     "internal_id": "spot-CPOOL-USDT",
     "symbol": "CPOOL",
-    "denominator": "USDT"
+    "denominator": "USDT",
+    "missing_since": "2026-12-09T14:13:01.141Z"
   },
   {
     "id": "USDT-CRV",
@@ -10116,6 +10185,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "USDT-IOTX",
+    "type": "spot",
+    "base_coin": "IOTX",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T14:13:01.141Z",
+    "internal_id": "spot-IOTX-USDT",
+    "symbol": "IOTX",
+    "denominator": "USDT"
+  },
+  {
     "id": "USDT-IP",
     "type": "spot",
     "first_capture": "2025-08-08T00:00:00.000Z",
@@ -10142,6 +10222,17 @@
     "end_date": "2026-09-15T00:00:00.000Z",
     "internal_id": "spot-JASMY-USDT",
     "symbol": "JASMY",
+    "denominator": "USDT"
+  },
+  {
+    "id": "USDT-JOE",
+    "type": "spot",
+    "base_coin": "JOE",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T14:13:01.141Z",
+    "internal_id": "spot-JOE-USDT",
+    "symbol": "JOE",
     "denominator": "USDT"
   },
   {
@@ -11679,6 +11770,17 @@
     "first_capture": "2024-12-17T00:00:00.000Z",
     "internal_id": "spot-VANA-USDT",
     "symbol": "VANA",
+    "denominator": "USDT"
+  },
+  {
+    "id": "USDT-VERONA",
+    "type": "spot",
+    "base_coin": "VERONA",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T14:13:01.141Z",
+    "internal_id": "spot-VERONA-USDT",
+    "symbol": "VERONA",
     "denominator": "USDT"
   },
   {

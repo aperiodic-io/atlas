@@ -1958,7 +1958,7 @@
       "DeFi"
     ],
     "base_asset_id": "ANDD",
-    "base_asset_match": "cross_venue_consensus",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-ANDD-USDT:USDT"
@@ -8486,7 +8486,7 @@
       "DeFi"
     ],
     "base_asset_id": "DAMD",
-    "base_asset_match": "cross_venue_consensus",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-DAMD-USDT:USDT"
@@ -25721,7 +25721,7 @@
     "cmc_id": 38707,
     "category": [],
     "base_asset_id": "RVV",
-    "base_asset_match": "cross_venue_consensus",
+    "base_asset_match": "venue_lineage",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-RVV-USDT:USDT"

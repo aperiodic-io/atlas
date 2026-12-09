@@ -13550,6 +13550,25 @@
     "end_date": "2023-08-05T00:00:00.000Z"
   },
   {
+    "id": "costbusdt",
+    "type": "spot",
+    "base_coin": "COSTB",
+    "quote_coin": "USDT",
+    "first_capture": "2026-12-09T14:08:52.983Z",
+    "internal_id": "spot-COSTB-USDT",
+    "symbol": "COSTB",
+    "denominator": "USDT",
+    "cmc_id": 43000,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "COSTB",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-COSTB-USDT"
+  },
+  {
     "id": "costry",
     "type": "spot",
     "internal_id": "spot-COS-TRY",
@@ -45154,7 +45173,6 @@
     "base_coin": "SNXXB",
     "cmc_id": 40880,
     "quote_coin": "USDT",
-    "missing_since": "2026-12-08T12:45:03.075Z",
     "base_asset_id": "SNXXB",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -55048,6 +55066,25 @@
     "unified_id": "spot-XEM-USDT"
   },
   {
+    "id": "xiaomibusdt",
+    "type": "spot",
+    "base_coin": "XIAOMIB",
+    "quote_coin": "USDT",
+    "first_capture": "2026-12-09T14:08:52.983Z",
+    "internal_id": "spot-XIAOMIB-USDT",
+    "symbol": "XIAOMIB",
+    "denominator": "USDT",
+    "cmc_id": 42999,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "XIAOMIB",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-XIAOMIB-USDT"
+  },
+  {
     "id": "xlmbnb",
     "type": "spot",
     "internal_id": "spot-XLM-BNB",
@@ -57198,6 +57235,25 @@
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "unified_id": "spot-ZHIPUB-USDT"
+  },
+  {
+    "id": "zhongjibusdt",
+    "type": "spot",
+    "base_coin": "ZHONGJIB",
+    "quote_coin": "USDT",
+    "first_capture": "2026-12-09T14:08:52.983Z",
+    "internal_id": "spot-ZHONGJIB-USDT",
+    "symbol": "ZHONGJIB",
+    "denominator": "USDT",
+    "cmc_id": 42998,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "ZHONGJIB",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-ZHONGJIB-USDT"
   },
   {
     "id": "zilbidr",

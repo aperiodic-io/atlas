@@ -19995,6 +19995,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "STRN-USDT",
+    "type": "spot",
+    "base_coin": "STRN",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T12:00:00.000Z",
+    "internal_id": "spot-STRN-USDT",
+    "symbol": "STRN",
+    "denominator": "USDT"
+  },
+  {
     "id": "STRONG-USDT",
     "type": "spot",
     "first_capture": "2022-08-16T00:00:00.000Z",
@@ -20611,6 +20622,17 @@
     "first_capture": "2024-06-05T00:00:00.000Z",
     "internal_id": "spot-TAIKO-USDT",
     "symbol": "TAIKO",
+    "denominator": "USDT"
+  },
+  {
+    "id": "TAKE-USDT",
+    "type": "spot",
+    "base_coin": "TAKE",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T10:00:00.000Z",
+    "internal_id": "spot-TAKE-USDT",
+    "symbol": "TAKE",
     "denominator": "USDT"
   },
   {
