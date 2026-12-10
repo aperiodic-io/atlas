@@ -2624,6 +2624,28 @@
     "denominator": "USD"
   },
   {
+    "id": "ponseur",
+    "type": "spot",
+    "base_coin": "PONS",
+    "quote_coin": "EUR",
+    "underlying": "crypto",
+    "first_capture": "2026-12-10T16:18:08.020Z",
+    "internal_id": "spot-PONS-EUR",
+    "symbol": "PONS",
+    "denominator": "EUR"
+  },
+  {
+    "id": "ponsusd",
+    "type": "spot",
+    "base_coin": "PONS",
+    "quote_coin": "USD",
+    "underlying": "crypto",
+    "first_capture": "2026-12-10T16:18:08.020Z",
+    "internal_id": "spot-PONS-USD",
+    "symbol": "PONS",
+    "denominator": "USD"
+  },
+  {
     "id": "popcateur",
     "type": "spot",
     "base_coin": "POPCAT",

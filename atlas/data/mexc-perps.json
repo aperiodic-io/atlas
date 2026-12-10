@@ -4084,6 +4084,21 @@
     "end_date": "2026-11-04T08:31:23.066Z"
   },
   {
+    "id": "CLAWDE_USDT",
+    "type": "perpetual",
+    "base_coin": "CLAWDE",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 100.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-10T03:22:00Z",
+    "internal_id": "perpetual-CLAWDE-USDT:USDT",
+    "symbol": "CLAWDE",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "CLO_USDT",
     "type": "perpetual",
     "base_coin": "CLO",
@@ -18091,6 +18106,21 @@
     "first_capture": "2026-06-12T10:50:00Z",
     "internal_id": "perpetual-TWLOSTOCK-USDT:USDT",
     "symbol": "TWLOSTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "TWO_USDT",
+    "type": "perpetual",
+    "base_coin": "TWO",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 100.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-10T12:00:00Z",
+    "internal_id": "perpetual-TWO-USDT:USDT",
+    "symbol": "TWO",
     "denominator": "USDT",
     "margin": "USDT"
   },

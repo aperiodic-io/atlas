@@ -8498,7 +8498,7 @@
       "Tokenized Stock"
     ],
     "base_asset_id": "STX.SEAGATE_TECHNOLOGY_HOLDINGS_PLC_DERIVATIVES",
-    "base_asset_match": "venue_reference",
+    "base_asset_match": "venue_lineage",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-STX.SEAGATE_TECHNOLOGY_HOLDINGS_PLC_DERIVATIVES-USDC:USDC"
@@ -8976,9 +8976,8 @@
       "DeFi",
       "Tokenized Stock"
     ],
-    "end_date": "2026-10-20T07:03:06.549Z",
     "base_asset_id": "ACN",
-    "base_asset_match": "venue_reference",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-ACN-USDC:USDC"
@@ -11582,8 +11581,16 @@
     "symbol": "XYZ:STX",
     "denominator": "USDC",
     "margin": "USDC",
+    "cmc_id": 40230,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "STX.SEAGATE_TECHNOLOGY_HOLDINGS_PLC_DERIVATIVES",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
-    "margin_asset_id": "USDC"
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-STX.SEAGATE_TECHNOLOGY_HOLDINGS_PLC_DERIVATIVES-USDC:USDC"
   },
   {
     "id": "xyz:TLT",

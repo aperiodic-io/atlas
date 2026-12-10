@@ -14133,7 +14133,7 @@
       "Tokenized Stock"
     ],
     "first_capture": "2026-05-28T00:00:00.000Z",
-    "missing_since": "2026-12-09T14:09:19.788Z",
+    "end_date": "2026-12-09T14:09:19.788Z",
     "base_asset_id": "PRESPCX",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -19803,7 +19803,9 @@
     "symbol": "RBN",
     "denominator": "USDT",
     "first_capture": "2024-11-08T00:00:00.000Z",
-    "end_date": "2025-01-03T00:00:00.000Z",
+    "base_coin": "rBN",
+    "quote_coin": "USDT",
+    "underlying": "equity",
     "quote_asset_id": "USDT"
   },
   {
@@ -54877,7 +54879,12 @@
     "internal_id": "spot-STRN-USDT",
     "symbol": "STRN",
     "denominator": "USDT",
-    "quote_asset_id": "USDT"
+    "cmc_id": 42982,
+    "category": [],
+    "base_asset_id": "STRN",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-STRN-USDT"
   },
   {
     "id": "STXUSDC",

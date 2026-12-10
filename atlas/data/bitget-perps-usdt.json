@@ -5478,6 +5478,23 @@
     "unified_id": "perpetual-CHZ-USDT:USDT"
   },
   {
+    "id": "CIBRUSDT",
+    "type": "perpetual",
+    "base_coin": "CIBR",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "unknown",
+    "first_capture": "2026-12-09T12:01:55.528Z",
+    "internal_id": "perpetual-CIBR-USDT:USDT",
+    "symbol": "CIBR",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT"
+  },
+  {
     "id": "CIENUSDT",
     "type": "perpetual",
     "base_coin": "CIEN",
@@ -10712,6 +10729,23 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-HONHAI-USDT:USDT"
+  },
+  {
+    "id": "HONUSDT",
+    "type": "perpetual",
+    "base_coin": "HON",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "unknown",
+    "first_capture": "2026-12-09T12:02:03.912Z",
+    "internal_id": "perpetual-HON-USDT:USDT",
+    "symbol": "HON",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT"
   },
   {
     "id": "HOODUSDT",
@@ -16109,6 +16143,23 @@
     "unified_id": "perpetual-NTRN-USDT:USDT"
   },
   {
+    "id": "NTSKUSDT",
+    "type": "perpetual",
+    "base_coin": "NTSK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "unknown",
+    "first_capture": "2026-12-09T12:01:57.818Z",
+    "internal_id": "perpetual-NTSK-USDT:USDT",
+    "symbol": "NTSK",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT"
+  },
+  {
     "id": "NULSUSDT",
     "type": "perpetual",
     "first_capture": "2024-11-08T00:00:00.000Z",
@@ -18416,6 +18467,23 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-QQQ-USDT:USDT"
+  },
+  {
+    "id": "QTUMETFUSDT",
+    "type": "perpetual",
+    "base_coin": "QTUMETF",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "unknown",
+    "first_capture": "2026-12-09T12:02:00.537Z",
+    "internal_id": "perpetual-QTUMETF-USDT:USDT",
+    "symbol": "QTUMETF",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT"
   },
   {
     "id": "QTUMUSDT",
@@ -21113,8 +21181,13 @@
     "symbol": "SPMO",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 43045,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
     "base_asset_id": "SPMO",
-    "base_asset_match": "venue_reference",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-SPMO-USDT:USDT"

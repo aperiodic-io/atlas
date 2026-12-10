@@ -404,15 +404,8 @@
     "symbol": "ACA",
     "denominator": "USDT",
     "margin": "USDT",
-    "cmc_id": 6756,
-    "category": [
-      "DeFi"
-    ],
-    "base_asset_id": "ACA",
-    "base_asset_match": "venue_lineage",
     "quote_asset_id": "USDT",
-    "margin_asset_id": "USDT",
-    "unified_id": "perpetual-ACA-USDT:USDT"
+    "margin_asset_id": "USDT"
   },
   {
     "id": "ACCELINK_USDT",
@@ -561,6 +554,7 @@
     "margin": "USDT",
     "cmc_id": 36492,
     "category": [],
+    "missing_since": "2026-12-10T16:17:52.348Z",
     "base_asset_id": "ACU",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -3873,6 +3867,7 @@
     "margin": "USDT",
     "cmc_id": 37387,
     "category": [],
+    "missing_since": "2026-12-10T16:17:52.348Z",
     "base_asset_id": "BAS",
     "base_asset_match": "cross_venue_consensus",
     "quote_asset_id": "USDT",
@@ -6990,6 +6985,7 @@
     "symbol": "CLAUDIA",
     "denominator": "USDT",
     "margin": "USDT",
+    "missing_since": "2026-12-10T16:17:52.348Z",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT"
   },
@@ -8647,6 +8643,7 @@
     "symbol": "DCTY",
     "denominator": "USDT",
     "margin": "USDT",
+    "missing_since": "2026-12-10T16:17:52.348Z",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT"
   },
@@ -15009,6 +15006,11 @@
     "symbol": "INTU",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 43046,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
     "base_asset_id": "INTU.EQUITY",
     "base_asset_match": "venue_reference",
     "quote_asset_id": "USDT",
@@ -18924,6 +18926,7 @@
     "symbol": "MIHAO",
     "denominator": "USDT",
     "margin": "USDT",
+    "missing_since": "2026-12-10T16:17:52.348Z",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT"
   },
@@ -28240,6 +28243,7 @@
     "margin": "USDT",
     "cmc_id": 37743,
     "category": [],
+    "missing_since": "2026-12-10T16:17:52.348Z",
     "base_asset_id": "STAR",
     "base_asset_match": "cross_venue_consensus",
     "quote_asset_id": "USDT",
@@ -28554,6 +28558,28 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-STRK-USDT:USDT"
+  },
+  {
+    "id": "STRN_USDT",
+    "type": "perpetual",
+    "base_coin": "STRN",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 10.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-09T14:13:36.000Z",
+    "internal_id": "perpetual-STRN-USDT:USDT",
+    "symbol": "STRN",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 42982,
+    "category": [],
+    "base_asset_id": "STRN",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-STRN-USDT:USDT"
   },
   {
     "id": "STX_USDT",
@@ -33410,6 +33436,7 @@
     "margin": "USDT",
     "cmc_id": 36933,
     "category": [],
+    "missing_since": "2026-12-10T16:17:52.348Z",
     "base_asset_id": "XNY",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -34837,6 +34864,7 @@
     "category": [
       "Memes"
     ],
+    "missing_since": "2026-12-10T16:17:52.348Z",
     "base_asset_id": "HAJIMI",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -34946,6 +34974,7 @@
     "symbol": "\u725b\u903c",
     "denominator": "USDT",
     "margin": "USDT",
+    "missing_since": "2026-12-10T16:17:52.348Z",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT"
   },

@@ -4095,7 +4095,7 @@
     "internal_id": "spot-GLMR-USD",
     "symbol": "GLMR",
     "denominator": "USD",
-    "missing_since": "2026-12-09T14:09:24.781Z"
+    "end_date": "2026-12-09T14:09:24.781Z"
   },
   {
     "id": "GLMR_USDT",
@@ -4475,7 +4475,7 @@
     "internal_id": "spot-HEI-USD",
     "symbol": "HEI",
     "denominator": "USD",
-    "missing_since": "2026-12-09T14:09:24.781Z"
+    "end_date": "2026-12-09T14:09:24.781Z"
   },
   {
     "id": "HEMI_USD",
@@ -6448,7 +6448,7 @@
     "internal_id": "spot-MOVR-USD",
     "symbol": "MOVR",
     "denominator": "USD",
-    "missing_since": "2026-12-09T14:09:24.781Z"
+    "end_date": "2026-12-09T14:09:24.781Z"
   },
   {
     "id": "MOVR_USDT",
@@ -6468,7 +6468,8 @@
     "first_capture": "2022-11-01T00:00:00.000Z",
     "internal_id": "spot-MTD-USD",
     "symbol": "MTD",
-    "denominator": "USD"
+    "denominator": "USD",
+    "missing_since": "2026-12-10T16:18:08.249Z"
   },
   {
     "id": "MTD_USDC",
@@ -6605,7 +6606,7 @@
     "internal_id": "spot-NEON-USD",
     "symbol": "NEON",
     "denominator": "USD",
-    "missing_since": "2026-12-09T14:09:24.781Z"
+    "end_date": "2026-12-09T14:09:24.781Z"
   },
   {
     "id": "NEON_USDT",
@@ -6617,7 +6618,7 @@
     "internal_id": "spot-NEON-USDT",
     "symbol": "NEON",
     "denominator": "USDT",
-    "missing_since": "2026-12-09T14:09:24.781Z"
+    "end_date": "2026-12-09T14:09:24.781Z"
   },
   {
     "id": "NEO_BTC",
@@ -9971,7 +9972,7 @@
     "internal_id": "spot-VOXEL-USD",
     "symbol": "VOXEL",
     "denominator": "USD",
-    "missing_since": "2026-12-09T14:09:24.781Z"
+    "end_date": "2026-12-09T14:09:24.781Z"
   },
   {
     "id": "VOXEL_USDT",
@@ -9983,7 +9984,7 @@
     "internal_id": "spot-VOXEL-USDT",
     "symbol": "VOXEL",
     "denominator": "USDT",
-    "missing_since": "2026-12-09T14:09:24.781Z"
+    "end_date": "2026-12-09T14:09:24.781Z"
   },
   {
     "id": "VRA_USD",
