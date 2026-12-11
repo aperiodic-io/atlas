@@ -2064,6 +2064,22 @@
     "quote_asset_id": "USDT"
   },
   {
+    "id": "AGT_USDT",
+    "type": "spot",
+    "base_coin": "AGT",
+    "quote_coin": "USDT",
+    "first_capture": "2026-12-11T11:00:00.000Z",
+    "internal_id": "spot-AGT-USDT",
+    "symbol": "AGT",
+    "denominator": "USDT",
+    "cmc_id": 36195,
+    "category": [],
+    "base_asset_id": "AGT",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-AGT-USDT"
+  },
+  {
     "id": "AG_USDT",
     "type": "spot",
     "internal_id": "spot-AG-USDT",
@@ -53845,6 +53861,22 @@
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "unified_id": "spot-PRCL-USDT"
+  },
+  {
+    "id": "PREDICT_USDT",
+    "type": "spot",
+    "base_coin": "PREDICT",
+    "quote_coin": "USDT",
+    "first_capture": "2026-12-11T10:00:00.000Z",
+    "internal_id": "spot-PREDICT-USDT",
+    "symbol": "PREDICT",
+    "denominator": "USDT",
+    "cmc_id": 42642,
+    "category": [],
+    "base_asset_id": "PREDICT",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-PREDICT-USDT"
   },
   {
     "id": "PRIDE_USDT",

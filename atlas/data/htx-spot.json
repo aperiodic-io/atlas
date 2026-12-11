@@ -8318,6 +8318,17 @@
     "denominator": "BTC"
   },
   {
+    "id": "gnotusdt",
+    "type": "spot",
+    "base_coin": "GNOT",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-11T10:00:00.000Z",
+    "internal_id": "spot-GNOT-USDT",
+    "symbol": "GNOT",
+    "denominator": "USDT"
+  },
+  {
     "id": "gnousdt",
     "type": "spot",
     "base_coin": "GNO",
@@ -15439,6 +15450,17 @@
     "first_capture": "2024-04-16T00:00:00.000Z",
     "internal_id": "spot-PRCL-USDT",
     "symbol": "PRCL",
+    "denominator": "USDT"
+  },
+  {
+    "id": "predictusdt",
+    "type": "spot",
+    "base_coin": "PREDICT",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-11T12:00:00.000Z",
+    "internal_id": "spot-PREDICT-USDT",
+    "symbol": "PREDICT",
     "denominator": "USDT"
   },
   {

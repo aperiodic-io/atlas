@@ -3128,7 +3128,7 @@
     "denominator": "AUD",
     "underlying": "crypto",
     "first_capture": "2026-04-22T00:00:00.000Z",
-    "missing_since": "2026-12-10T16:17:48.386Z",
+    "end_date": "2026-12-10T16:17:48.386Z",
     "quote_asset_id": "AUD"
   },
   {
@@ -3149,7 +3149,7 @@
     "denominator": "USDT",
     "underlying": "crypto",
     "first_capture": "2026-04-22T00:00:00.000Z",
-    "missing_since": "2026-12-10T16:17:48.386Z",
+    "end_date": "2026-12-10T16:17:48.386Z",
     "quote_asset_id": "USDT"
   },
   {
@@ -19811,6 +19811,7 @@
       "Lending & Borrowing"
     ],
     "cmc_id": 29296,
+    "missing_since": "2026-12-11T17:32:40.092Z",
     "base_asset_id": "NAVX",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "EUR",
@@ -19847,6 +19848,7 @@
       "Lending & Borrowing"
     ],
     "cmc_id": 29296,
+    "missing_since": "2026-12-11T17:32:40.092Z",
     "base_asset_id": "NAVX",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
@@ -25050,6 +25052,7 @@
       "Real World Assets Protocols"
     ],
     "cmc_id": 2577,
+    "missing_since": "2026-12-11T17:32:40.092Z",
     "base_asset_id": "RVN",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "EUR",
@@ -25084,6 +25087,7 @@
       "Real World Assets Protocols"
     ],
     "cmc_id": 2577,
+    "missing_since": "2026-12-11T17:32:40.092Z",
     "base_asset_id": "RVN",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",

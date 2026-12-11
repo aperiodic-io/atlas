@@ -39447,6 +39447,38 @@
     "quote_asset_id": "BTC"
   },
   {
+    "id": "predictusdc",
+    "type": "spot",
+    "base_coin": "PREDICT",
+    "quote_coin": "USDC",
+    "first_capture": "2026-12-11T17:32:29.612Z",
+    "internal_id": "spot-PREDICT-USDC",
+    "symbol": "PREDICT",
+    "denominator": "USDC",
+    "cmc_id": 42642,
+    "category": [],
+    "base_asset_id": "PREDICT",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "USDC",
+    "unified_id": "spot-PREDICT-USDC"
+  },
+  {
+    "id": "predictusdt",
+    "type": "spot",
+    "base_coin": "PREDICT",
+    "quote_coin": "USDT",
+    "first_capture": "2026-12-11T17:32:29.612Z",
+    "internal_id": "spot-PREDICT-USDT",
+    "symbol": "PREDICT",
+    "denominator": "USDT",
+    "cmc_id": 42642,
+    "category": [],
+    "base_asset_id": "PREDICT",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-PREDICT-USDT"
+  },
+  {
     "id": "prombnb",
     "type": "spot",
     "internal_id": "spot-PROM-BNB",

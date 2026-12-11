@@ -887,6 +887,31 @@
     "unified_id": "future-BTC-USD:BTC-20260601"
   },
   {
+    "id": "BTCUSDM27",
+    "type": "future",
+    "base_coin": "BTC",
+    "quote_coin": "USD",
+    "settle_coin": "BTC",
+    "quantity_unit": "quote",
+    "contract_size": 1.0,
+    "underlying": "crypto",
+    "first_capture": "2026-12-11T08:00:00.000Z",
+    "delivery_date": "2027-06-25T08:00:00+00:00",
+    "internal_id": "future-BTC-USD:BTC-20270625",
+    "symbol": "BTC",
+    "denominator": "USD",
+    "margin": "BTC",
+    "cmc_id": 1,
+    "category": [
+      "Layer 1"
+    ],
+    "base_asset_id": "BTC",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USD",
+    "margin_asset_id": "BTC",
+    "unified_id": "future-BTC-USD:BTC-20270625"
+  },
+  {
     "id": "BTCUSDT-01AUG25",
     "type": "future",
     "internal_id": "future-BTC-USDT:USDT-20250801",
@@ -905,6 +930,31 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "future-BTC-USDT:USDT-20250801"
+  },
+  {
+    "id": "BTCUSDT-01JAN27",
+    "type": "future",
+    "base_coin": "BTC",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "crypto",
+    "first_capture": "2026-12-11T08:00:00.000Z",
+    "delivery_date": "2027-01-01T08:00:00+00:00",
+    "internal_id": "future-BTC-USDT:USDT-20270101",
+    "symbol": "BTC",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 1,
+    "category": [
+      "Layer 1"
+    ],
+    "base_asset_id": "BTC",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-BTC-USDT:USDT-20270101"
   },
   {
     "id": "BTCUSDT-01MAY26",
@@ -1541,6 +1591,7 @@
     "category": [
       "Layer 1"
     ],
+    "end_date": "2026-12-11T08:00:00.000Z",
     "base_asset_id": "BTC",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -3238,6 +3289,31 @@
     "unified_id": "future-BTC-USD:BTC-20261225"
   },
   {
+    "id": "DOGEUSDT-01JAN27",
+    "type": "future",
+    "base_coin": "DOGE",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "crypto",
+    "first_capture": "2026-12-11T08:00:00.000Z",
+    "delivery_date": "2027-01-01T08:00:00+00:00",
+    "internal_id": "future-DOGE-USDT:USDT-20270101",
+    "symbol": "DOGE",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 74,
+    "category": [
+      "Memes"
+    ],
+    "base_asset_id": "DOGE",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-DOGE-USDT:USDT-20270101"
+  },
+  {
     "id": "DOGEUSDT-01MAY26",
     "type": "future",
     "internal_id": "future-DOGE-USDT:USDT-20260501",
@@ -3672,6 +3748,7 @@
     "category": [
       "Memes"
     ],
+    "end_date": "2026-12-11T08:00:00.000Z",
     "base_asset_id": "DOGE",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -5517,6 +5594,32 @@
     "unified_id": "future-ETH-USD:ETH-20260601"
   },
   {
+    "id": "ETHUSDM27",
+    "type": "future",
+    "base_coin": "ETH",
+    "quote_coin": "USD",
+    "settle_coin": "ETH",
+    "quantity_unit": "quote",
+    "contract_size": 1.0,
+    "underlying": "crypto",
+    "first_capture": "2026-12-11T08:00:00.000Z",
+    "delivery_date": "2027-06-25T08:00:00+00:00",
+    "internal_id": "future-ETH-USD:ETH-20270625",
+    "symbol": "ETH",
+    "denominator": "USD",
+    "margin": "ETH",
+    "cmc_id": 1027,
+    "category": [
+      "Layer 1",
+      "Smart Contracts"
+    ],
+    "base_asset_id": "ETH",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USD",
+    "margin_asset_id": "ETH",
+    "unified_id": "future-ETH-USD:ETH-20270625"
+  },
+  {
     "id": "ETHUSDT-01AUG25",
     "type": "future",
     "internal_id": "future-ETH-USDT:USDT-20250801",
@@ -5536,6 +5639,32 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "future-ETH-USDT:USDT-20250801"
+  },
+  {
+    "id": "ETHUSDT-01JAN27",
+    "type": "future",
+    "base_coin": "ETH",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "crypto",
+    "first_capture": "2026-12-11T08:00:00.000Z",
+    "delivery_date": "2027-01-01T08:00:00+00:00",
+    "internal_id": "future-ETH-USDT:USDT-20270101",
+    "symbol": "ETH",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 1027,
+    "category": [
+      "Layer 1",
+      "Smart Contracts"
+    ],
+    "base_asset_id": "ETH",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-ETH-USDT:USDT-20270101"
   },
   {
     "id": "ETHUSDT-01MAY26",
@@ -6202,6 +6331,7 @@
       "Layer 1",
       "Smart Contracts"
     ],
+    "end_date": "2026-12-11T08:00:00.000Z",
     "base_asset_id": "ETH",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -7977,6 +8107,32 @@
     "unified_id": "future-ETH-USD:ETH-20261225"
   },
   {
+    "id": "HYPEUSDT-01JAN27",
+    "type": "future",
+    "base_coin": "HYPE",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "crypto",
+    "first_capture": "2026-12-11T08:00:00.000Z",
+    "delivery_date": "2027-01-01T08:00:00+00:00",
+    "internal_id": "future-HYPE-USDT:USDT-20270101",
+    "symbol": "HYPE",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 32196,
+    "category": [
+      "DeFi",
+      "Layer 1"
+    ],
+    "base_asset_id": "HYPE",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-HYPE-USDT:USDT-20270101"
+  },
+  {
     "id": "HYPEUSDT-02OCT26",
     "type": "future",
     "base_coin": "HYPE",
@@ -8158,6 +8314,7 @@
       "DeFi",
       "Layer 1"
     ],
+    "end_date": "2026-12-11T08:00:00.000Z",
     "base_asset_id": "HYPE",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -8565,6 +8722,31 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "future-HYPE-USDT:USDT-20261030"
+  },
+  {
+    "id": "MNTUSDT-01JAN27",
+    "type": "future",
+    "base_coin": "MNT",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "crypto",
+    "first_capture": "2026-12-11T08:00:00.000Z",
+    "delivery_date": "2027-01-01T08:00:00+00:00",
+    "internal_id": "future-MNT-USDT:USDT-20270101",
+    "symbol": "MNT",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 27075,
+    "category": [
+      "Layer 2"
+    ],
+    "base_asset_id": "MNT",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-MNT-USDT:USDT-20270101"
   },
   {
     "id": "MNTUSDT-01MAY26",
@@ -9001,6 +9183,7 @@
     "category": [
       "Layer 2"
     ],
+    "end_date": "2026-12-11T08:00:00.000Z",
     "base_asset_id": "MNT",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -10213,6 +10396,31 @@
     "unified_id": "future-SOL-USDT:USDT-20250801"
   },
   {
+    "id": "SOLUSDT-01JAN27",
+    "type": "future",
+    "base_coin": "SOL",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "crypto",
+    "first_capture": "2026-12-11T08:00:00.000Z",
+    "delivery_date": "2027-01-01T08:00:00+00:00",
+    "internal_id": "future-SOL-USDT:USDT-20270101",
+    "symbol": "SOL",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 5426,
+    "category": [
+      "Layer 1"
+    ],
+    "base_asset_id": "SOL",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-SOL-USDT:USDT-20270101"
+  },
+  {
     "id": "SOLUSDT-01MAY26",
     "type": "future",
     "internal_id": "future-SOL-USDT:USDT-20260501",
@@ -10847,6 +11055,7 @@
     "category": [
       "Layer 1"
     ],
+    "end_date": "2026-12-11T08:00:00.000Z",
     "base_asset_id": "SOL",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -12193,6 +12402,31 @@
     "unified_id": "future-SOL-USDT:USDT-20251031"
   },
   {
+    "id": "XAUTUSDT-01JAN27",
+    "type": "future",
+    "base_coin": "XAUT",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "crypto",
+    "first_capture": "2026-12-11T08:00:00.000Z",
+    "delivery_date": "2027-01-01T08:00:00+00:00",
+    "internal_id": "future-XAUT-USDT:USDT-20270101",
+    "symbol": "XAUT",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 5176,
+    "category": [
+      "Real World Assets Protocols"
+    ],
+    "base_asset_id": "XAUT",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-XAUT-USDT:USDT-20270101"
+  },
+  {
     "id": "XAUTUSDT-01MAY26",
     "type": "future",
     "internal_id": "future-XAUT-USDT:USDT-20260501",
@@ -12507,6 +12741,7 @@
     "category": [
       "Real World Assets Protocols"
     ],
+    "end_date": "2026-12-11T08:00:00.000Z",
     "base_asset_id": "XAUT",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -13133,6 +13368,29 @@
     "unified_id": "future-XAUT-USDT:USDT-20260731"
   },
   {
+    "id": "XRPUSDT-01JAN27",
+    "type": "future",
+    "base_coin": "XRP",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "crypto",
+    "first_capture": "2026-12-11T08:00:00.000Z",
+    "delivery_date": "2027-01-01T08:00:00+00:00",
+    "internal_id": "future-XRP-USDT:USDT-20270101",
+    "symbol": "XRP",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 52,
+    "category": [],
+    "base_asset_id": "XRP",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-XRP-USDT:USDT-20270101"
+  },
+  {
     "id": "XRPUSDT-01MAY26",
     "type": "future",
     "internal_id": "future-XRP-USDT:USDT-20260501",
@@ -13527,6 +13785,7 @@
     "margin": "USDT",
     "cmc_id": 52,
     "category": [],
+    "end_date": "2026-12-11T08:00:00.000Z",
     "base_asset_id": "XRP",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",

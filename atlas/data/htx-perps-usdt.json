@@ -1728,7 +1728,8 @@
     "internal_id": "perpetual-BONK-USDT:USDT",
     "symbol": "BONK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "end_date": "2026-12-11T08:00:00.000Z"
   },
   {
     "id": "BOT-USDT",
@@ -2459,6 +2460,21 @@
     "margin": "USDT"
   },
   {
+    "id": "CORZ-USDT",
+    "type": "perpetual",
+    "base_coin": "CORZ",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-11T00:00:00.000Z",
+    "internal_id": "perpetual-CORZ-USDT:USDT",
+    "symbol": "CORZ",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "COST-USDT",
     "type": "perpetual",
     "base_coin": "COST",
@@ -2686,7 +2702,8 @@
     "internal_id": "perpetual-CT-USDT:USDT",
     "symbol": "CT",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "end_date": "2026-12-11T08:00:00.000Z"
   },
   {
     "id": "CTR-USDT",
@@ -2799,7 +2816,7 @@
     "base_coin": "CYPH",
     "quote_coin": "USDT",
     "margin_asset": "USDT",
-    "contract_size": 1.0,
+    "contract_size": 0.1,
     "quantity_unit": "base",
     "underlying": "crypto",
     "first_capture": "2026-09-20T00:00:00.000Z",
@@ -3694,7 +3711,8 @@
     "internal_id": "perpetual-FLOKI-USDT:USDT",
     "symbol": "FLOKI",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "end_date": "2026-12-11T08:00:00.000Z"
   },
   {
     "id": "FLOW-USDT",
@@ -4860,7 +4878,8 @@
     "margin_asset": "USDT",
     "contract_size": 1000.0,
     "quantity_unit": "base",
-    "underlying": "crypto"
+    "underlying": "crypto",
+    "end_date": "2026-12-11T08:00:00.000Z"
   },
   {
     "id": "IOTA-USDT",
@@ -5459,6 +5478,21 @@
     "first_capture": "2026-08-14T00:00:00.000Z",
     "internal_id": "perpetual-LGELECTRONICS-USDT:USDT",
     "symbol": "LGELECTRONICS",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "LI-USDT",
+    "type": "perpetual",
+    "base_coin": "LI",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-11T00:00:00.000Z",
+    "internal_id": "perpetual-LI-USDT:USDT",
+    "symbol": "LI",
     "denominator": "USDT",
     "margin": "USDT"
   },
@@ -8252,7 +8286,8 @@
     "internal_id": "perpetual-RLC-USDT:USDT",
     "symbol": "RLC",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "end_date": "2026-12-11T08:00:00.000Z"
   },
   {
     "id": "RLS-USDT",
@@ -10600,7 +10635,8 @@
     "internal_id": "perpetual-WAL-USDT:USDT",
     "symbol": "WAL",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "end_date": "2026-12-11T08:00:00.000Z"
   },
   {
     "id": "WAVES-USDT",

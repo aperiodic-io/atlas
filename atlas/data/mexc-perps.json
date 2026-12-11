@@ -4446,6 +4446,21 @@
     "margin": "USDT"
   },
   {
+    "id": "CPRTSTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "CPRTSTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-11T13:00:00Z",
+    "internal_id": "perpetual-CPRTSTOCK-USDT:USDT",
+    "symbol": "CPRTSTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "CP_USDT",
     "type": "perpetual",
     "base_coin": "CP",
@@ -5078,6 +5093,21 @@
     "first_capture": "2026-12-01T11:30:00Z",
     "internal_id": "perpetual-DECKSTOCK-USDT:USDT",
     "symbol": "DECKSTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "DEEPSEEKSTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "DEEPSEEKSTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.001,
+    "quantity_unit": "base",
+    "underlying": "pre_market",
+    "first_capture": "2026-12-11T13:18:00Z",
+    "internal_id": "perpetual-DEEPSEEKSTOCK-USDT:USDT",
+    "symbol": "DEEPSEEKSTOCK",
     "denominator": "USDT",
     "margin": "USDT"
   },
@@ -5988,7 +6018,8 @@
     "internal_id": "perpetual-ENA-USD1:USD1",
     "symbol": "ENA",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-11T17:33:36.146Z"
   },
   {
     "id": "ENA_USDC",
@@ -11904,7 +11935,8 @@
     "internal_id": "perpetual-MUSTOCK-USD1:USD1",
     "symbol": "MUSTOCK",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-11T17:33:36.146Z"
   },
   {
     "id": "MUSTOCK_USDC",
@@ -12084,7 +12116,8 @@
     "internal_id": "perpetual-NAS100-USD1:USD1",
     "symbol": "NAS100",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-11T17:33:36.146Z"
   },
   {
     "id": "NAS100_USDT",
@@ -12144,7 +12177,8 @@
     "internal_id": "perpetual-NEAR-USD1:USD1",
     "symbol": "NEAR",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-11T17:33:36.146Z"
   },
   {
     "id": "NEAR_USDC",
@@ -14240,6 +14274,21 @@
     "margin": "USDT"
   },
   {
+    "id": "PUNCH_USDT",
+    "type": "perpetual",
+    "base_coin": "PUNCH",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 10.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-02-23T03:45:00Z",
+    "internal_id": "perpetual-PUNCH-USDT:USDT",
+    "symbol": "PUNCH",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "PUNDIX_USDT",
     "type": "perpetual",
     "base_coin": "PUNDIX",
@@ -15630,7 +15679,8 @@
     "internal_id": "perpetual-SKHYNIXSTOCK-USD1:USD1",
     "symbol": "SKHYNIXSTOCK",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-11T17:33:36.146Z"
   },
   {
     "id": "SKHYNIXSTOCK_USDC",
@@ -15962,7 +16012,8 @@
     "internal_id": "perpetual-SNDKSTOCK-USD1:USD1",
     "symbol": "SNDKSTOCK",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-11T17:33:36.146Z"
   },
   {
     "id": "SNDKSTOCK_USDC",
@@ -16278,7 +16329,8 @@
     "internal_id": "perpetual-SOXL-USD1:USD1",
     "symbol": "SOXL",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-11T17:33:36.146Z"
   },
   {
     "id": "SOXL_USDC",
@@ -16489,7 +16541,8 @@
     "internal_id": "perpetual-SPX500-USD1:USD1",
     "symbol": "SPX500",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-11T17:33:36.146Z"
   },
   {
     "id": "SPX500_USDC",
@@ -17216,7 +17269,8 @@
     "internal_id": "perpetual-TAO-USD1:USD1",
     "symbol": "TAO",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-11T17:33:36.146Z"
   },
   {
     "id": "TAO_USDC",
@@ -18303,7 +18357,8 @@
     "internal_id": "perpetual-UKOIL-USD1:USD1",
     "symbol": "UKOIL",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-11T17:33:36.146Z"
   },
   {
     "id": "UKOIL_USDT",
@@ -18394,7 +18449,8 @@
     "internal_id": "perpetual-UNITREESTOCK-USD1:USD1",
     "symbol": "UNITREESTOCK",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-11T17:33:36.146Z"
   },
   {
     "id": "UNITREE_USDT",
