@@ -1995,6 +1995,21 @@
     "unified_id": "perpetual-CRWV-USDC:USDC"
   },
   {
+    "id": "16733",
+    "type": "perpetual",
+    "base_asset": "PFG",
+    "margin_asset": "USDC",
+    "contract_size": 1.0,
+    "underlying": "pre_market",
+    "first_capture": "2026-12-11T18:54:51.740Z",
+    "internal_id": "perpetual-PFG-USDC:USDC",
+    "symbol": "PFG",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC"
+  },
+  {
     "id": "168",
     "type": "perpetual",
     "base_asset": "TSM",
