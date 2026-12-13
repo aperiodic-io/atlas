@@ -1579,7 +1579,7 @@
    "asset_class": "crypto",
    "cmc_id": 36480,
    "cmc_slug": "athenax9",
-   "status": "active",
+   "status": "untracked",
    "cmc_date_added": "2025-05-13T06:37:39Z",
    "minted_at": "2026-10-14"
   },
@@ -3215,7 +3215,7 @@
    "asset_class": "crypto",
    "cmc_id": 23751,
    "cmc_slug": "artyfact",
-   "status": "active",
+   "status": "untracked",
    "cmc_date_added": "2023-03-03T10:44:47Z",
    "minted_at": "2026-10-14"
   },
@@ -31858,7 +31858,7 @@
   {
    "asset_id": "STRN",
    "ticker": "STRN",
-   "name": "Saturn (saturn.credit)",
+   "name": "Saturn",
    "asset_class": "crypto",
    "cmc_id": 42982,
    "cmc_slug": "saturn-foundation",
@@ -35181,6 +35181,7 @@
    "cmc_slug": "usual",
    "categories": [
     "DeFi",
+    "Real World Assets Protocols",
     "Staking"
    ],
    "status": "active",
@@ -36798,7 +36799,7 @@
     "DeFi",
     "Tokenized Stock"
    ],
-   "status": "untracked",
+   "status": "active",
    "cmc_date_added": "2026-01-08T15:44:18Z",
    "minted_at": "2026-12-05"
   },

@@ -2667,7 +2667,12 @@
     "denominator": "TRY",
     "first_capture": "2025-02-19T00:00:00.000Z",
     "end_date": "2025-04-23T00:00:00.000Z",
-    "quote_asset_id": "TRY"
+    "cmc_id": 36480,
+    "category": [],
+    "base_asset_id": "AIX9",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "TRY",
+    "unified_id": "spot-AIX9-TRY"
   },
   {
     "id": "AIX9_USDT",
@@ -71306,6 +71311,7 @@
     "cmc_id": 33979,
     "category": [
       "DeFi",
+      "Real World Assets Protocols",
       "Staking"
     ],
     "first_capture": "2024-12-23T00:00:00.000Z",
@@ -71326,6 +71332,7 @@
     "cmc_id": 33979,
     "category": [
       "DeFi",
+      "Real World Assets Protocols",
       "Staking"
     ],
     "first_capture": "2024-11-15T00:00:00.000Z",
