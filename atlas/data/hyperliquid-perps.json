@@ -10394,6 +10394,20 @@
     "unified_id": "perpetual-KS200-USDC:USDC"
   },
   {
+    "id": "xyz:KRE",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-13T15:25:53.363Z",
+    "internal_id": "perpetual-XYZ:KRE-USDC:USDC",
+    "symbol": "XYZ:KRE",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC"
+  },
+  {
     "id": "xyz:KRW",
     "type": "perpetual",
     "contract_size": 1.0,
