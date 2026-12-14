@@ -1801,6 +1801,21 @@
     "margin": "USDT"
   },
   {
+    "id": "ATISTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "ATISTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.001,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-14T11:25:00Z",
+    "internal_id": "perpetual-ATISTOCK-USDT:USDT",
+    "symbol": "ATISTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "ATOM_USDT",
     "type": "perpetual",
     "base_coin": "ATOM",
@@ -3552,7 +3567,8 @@
     "internal_id": "perpetual-CATE-USDT:USDT",
     "symbol": "CATE",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-14T16:46:57.837Z"
   },
   {
     "id": "CATI_USDT",
@@ -6230,6 +6246,21 @@
     "first_capture": "2026-02-10T09:31:00Z",
     "internal_id": "perpetual-ESP-USDT:USDT",
     "symbol": "ESP",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "ETCHY_USDT",
+    "type": "perpetual",
+    "base_coin": "ETCHY",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 10.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-14T11:25:00Z",
+    "internal_id": "perpetual-ETCHY-USDT:USDT",
+    "symbol": "ETCHY",
     "denominator": "USDT",
     "margin": "USDT"
   },
@@ -10044,6 +10075,21 @@
     "first_capture": "2026-02-12T06:00:00Z",
     "internal_id": "perpetual-KOSTOCK-USDT:USDT",
     "symbol": "KOSTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "KRE_USDT",
+    "type": "perpetual",
+    "base_coin": "KRE",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.001,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-14T11:25:00Z",
+    "internal_id": "perpetual-KRE-USDT:USDT",
+    "symbol": "KRE",
     "denominator": "USDT",
     "margin": "USDT"
   },

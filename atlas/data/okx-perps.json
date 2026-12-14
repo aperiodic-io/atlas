@@ -2765,6 +2765,27 @@
     "unified_id": "perpetual-BX-USDT:USDT"
   },
   {
+    "id": "BYD-USDT-SWAP",
+    "type": "perpetual",
+    "underlying": "equity",
+    "contract_size": 1.0,
+    "first_capture": "2026-12-14T07:00:00.000Z",
+    "internal_id": "perpetual-BYD-USDT:USDT",
+    "symbol": "BYD",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 41997,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "BYD",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-BYD-USDT:USDT"
+  },
+  {
     "id": "BZ-USDT-SWAP",
     "type": "perpetual",
     "internal_id": "perpetual-BZ-USDT:USDT",
@@ -6990,6 +7011,27 @@
     "unified_id": "perpetual-KAT-USDT:USDT"
   },
   {
+    "id": "KBLAMINATES-USDT-SWAP",
+    "type": "perpetual",
+    "underlying": "equity",
+    "contract_size": 1.0,
+    "first_capture": "2026-12-14T07:30:00.000Z",
+    "internal_id": "perpetual-KBLAMINATES-USDT:USDT",
+    "symbol": "KBLAMINATES",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 42940,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "HK1888",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-HK1888-USDT:USDT"
+  },
+  {
     "id": "KGEN-USDT-SWAP",
     "type": "perpetual",
     "internal_id": "perpetual-KGEN-USDT:USDT",
@@ -7479,6 +7521,27 @@
     "end_date": "2020-10-11T00:00:00.000Z",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT"
+  },
+  {
+    "id": "LENOVO-USDT-SWAP",
+    "type": "perpetual",
+    "underlying": "equity",
+    "contract_size": 1.0,
+    "first_capture": "2026-12-14T07:15:00.000Z",
+    "internal_id": "perpetual-LENOVO-USDT:USDT",
+    "symbol": "LENOVO",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 41998,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "HK0992",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-HK0992-USDT:USDT"
   },
   {
     "id": "LGELECTRONICS-USDT-SWAP",
@@ -9283,6 +9346,27 @@
     "unified_id": "perpetual-NIL-USDT:USDT"
   },
   {
+    "id": "NIO-USDT-SWAP",
+    "type": "perpetual",
+    "underlying": "equity",
+    "contract_size": 1.0,
+    "first_capture": "2026-12-14T09:30:00.000Z",
+    "internal_id": "perpetual-NIO-USDT:USDT",
+    "symbol": "NIO",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 42901,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "NIO",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-NIO-USDT:USDT"
+  },
+  {
     "id": "NKE-USDT-SWAP",
     "type": "perpetual",
     "contract_size": 1.0,
@@ -9829,7 +9913,7 @@
     ],
     "cmc_id": 39485,
     "base_asset_id": "OPENAI",
-    "base_asset_match": "cross_venue_consensus",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-OPENAI-USDT:USDT"
@@ -10453,6 +10537,7 @@
       "Memes"
     ],
     "cmc_id": 33788,
+    "missing_since": "2026-12-14T16:46:44.458Z",
     "base_asset_id": "PNUT",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",

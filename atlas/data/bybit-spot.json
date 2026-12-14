@@ -2526,6 +2526,24 @@
     "unified_id": "spot-BTC-USDE"
   },
   {
+    "id": "BTCUSDG",
+    "type": "spot",
+    "base_coin": "BTC",
+    "quote_coin": "USDG",
+    "first_capture": "2026-12-14T16:46:34.784Z",
+    "internal_id": "spot-BTC-USDG",
+    "symbol": "BTC",
+    "denominator": "USDG",
+    "cmc_id": 1,
+    "category": [
+      "Layer 1"
+    ],
+    "base_asset_id": "BTC",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDG",
+    "unified_id": "spot-BTC-USDG"
+  },
+  {
     "id": "BTCUSDQ",
     "type": "spot",
     "first_capture": "2025-03-24T00:00:00.000Z",
@@ -5048,6 +5066,25 @@
     "unified_id": "spot-ETH-USDE"
   },
   {
+    "id": "ETHUSDG",
+    "type": "spot",
+    "base_coin": "ETH",
+    "quote_coin": "USDG",
+    "first_capture": "2026-12-14T16:46:34.784Z",
+    "internal_id": "spot-ETH-USDG",
+    "symbol": "ETH",
+    "denominator": "USDG",
+    "cmc_id": 1027,
+    "category": [
+      "Layer 1",
+      "Smart Contracts"
+    ],
+    "base_asset_id": "ETH",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "USDG",
+    "unified_id": "spot-ETH-USDG"
+  },
+  {
     "id": "ETHUSDT",
     "type": "spot",
     "internal_id": "spot-ETH-USDT",
@@ -6762,6 +6799,25 @@
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "unified_id": "spot-HYPER-USDT"
+  },
+  {
+    "id": "HYPEUSDG",
+    "type": "spot",
+    "base_coin": "HYPE",
+    "quote_coin": "USDG",
+    "first_capture": "2026-12-14T16:46:34.784Z",
+    "internal_id": "spot-HYPE-USDG",
+    "symbol": "HYPE",
+    "denominator": "USDG",
+    "cmc_id": 32196,
+    "category": [
+      "DeFi",
+      "Layer 1"
+    ],
+    "base_asset_id": "HYPE",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "USDG",
+    "unified_id": "spot-HYPE-USDG"
   },
   {
     "id": "HYPEUSDT",
@@ -14103,6 +14159,22 @@
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "unified_id": "spot-USDE-USDT"
+  },
+  {
+    "id": "USDGUSDT",
+    "type": "spot",
+    "base_coin": "USDG",
+    "quote_coin": "USDT",
+    "first_capture": "2026-12-14T16:46:34.784Z",
+    "internal_id": "spot-USDG-USDT",
+    "symbol": "USDG",
+    "denominator": "USDT",
+    "cmc_id": 33793,
+    "category": [],
+    "base_asset_id": "USDG",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-USDG-USDT"
   },
   {
     "id": "USDQUSDT",

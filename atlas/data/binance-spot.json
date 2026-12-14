@@ -43444,6 +43444,22 @@
     "unified_id": "spot-SAPIEN-BNB"
   },
   {
+    "id": "sapienjpy",
+    "type": "spot",
+    "base_coin": "SAPIEN",
+    "quote_coin": "JPY",
+    "first_capture": "2026-12-14T16:46:33.293Z",
+    "internal_id": "spot-SAPIEN-JPY",
+    "symbol": "SAPIEN",
+    "denominator": "JPY",
+    "cmc_id": 38117,
+    "category": [],
+    "base_asset_id": "SAPIEN",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "JPY",
+    "unified_id": "spot-SAPIEN-JPY"
+  },
+  {
     "id": "sapientry",
     "type": "spot",
     "internal_id": "spot-SAPIEN-TRY",
@@ -51782,6 +51798,24 @@
     "base_asset_match": "override",
     "quote_asset_id": "USDT",
     "unified_id": "spot-USDP-USDT"
+  },
+  {
+    "id": "usdsjpy",
+    "type": "spot",
+    "base_coin": "USDS",
+    "quote_coin": "JPY",
+    "first_capture": "2026-12-14T16:46:33.293Z",
+    "internal_id": "spot-USDS-JPY",
+    "symbol": "USDS",
+    "denominator": "JPY",
+    "cmc_id": 33039,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "USDS",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "JPY",
+    "unified_id": "spot-USDS-JPY"
   },
   {
     "id": "usdsusdt",

@@ -16950,11 +16950,16 @@
     "symbol": "LENOVO",
     "denominator": "USDT",
     "margin": "USDT",
-    "base_asset_id": "LENOVO",
+    "cmc_id": 41998,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "HK0992",
     "base_asset_match": "venue_reference",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
-    "unified_id": "perpetual-LENOVO-USDT:USDT"
+    "unified_id": "perpetual-HK0992-USDT:USDT"
   },
   {
     "id": "LEN_USDT",

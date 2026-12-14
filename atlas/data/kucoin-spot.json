@@ -16280,6 +16280,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "PHELIX-USDT",
+    "type": "spot",
+    "base_coin": "PHELIX",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-14T08:00:00.000Z",
+    "internal_id": "spot-PHELIX-USDT",
+    "symbol": "PHELIX",
+    "denominator": "USDT"
+  },
+  {
     "id": "PHIL-USDT",
     "type": "spot",
     "first_capture": "2024-11-01T00:00:00.000Z",

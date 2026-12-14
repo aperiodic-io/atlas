@@ -6261,16 +6261,13 @@
     "symbol": "IO:AMD",
     "denominator": "USDC",
     "margin": "USDC",
-    "cmc_id": 39489,
-    "category": [
-      "DeFi",
-      "Tokenized Stock"
-    ],
-    "base_asset_id": "AMD",
-    "base_asset_match": "venue_lineage",
+    "cmc_id": 40687,
+    "category": [],
+    "base_asset_id": "AMD.AMD_TOKENIZED_STOCK_ROBINHOOD",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
-    "unified_id": "perpetual-AMD-USDC:USDC"
+    "unified_id": "perpetual-AMD.AMD_TOKENIZED_STOCK_ROBINHOOD-USDC:USDC"
   },
   {
     "id": "io:ANTH",
