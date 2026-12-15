@@ -1988,7 +1988,7 @@
     "symbol": "ANTHROPIC",
     "denominator": "USDT",
     "margin": "USDT",
-    "cmc_id": 42868,
+    "cmc_id": 39496,
     "category": [
       "DeFi",
       "Tokenized Stock"
@@ -1998,11 +1998,11 @@
     "base_coin": "ANTHROPIC",
     "quote_coin": "USDT",
     "end_date": "2026-11-17T11:00:00.000Z",
-    "base_asset_id": "ANT.EQUITY",
-    "base_asset_match": "cross_venue_consensus",
+    "base_asset_id": "ANTHROPIC",
+    "base_asset_match": "override",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
-    "unified_id": "perpetual-ANT.EQUITY-USDT:USDT"
+    "unified_id": "perpetual-ANTHROPIC-USDT:USDT"
   },
   {
     "id": "antusdt",

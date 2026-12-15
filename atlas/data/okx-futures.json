@@ -4753,6 +4753,12 @@
     "cmc_id": 42868,
     "base_asset_id": "ANT.EQUITY",
     "base_asset_match": "venue_lineage",
+    "base_asset_history": [
+      {
+        "asset_id": "ANTHROPIC",
+        "until": "2026-11-18T00:00:00Z"
+      }
+    ],
     "quote_asset_id": "USD",
     "margin_asset_id": "USD",
     "unified_id": "future-ANT.EQUITY-USD:USD-20310912"

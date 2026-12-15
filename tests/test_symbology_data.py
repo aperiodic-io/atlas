@@ -268,6 +268,27 @@ def test_terra_ticker_eras(sm):
     assert sm.base_asset("binance-spot", "luncusdt").asset_id == "LUNC"
 
 
+def test_anthropic_ticker_era(sm):
+    # Pre-IPO contracts delisted by the IPO are the pre-market asset, even
+    # though CMC files the venues' surviving ANTHROPIC markets under the stock.
+    for exchange, original_id in [
+        ("variational-perps", "ANTHROPIC"),
+        ("binance-futures", "anthropicusdt"),
+        ("bybit-perps-usd", "ANTHROPICUSDT"),
+        ("aster-perps", "anthropicusdt"),
+    ]:
+        assert sm.base_asset(exchange, original_id).asset_id == "ANTHROPIC"
+    # Contracts that kept the ticker through the IPO are the listed stock now,
+    # and were the pre-market asset before it.
+    for exchange, original_id in [
+        ("okx-perps", "ANTHROPIC-USDT-SWAP"),
+        ("grvt-perps", "ANTHROPIC_USDT_Perp"),
+    ]:
+        assert sm.base_asset(exchange, original_id).asset_id == "ANT.EQUITY"
+        before = sm.base_asset(exchange, original_id, at=datetime(2026, 11, 1))
+        assert before.asset_id == "ANTHROPIC"
+
+
 def test_tradfi_underlyings_share_one_asset_across_venues(sm):
     tesla = {
         sm.base_asset(exchange, original_id).asset_id

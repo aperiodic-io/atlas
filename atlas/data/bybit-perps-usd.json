@@ -1725,8 +1725,15 @@
     "quantity_unit": "base",
     "first_capture": "2024-01-17T00:00:00.000Z",
     "end_date": "2025-11-15T00:00:00.000Z",
+    "cmc_id": 28846,
+    "category": [
+      "Generative AI"
+    ],
+    "base_asset_id": "AI.SLEEPLESS_AI",
+    "base_asset_match": "cross_venue_consensus",
     "quote_asset_id": "USDT",
-    "margin_asset_id": "USDT"
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-AI.SLEEPLESS_AI-USDT:USDT"
   },
   {
     "id": "AIXBTUSDT",
@@ -2414,18 +2421,18 @@
       "DeFi",
       "Tokenized Stock"
     ],
-    "cmc_id": 42868,
+    "cmc_id": 39496,
     "base_coin": "ANTHROPIC",
     "quote_coin": "USDT",
     "settle_coin": "USDT",
     "contract_size": 1.0,
     "underlying": "equity",
     "end_date": "2026-11-16T08:56:54.746Z",
-    "base_asset_id": "ANT.EQUITY",
-    "base_asset_match": "cross_venue_consensus",
+    "base_asset_id": "ANTHROPIC",
+    "base_asset_match": "override",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
-    "unified_id": "perpetual-ANT.EQUITY-USDT:USDT"
+    "unified_id": "perpetual-ANTHROPIC-USDT:USDT"
   },
   {
     "id": "ANTUSDT",
