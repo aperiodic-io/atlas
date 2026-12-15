@@ -9214,6 +9214,25 @@
     "unified_id": "perpetual-EUL-USDT:USDT"
   },
   {
+    "id": "eurusdusdc",
+    "type": "perpetual",
+    "base_coin": "EURUSD",
+    "quote_coin": "USDC",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "forex",
+    "first_capture": "2026-12-18T08:30:00.000Z",
+    "internal_id": "perpetual-EURUSD-USDC:USDC",
+    "symbol": "EURUSD",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "base_asset_id": "EURUSD",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-EURUSD-USDC:USDC"
+  },
+  {
     "id": "evaausdt",
     "type": "perpetual",
     "contract_size": 1.0,
@@ -10262,6 +10281,25 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-GAS-USDT:USDT"
+  },
+  {
+    "id": "gbpusdusdc",
+    "type": "perpetual",
+    "base_coin": "GBPUSD",
+    "quote_coin": "USDC",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "forex",
+    "first_capture": "2026-12-18T08:35:00.000Z",
+    "internal_id": "perpetual-GBPUSD-USDC:USDC",
+    "symbol": "GBPUSD",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "base_asset_id": "GBPUSD",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-GBPUSD-USDC:USDC"
   },
   {
     "id": "gdxusdt",
@@ -22670,6 +22708,25 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-USDE.STABLECOINX_INC_DERIVATIVES-USDT:USDT"
+  },
+  {
+    "id": "usdjpyusdc",
+    "type": "perpetual",
+    "base_coin": "USDJPY",
+    "quote_coin": "USDC",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "forex",
+    "first_capture": "2026-12-18T08:40:00.000Z",
+    "internal_id": "perpetual-USDJPY-USDC:USDC",
+    "symbol": "USDJPY",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "base_asset_id": "USDJPY",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-USDJPY-USDC:USDC"
   },
   {
     "id": "uselessusdt",

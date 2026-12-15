@@ -8460,6 +8460,17 @@
     "denominator": "USD"
   },
   {
+    "id": "GEN/USD",
+    "type": "spot",
+    "base_coin": "GEN",
+    "quote_coin": "USD",
+    "underlying": "crypto",
+    "first_capture": "2026-12-15T21:11:13.679Z",
+    "internal_id": "spot-GEN-USD",
+    "symbol": "GEN",
+    "denominator": "USD"
+  },
+  {
     "id": "GENIUS/EUR",
     "type": "spot",
     "base_coin": "GENIUS",
@@ -17675,6 +17686,17 @@
     "first_capture": "2026-07-09T00:00:00.000Z",
     "internal_id": "spot-SN51-USD",
     "symbol": "SN51",
+    "denominator": "USD"
+  },
+  {
+    "id": "SN53/USD",
+    "type": "spot",
+    "base_coin": "SN53",
+    "quote_coin": "USD",
+    "underlying": "crypto",
+    "first_capture": "2026-12-15T21:11:13.679Z",
+    "internal_id": "spot-SN53-USD",
+    "symbol": "SN53",
     "denominator": "USD"
   },
   {

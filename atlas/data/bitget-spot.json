@@ -7537,6 +7537,23 @@
     "unified_id": "spot-GENIUS-USDT"
   },
   {
+    "id": "GENUSDT",
+    "type": "spot",
+    "base_coin": "GEN",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-15T12:00:00.000Z",
+    "internal_id": "spot-GEN-USDT",
+    "symbol": "GEN",
+    "denominator": "USDT",
+    "cmc_id": 42797,
+    "category": [],
+    "base_asset_id": "GEN",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-GEN-USDT"
+  },
+  {
     "id": "GFALUSDT",
     "type": "spot",
     "internal_id": "spot-GFAL-USDT",
@@ -39481,7 +39498,7 @@
     "symbol": "ROGN",
     "denominator": "USDT",
     "first_capture": "2026-10-16T00:00:00.000Z",
-    "missing_since": "2026-12-14T16:47:00.312Z",
+    "end_date": "2026-12-14T16:47:00.312Z",
     "quote_asset_id": "USDT"
   },
   {

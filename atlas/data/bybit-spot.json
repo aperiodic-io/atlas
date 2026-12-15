@@ -5080,7 +5080,7 @@
       "Smart Contracts"
     ],
     "base_asset_id": "ETH",
-    "base_asset_match": "venue_lineage",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDG",
     "unified_id": "spot-ETH-USDG"
   },
@@ -6815,7 +6815,7 @@
       "Layer 1"
     ],
     "base_asset_id": "HYPE",
-    "base_asset_match": "venue_lineage",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDG",
     "unified_id": "spot-HYPE-USDG"
   },

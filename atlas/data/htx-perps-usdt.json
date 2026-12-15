@@ -5497,6 +5497,21 @@
     "margin": "USDT"
   },
   {
+    "id": "LENOVO-USDT",
+    "type": "perpetual",
+    "base_coin": "LENOVO",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-15T00:00:00.000Z",
+    "internal_id": "perpetual-LENOVO-USDT:USDT",
+    "symbol": "LENOVO",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "LGELECTRONICS-USDT",
     "type": "perpetual",
     "base_coin": "LGELECTRONICS",

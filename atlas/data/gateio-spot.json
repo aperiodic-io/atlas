@@ -624,15 +624,8 @@
     "internal_id": "spot-AARK-USDT",
     "symbol": "AARK",
     "denominator": "USDT",
-    "cmc_id": 32217,
-    "category": [
-      "DeFi"
-    ],
     "first_capture": "2024-06-10T00:00:00.000Z",
-    "base_asset_id": "AARK",
-    "base_asset_match": "cmc_market_pair",
-    "quote_asset_id": "USDT",
-    "unified_id": "spot-AARK-USDT"
+    "quote_asset_id": "USDT"
   },
   {
     "id": "AART_ETH",
@@ -28230,6 +28223,22 @@
     "first_capture": "2022-06-08T00:00:00.000Z",
     "end_date": "2025-06-17T00:00:00.000Z",
     "quote_asset_id": "USDT"
+  },
+  {
+    "id": "GEN_USDT",
+    "type": "spot",
+    "base_coin": "GEN",
+    "quote_coin": "USDT",
+    "first_capture": "2026-12-15T12:00:00.000Z",
+    "internal_id": "spot-GEN-USDT",
+    "symbol": "GEN",
+    "denominator": "USDT",
+    "cmc_id": 42797,
+    "category": [],
+    "base_asset_id": "GEN",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-GEN-USDT"
   },
   {
     "id": "GEOD_USDT",

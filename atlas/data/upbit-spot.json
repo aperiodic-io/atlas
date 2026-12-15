@@ -520,6 +520,17 @@
     "denominator": "BTC"
   },
   {
+    "id": "BTC-BANK",
+    "type": "spot",
+    "base_coin": "BANK",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-15T21:11:15.520Z",
+    "internal_id": "spot-BANK-BTC",
+    "symbol": "BANK",
+    "denominator": "BTC"
+  },
+  {
     "id": "BTC-BAR",
     "type": "spot",
     "base_coin": "BAR",
@@ -711,6 +722,17 @@
     "first_capture": "2026-08-21T00:00:00.000Z",
     "internal_id": "spot-BMT-BTC",
     "symbol": "BMT",
+    "denominator": "BTC"
+  },
+  {
+    "id": "BTC-BNB",
+    "type": "spot",
+    "base_coin": "BNB",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-15T21:11:15.520Z",
+    "internal_id": "spot-BNB-BTC",
+    "symbol": "BNB",
     "denominator": "BTC"
   },
   {
@@ -2476,7 +2498,7 @@
     "internal_id": "spot-MANTRA-BTC",
     "symbol": "MANTRA",
     "denominator": "BTC",
-    "missing_since": "2026-12-14T16:50:43.281Z"
+    "end_date": "2026-12-14T16:50:43.281Z"
   },
   {
     "id": "BTC-MARO",
@@ -4816,6 +4838,17 @@
     "denominator": "BTC"
   },
   {
+    "id": "BTC-ZEST",
+    "type": "spot",
+    "base_coin": "ZEST",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-15T21:11:15.520Z",
+    "internal_id": "spot-ZEST-BTC",
+    "symbol": "ZEST",
+    "denominator": "BTC"
+  },
+  {
     "id": "BTC-ZETA",
     "type": "spot",
     "base_coin": "ZETA",
@@ -5468,6 +5501,17 @@
     "first_capture": "2026-10-24T06:53:28.303Z",
     "internal_id": "spot-BMT-KRW",
     "symbol": "BMT",
+    "denominator": "KRW"
+  },
+  {
+    "id": "KRW-BNB",
+    "type": "spot",
+    "base_coin": "BNB",
+    "quote_coin": "KRW",
+    "underlying": "crypto",
+    "first_capture": "2026-12-15T21:11:15.520Z",
+    "internal_id": "spot-BNB-KRW",
+    "symbol": "BNB",
     "denominator": "KRW"
   },
   {
@@ -6885,7 +6929,7 @@
     "internal_id": "spot-MANTRA-KRW",
     "symbol": "MANTRA",
     "denominator": "KRW",
-    "missing_since": "2026-12-14T16:50:43.281Z"
+    "end_date": "2026-12-14T16:50:43.281Z"
   },
   {
     "id": "KRW-MARO",
@@ -9212,6 +9256,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "USDT-BANK",
+    "type": "spot",
+    "base_coin": "BANK",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-15T21:11:15.520Z",
+    "internal_id": "spot-BANK-USDT",
+    "symbol": "BANK",
+    "denominator": "USDT"
+  },
+  {
     "id": "USDT-BARD",
     "type": "spot",
     "base_coin": "BARD",
@@ -9353,6 +9408,17 @@
     "first_capture": "2026-08-21T00:00:00.000Z",
     "internal_id": "spot-BMT-USDT",
     "symbol": "BMT",
+    "denominator": "USDT"
+  },
+  {
+    "id": "USDT-BNB",
+    "type": "spot",
+    "base_coin": "BNB",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-15T21:11:15.520Z",
+    "internal_id": "spot-BNB-USDT",
+    "symbol": "BNB",
     "denominator": "USDT"
   },
   {
@@ -10452,7 +10518,7 @@
     "internal_id": "spot-MANTRA-USDT",
     "symbol": "MANTRA",
     "denominator": "USDT",
-    "missing_since": "2026-12-14T16:50:43.281Z"
+    "end_date": "2026-12-14T16:50:43.281Z"
   },
   {
     "id": "USDT-ME",
@@ -12004,6 +12070,17 @@
     "first_capture": "2025-10-17T00:00:00.000Z",
     "internal_id": "spot-ZBT-USDT",
     "symbol": "ZBT",
+    "denominator": "USDT"
+  },
+  {
+    "id": "USDT-ZEST",
+    "type": "spot",
+    "base_coin": "ZEST",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-15T21:11:15.520Z",
+    "internal_id": "spot-ZEST-USDT",
+    "symbol": "ZEST",
     "denominator": "USDT"
   },
   {

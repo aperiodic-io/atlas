@@ -4409,6 +4409,24 @@
     "unified_id": "spot-DOGE-GBP"
   },
   {
+    "id": "DOGE-INR",
+    "type": "spot",
+    "base_coin": "DOGE",
+    "quote_coin": "INR",
+    "first_capture": "2026-12-15T21:07:35.506Z",
+    "internal_id": "spot-DOGE-INR",
+    "symbol": "DOGE",
+    "denominator": "INR",
+    "cmc_id": 74,
+    "category": [
+      "Memes"
+    ],
+    "base_asset_id": "DOGE",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "INR",
+    "unified_id": "spot-DOGE-INR"
+  },
+  {
     "id": "DOGE-USD",
     "type": "spot",
     "base_coin": "DOGE",
@@ -6750,6 +6768,25 @@
     "base_asset_match": "venue_lineage",
     "quote_asset_id": "USDT",
     "unified_id": "spot-HOPR-USDT"
+  },
+  {
+    "id": "HYPE-INR",
+    "type": "spot",
+    "base_coin": "HYPE",
+    "quote_coin": "INR",
+    "first_capture": "2026-12-15T21:07:35.506Z",
+    "internal_id": "spot-HYPE-INR",
+    "symbol": "HYPE",
+    "denominator": "INR",
+    "cmc_id": 32196,
+    "category": [
+      "DeFi",
+      "Layer 1"
+    ],
+    "base_asset_id": "HYPE",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "INR",
+    "unified_id": "spot-HYPE-INR"
   },
   {
     "id": "HYPE-USD",
@@ -9360,6 +9397,25 @@
     "base_asset_match": "venue_lineage",
     "quote_asset_id": "USDT",
     "unified_id": "spot-NCT-USDT"
+  },
+  {
+    "id": "NEAR-INR",
+    "type": "spot",
+    "base_coin": "NEAR",
+    "quote_coin": "INR",
+    "first_capture": "2026-12-15T21:07:35.506Z",
+    "internal_id": "spot-NEAR-INR",
+    "symbol": "NEAR",
+    "denominator": "INR",
+    "cmc_id": 6535,
+    "category": [
+      "Layer 1",
+      "Staking"
+    ],
+    "base_asset_id": "NEAR",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "INR",
+    "unified_id": "spot-NEAR-INR"
   },
   {
     "id": "NEAR-USD",
@@ -12682,6 +12738,24 @@
     "unified_id": "spot-STX-USDT"
   },
   {
+    "id": "SUI-INR",
+    "type": "spot",
+    "base_coin": "SUI",
+    "quote_coin": "INR",
+    "first_capture": "2026-12-15T21:07:35.506Z",
+    "internal_id": "spot-SUI-INR",
+    "symbol": "SUI",
+    "denominator": "INR",
+    "cmc_id": 20947,
+    "category": [
+      "Layer 1"
+    ],
+    "base_asset_id": "SUI",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "INR",
+    "unified_id": "spot-SUI-INR"
+  },
+  {
     "id": "SUI-USD",
     "type": "spot",
     "base_coin": "SUI",
@@ -14758,6 +14832,22 @@
     "base_asset_match": "venue_lineage",
     "quote_asset_id": "GBP",
     "unified_id": "spot-XRP-GBP"
+  },
+  {
+    "id": "XRP-INR",
+    "type": "spot",
+    "base_coin": "XRP",
+    "quote_coin": "INR",
+    "first_capture": "2026-12-15T21:07:35.506Z",
+    "internal_id": "spot-XRP-INR",
+    "symbol": "XRP",
+    "denominator": "INR",
+    "cmc_id": 52,
+    "category": [],
+    "base_asset_id": "XRP",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "INR",
+    "unified_id": "spot-XRP-INR"
   },
   {
     "id": "XRP-USD",

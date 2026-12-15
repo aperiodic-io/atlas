@@ -6539,6 +6539,27 @@
     "unified_id": "perpetual-IBM-USDT:USDT"
   },
   {
+    "id": "icntusdt",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "base_asset": "ICNT",
+    "quote_asset": "USDT",
+    "margin_asset": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-15T05:40:00.000Z",
+    "internal_id": "perpetual-ICNT-USDT:USDT",
+    "symbol": "ICNT",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 37070,
+    "category": [],
+    "base_asset_id": "ICNT",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-ICNT-USDT:USDT"
+  },
+  {
     "id": "icpusdt",
     "type": "perpetual",
     "contract_size": 1.0,

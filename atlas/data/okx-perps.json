@@ -9919,7 +9919,7 @@
     ],
     "cmc_id": 39485,
     "base_asset_id": "OPENAI",
-    "base_asset_match": "cmc_market_pair",
+    "base_asset_match": "cross_venue_consensus",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-OPENAI-USDT:USDT"
@@ -10543,7 +10543,7 @@
       "Memes"
     ],
     "cmc_id": 33788,
-    "missing_since": "2026-12-14T16:46:44.458Z",
+    "end_date": "2026-12-14T16:46:44.458Z",
     "base_asset_id": "PNUT",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",

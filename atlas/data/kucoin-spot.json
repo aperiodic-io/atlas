@@ -8450,6 +8450,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "GEN-USDT",
+    "type": "spot",
+    "base_coin": "GEN",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-15T12:00:00.000Z",
+    "internal_id": "spot-GEN-USDT",
+    "symbol": "GEN",
+    "denominator": "USDT"
+  },
+  {
     "id": "GENIUS-USDT",
     "type": "spot",
     "base_coin": "GENIUS",
