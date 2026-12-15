@@ -207,6 +207,8 @@ python site/build.py --data atlas/data --out _site   # build the catalogue site
 
 - [`docs/symbology.md`](docs/symbology.md): asset IDs, `unified_id`, and how each
   asset is identified.
+- [`docs/crypto-sectors.md`](docs/crypto-sectors.md): crypto sectors (asset
+  categories): the taxonomy, where they come from, and which exchanges carry them.
 - [`docs/venues.md`](docs/venues.md): venues, listing and delisting dates,
   asset-class sources, CoinMarketCap IDs, limitations.
 - [`docs/cmc-id-mapping.md`](docs/cmc-id-mapping.md): the CoinMarketCap ID ledger
