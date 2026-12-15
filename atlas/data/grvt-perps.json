@@ -189,6 +189,12 @@
     ],
     "base_asset_id": "ANT.EQUITY",
     "base_asset_match": "cmc_market_pair",
+    "base_asset_history": [
+      {
+        "asset_id": "ANTHROPIC",
+        "until": "2026-11-18T00:00:00Z"
+      }
+    ],
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-ANT.EQUITY-USDT:USDT"

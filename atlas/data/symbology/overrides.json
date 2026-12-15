@@ -630,6 +630,12 @@
       "original_id": "databtc",
       "cmc_id": null,
       "reason": "Streamr's DATA, as datausdt: not Data Network (CMC 35626)."
+    },
+    {
+      "exchange": "hyperliquid-perps",
+      "original_id": "AI",
+      "cmc_id": 28846,
+      "reason": "Sleepless AI (CMC 28846), listed 2024-10-29 and delisted 2025-06-27. CMC files the market under 28846 on the days its Hyperliquid listing still includes it, and the AI perpetuals of that era on Binance, Bitget and Gate are Sleepless AI too; without a pin the row drops to unresolved whenever CMC omits the dead market."
     }
   ],
   "ticker_eras": [
@@ -644,6 +650,12 @@
       "cmc_id": 7129,
       "until": "2022-05-28T00:00:00Z",
       "reason": "TerraUSD traded as UST until the May 2022 collapse; exchanges renamed it USTC (TerraClassicUSD, CMC 7129)."
+    },
+    {
+      "ticker": "ANTHROPIC",
+      "cmc_id": 39496,
+      "until": "2026-11-18T00:00:00Z",
+      "reason": "ANTHROPIC named Anthropic's pre-IPO contracts (Anthropic Pre-market (Derivatives), CMC 39496) until the 17 November 2026 IPO, when venues delisted them and listed the stock as ANT (Aster at 12:00 UTC, Lighter at 12:58). OKX and GRVT kept their ANTHROPIC perpetuals trading the listed stock, which CMC files under Anthropic PBC (Derivatives) (CMC 42868); cross-venue consensus then carried every delisted pre-IPO row to the stock."
     }
   ],
   "venue_tickers": [
