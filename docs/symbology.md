@@ -241,7 +241,8 @@ Staking, Play To Earn, Generative AI, Smart Contracts, DApp, Collectibles &
 NFTs, Lending & Borrowing, DAO, Metaverse, Privacy, AI Agents, AI
 Applications, Interoperability and Memes. CMC files Memes under its
 `INDUSTRY` tag type rather than `CATEGORY`; it is the only industry tag Atlas
-takes.
+takes. [`crypto-sectors.md`](crypto-sectors.md) covers how they are sourced,
+stored and refreshed, and which exchanges carry them.
 
 ## Using it
 
