@@ -2880,7 +2880,7 @@
     "internal_id": "spot-DRIFT-USD",
     "symbol": "DRIFT",
     "denominator": "USD",
-    "missing_since": "2026-12-15T21:07:39.262Z"
+    "end_date": "2026-12-15T21:07:39.262Z"
   },
   {
     "id": "DYDX_BTC",
@@ -7404,7 +7404,8 @@
     "first_capture": "2024-11-12T00:00:00.000Z",
     "internal_id": "spot-PNUT-USD",
     "symbol": "PNUT",
-    "denominator": "USD"
+    "denominator": "USD",
+    "missing_since": "2026-12-16T13:07:18.101Z"
   },
   {
     "id": "PNUT_USDT",
@@ -7415,7 +7416,8 @@
     "first_capture": "2024-11-14T00:00:00.000Z",
     "internal_id": "spot-PNUT-USDT",
     "symbol": "PNUT",
-    "denominator": "USDT"
+    "denominator": "USDT",
+    "missing_since": "2026-12-16T13:07:18.101Z"
   },
   {
     "id": "POLS_USD",

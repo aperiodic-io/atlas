@@ -4065,6 +4065,21 @@
     "margin": "USDT"
   },
   {
+    "id": "GGLL-USDT",
+    "type": "perpetual",
+    "base_coin": "GGLL",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-16T00:00:00.000Z",
+    "internal_id": "perpetual-GGLL-USDT:USDT",
+    "symbol": "GGLL",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "GIGADEV-USDT",
     "type": "perpetual",
     "base_coin": "GIGADEV",
@@ -8561,6 +8576,21 @@
     "end_date": "2026-09-26T00:00:00.000Z",
     "internal_id": "perpetual-SDAO-USDT:USDT",
     "symbol": "SDAO",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "SDGR-USDT",
+    "type": "perpetual",
+    "base_coin": "SDGR",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-16T00:00:00.000Z",
+    "internal_id": "perpetual-SDGR-USDT:USDT",
+    "symbol": "SDGR",
     "denominator": "USDT",
     "margin": "USDT"
   },

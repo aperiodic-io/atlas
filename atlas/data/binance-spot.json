@@ -11566,6 +11566,25 @@
     "quote_asset_id": "ZAR"
   },
   {
+    "id": "bydbusdt",
+    "type": "spot",
+    "base_coin": "BYDB",
+    "quote_coin": "USDT",
+    "first_capture": "2026-12-16T13:06:45.991Z",
+    "internal_id": "spot-BYDB-USDT",
+    "symbol": "BYDB",
+    "denominator": "USDT",
+    "cmc_id": 43065,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "BYDB",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-BYDB-USDT"
+  },
+  {
     "id": "bzrxbnb",
     "type": "spot",
     "internal_id": "spot-BZRX-BNB",
@@ -22142,6 +22161,25 @@
     "base_asset_match": "venue_lineage",
     "quote_asset_id": "USDT",
     "unified_id": "spot-GHST-USDT"
+  },
+  {
+    "id": "gigadevbusdt",
+    "type": "spot",
+    "base_coin": "GIGADEVB",
+    "quote_coin": "USDT",
+    "first_capture": "2026-12-16T13:06:45.991Z",
+    "internal_id": "spot-GIGADEVB-USDT",
+    "symbol": "GIGADEVB",
+    "denominator": "USDT",
+    "cmc_id": 43067,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "GIGADEVB",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-GIGADEVB-USDT"
   },
   {
     "id": "gigglejpy",
@@ -38749,6 +38787,7 @@
     "first_capture": "2024-11-13T00:00:00.000Z",
     "base_coin": "PNUT",
     "quote_coin": "TRY",
+    "missing_since": "2026-12-16T13:06:45.991Z",
     "base_asset_id": "PNUT",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "TRY",
@@ -38767,6 +38806,7 @@
     "first_capture": "2024-11-15T00:00:00.000Z",
     "base_coin": "PNUT",
     "quote_coin": "USDC",
+    "missing_since": "2026-12-16T13:06:45.991Z",
     "base_asset_id": "PNUT",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
@@ -38785,6 +38825,7 @@
     "first_capture": "2024-11-11T00:00:00.000Z",
     "base_coin": "PNUT",
     "quote_coin": "USDT",
+    "missing_since": "2026-12-16T13:06:45.991Z",
     "base_asset_id": "PNUT",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -39214,6 +39255,25 @@
     "base_asset_match": "cross_venue_consensus",
     "quote_asset_id": "USDT",
     "unified_id": "spot-POND-USDT"
+  },
+  {
+    "id": "popmartbusdt",
+    "type": "spot",
+    "base_coin": "POPMARTB",
+    "quote_coin": "USDT",
+    "first_capture": "2026-12-16T13:06:45.991Z",
+    "internal_id": "spot-POPMARTB-USDT",
+    "symbol": "POPMARTB",
+    "denominator": "USDT",
+    "cmc_id": 43066,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "POPMARTB",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-POPMARTB-USDT"
   },
   {
     "id": "portalbnb",

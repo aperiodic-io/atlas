@@ -625,7 +625,14 @@
     "symbol": "AARK",
     "denominator": "USDT",
     "first_capture": "2024-06-10T00:00:00.000Z",
-    "quote_asset_id": "USDT"
+    "cmc_id": 32217,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "AARK",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-AARK-USDT"
   },
   {
     "id": "AART_ETH",
@@ -53014,6 +53021,7 @@
     "symbol": "PNUT3L",
     "denominator": "USDT",
     "first_capture": "2024-11-26T00:00:00.000Z",
+    "missing_since": "2026-12-16T13:07:00.491Z",
     "quote_asset_id": "USDT"
   },
   {
@@ -53025,6 +53033,7 @@
     "symbol": "PNUT3S",
     "denominator": "USDT",
     "first_capture": "2024-11-26T00:00:00.000Z",
+    "missing_since": "2026-12-16T13:07:00.491Z",
     "quote_asset_id": "USDT"
   },
   {

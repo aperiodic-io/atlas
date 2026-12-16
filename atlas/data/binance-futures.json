@@ -10029,6 +10029,25 @@
     "unified_id": "perpetual-FTM-USDT:USDT"
   },
   {
+    "id": "ftntusdt",
+    "type": "perpetual",
+    "base_coin": "FTNT",
+    "quote_coin": "USDT",
+    "contract_size": 1.0,
+    "margin_asset": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-17T09:35:00.000Z",
+    "internal_id": "perpetual-FTNT-USDT:USDT",
+    "symbol": "FTNT",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "FTNT",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-FTNT-USDT:USDT"
+  },
+  {
     "id": "fttbusd",
     "type": "perpetual",
     "internal_id": "perpetual-FTT-BUSD:BUSD",
@@ -12447,6 +12466,25 @@
     "unified_id": "perpetual-IRYS-USDT:USDT"
   },
   {
+    "id": "ivvusdt",
+    "type": "perpetual",
+    "base_coin": "IVV",
+    "quote_coin": "USDT",
+    "contract_size": 1.0,
+    "margin_asset": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-17T09:40:00.000Z",
+    "internal_id": "perpetual-IVV-USDT:USDT",
+    "symbol": "IVV",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "IVV",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-IVV-USDT:USDT"
+  },
+  {
     "id": "iwmusdt",
     "type": "perpetual",
     "contract_size": 1.0,
@@ -12510,6 +12548,30 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-JCT-USDT:USDT"
+  },
+  {
+    "id": "jdusdt",
+    "type": "perpetual",
+    "base_coin": "JD",
+    "quote_coin": "USDT",
+    "contract_size": 1.0,
+    "margin_asset": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-17T02:35:00.000Z",
+    "internal_id": "perpetual-JD-USDT:USDT",
+    "symbol": "JD",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 42936,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "JD",
+    "base_asset_match": "cross_venue_consensus",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-JD-USDT:USDT"
   },
   {
     "id": "jellyjellyusdt",
@@ -17465,6 +17527,7 @@
     "first_capture": "2025-03-07T00:00:00.000Z",
     "base_coin": "PNUT",
     "quote_coin": "USDC",
+    "end_date": "2026-12-16T11:30:00.000Z",
     "base_asset_id": "PNUT",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
@@ -17488,6 +17551,7 @@
     "first_capture": "2024-11-11T00:00:00.000Z",
     "base_coin": "PNUT",
     "quote_coin": "USDT",
+    "end_date": "2026-12-16T11:30:00.000Z",
     "base_asset_id": "PNUT",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -18299,6 +18363,25 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-RAY-USDT:USDT"
+  },
+  {
+    "id": "rblxusdt",
+    "type": "perpetual",
+    "base_coin": "RBLX",
+    "quote_coin": "USDT",
+    "contract_size": 1.0,
+    "margin_asset": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-17T09:30:00.000Z",
+    "internal_id": "perpetual-RBLX-USDT:USDT",
+    "symbol": "RBLX",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "RBLX",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-RBLX-USDT:USDT"
   },
   {
     "id": "rddtusdt",
@@ -22109,6 +22192,22 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-TSLL-USDT:USDT"
+  },
+  {
+    "id": "tsmcusdt",
+    "type": "perpetual",
+    "base_coin": "TSMC",
+    "quote_coin": "USDT",
+    "contract_size": 1.0,
+    "margin_asset": "USDT",
+    "underlying": "unknown",
+    "first_capture": "2026-12-17T02:30:00.000Z",
+    "internal_id": "perpetual-TSMC-USDT:USDT",
+    "symbol": "TSMC",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT"
   },
   {
     "id": "tsmusdt",

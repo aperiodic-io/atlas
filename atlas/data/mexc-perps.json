@@ -3163,6 +3163,21 @@
     "margin": "USDT"
   },
   {
+    "id": "BROK_USDT",
+    "type": "perpetual",
+    "base_coin": "BROK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 100.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-16T04:00:00Z",
+    "internal_id": "perpetual-BROK-USDT:USDT",
+    "symbol": "BROK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "BR_USDT",
     "type": "perpetual",
     "base_coin": "BR",
@@ -7383,6 +7398,21 @@
     "margin": "USDT"
   },
   {
+    "id": "GEN_USDT",
+    "type": "perpetual",
+    "base_coin": "GEN",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 10.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-16T04:00:00Z",
+    "internal_id": "perpetual-GEN-USDT:USDT",
+    "symbol": "GEN",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "GESTOCK_USDT",
     "type": "perpetual",
     "base_coin": "GESTOCK",
@@ -9241,6 +9271,21 @@
     "first_capture": "2026-06-17T05:50:00Z",
     "internal_id": "perpetual-ISRGSTOCK-USDT:USDT",
     "symbol": "ISRGSTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "IVV_USDT",
+    "type": "perpetual",
+    "base_coin": "IVV",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.0001,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-16T11:28:00Z",
+    "internal_id": "perpetual-IVV-USDT:USDT",
+    "symbol": "IVV",
     "denominator": "USDT",
     "margin": "USDT"
   },

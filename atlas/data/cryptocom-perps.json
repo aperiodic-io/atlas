@@ -2317,7 +2317,7 @@
     "symbol": "EWZ",
     "denominator": "USD",
     "margin": "USD",
-    "missing_since": "2026-12-15T21:07:36.282Z"
+    "end_date": "2026-12-15T21:07:36.282Z"
   },
   {
     "id": "FARTCOINUSD-PERP",
@@ -4846,7 +4846,8 @@
     "internal_id": "perpetual-PNUT-USD:USD",
     "symbol": "PNUT",
     "denominator": "USD",
-    "margin": "USD"
+    "margin": "USD",
+    "missing_since": "2026-12-16T13:07:15.062Z"
   },
   {
     "id": "POLUSD-PERP",
@@ -6481,7 +6482,8 @@
     "internal_id": "perpetual-URNM-USD:USD",
     "symbol": "URNM",
     "denominator": "USD",
-    "margin": "USD"
+    "margin": "USD",
+    "missing_since": "2026-12-16T13:07:15.062Z"
   },
   {
     "id": "USARUSD-PERP",

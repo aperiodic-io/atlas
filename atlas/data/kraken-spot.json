@@ -4161,6 +4161,28 @@
     "denominator": "USD"
   },
   {
+    "id": "BYDCOSPV/USD",
+    "type": "spot",
+    "base_coin": "BYDCOSPV",
+    "quote_coin": "USD",
+    "underlying": "equity",
+    "first_capture": "2026-12-16T13:10:53.066Z",
+    "internal_id": "spot-BYDCOSPV-USD",
+    "symbol": "BYDCOSPV",
+    "denominator": "USD"
+  },
+  {
+    "id": "BYDCOx/USD",
+    "type": "spot",
+    "base_coin": "BYDCOx",
+    "quote_coin": "USD",
+    "underlying": "equity",
+    "first_capture": "2026-12-16T13:10:53.066Z",
+    "internal_id": "spot-BYDCOX-USD",
+    "symbol": "BYDCOX",
+    "denominator": "USD"
+  },
+  {
     "id": "C98/EUR",
     "type": "spot",
     "first_capture": "2022-09-29T00:00:00.000Z",
@@ -10924,6 +10946,28 @@
     "denominator": "USD"
   },
   {
+    "id": "KUAISPV/USD",
+    "type": "spot",
+    "base_coin": "KUAISPV",
+    "quote_coin": "USD",
+    "underlying": "equity",
+    "first_capture": "2026-12-16T13:10:53.066Z",
+    "internal_id": "spot-KUAISPV-USD",
+    "symbol": "KUAISPV",
+    "denominator": "USD"
+  },
+  {
+    "id": "KUAIx/USD",
+    "type": "spot",
+    "base_coin": "KUAIx",
+    "quote_coin": "USD",
+    "underlying": "equity",
+    "first_capture": "2026-12-16T13:10:53.066Z",
+    "internal_id": "spot-KUAIX-USD",
+    "symbol": "KUAIX",
+    "denominator": "USD"
+  },
+  {
     "id": "KUJI/EUR",
     "type": "spot",
     "first_capture": "2024-07-02T00:00:00.000Z",
@@ -12192,6 +12236,28 @@
     "denominator": "USD"
   },
   {
+    "id": "MEITSPV/USD",
+    "type": "spot",
+    "base_coin": "MEITSPV",
+    "quote_coin": "USD",
+    "underlying": "equity",
+    "first_capture": "2026-12-16T13:10:53.066Z",
+    "internal_id": "spot-MEITSPV-USD",
+    "symbol": "MEITSPV",
+    "denominator": "USD"
+  },
+  {
+    "id": "MEITx/USD",
+    "type": "spot",
+    "base_coin": "MEITx",
+    "quote_coin": "USD",
+    "underlying": "equity",
+    "first_capture": "2026-12-16T13:10:53.066Z",
+    "internal_id": "spot-MEITX-USD",
+    "symbol": "MEITX",
+    "denominator": "USD"
+  },
+  {
     "id": "MELANIA/EUR",
     "type": "spot",
     "base_coin": "MELANIA",
@@ -12523,6 +12589,28 @@
     "internal_id": "spot-MINA-BTC",
     "symbol": "MINA",
     "denominator": "BTC"
+  },
+  {
+    "id": "MINIMAXSPV/USD",
+    "type": "spot",
+    "base_coin": "MINIMAXSPV",
+    "quote_coin": "USD",
+    "underlying": "equity",
+    "first_capture": "2026-12-16T13:10:53.066Z",
+    "internal_id": "spot-MINIMAXSPV-USD",
+    "symbol": "MINIMAXSPV",
+    "denominator": "USD"
+  },
+  {
+    "id": "MINIMAXx/USD",
+    "type": "spot",
+    "base_coin": "MINIMAXx",
+    "quote_coin": "USD",
+    "underlying": "equity",
+    "first_capture": "2026-12-16T13:10:53.066Z",
+    "internal_id": "spot-MINIMAXX-USD",
+    "symbol": "MINIMAXX",
+    "denominator": "USD"
   },
   {
     "id": "MIR/EUR",
@@ -15195,6 +15283,28 @@
     "first_capture": "2024-09-19T00:00:00.000Z",
     "internal_id": "spot-POPCAT-USD",
     "symbol": "POPCAT",
+    "denominator": "USD"
+  },
+  {
+    "id": "POPMTSPV/USD",
+    "type": "spot",
+    "base_coin": "POPMTSPV",
+    "quote_coin": "USD",
+    "underlying": "equity",
+    "first_capture": "2026-12-16T13:10:53.066Z",
+    "internal_id": "spot-POPMTSPV-USD",
+    "symbol": "POPMTSPV",
+    "denominator": "USD"
+  },
+  {
+    "id": "POPMTx/USD",
+    "type": "spot",
+    "base_coin": "POPMTx",
+    "quote_coin": "USD",
+    "underlying": "equity",
+    "first_capture": "2026-12-16T13:10:53.066Z",
+    "internal_id": "spot-POPMTX-USD",
+    "symbol": "POPMTX",
     "denominator": "USD"
   },
   {
@@ -19233,6 +19343,28 @@
     "internal_id": "spot-TBTC-BTC",
     "symbol": "TBTC",
     "denominator": "BTC"
+  },
+  {
+    "id": "TCENTSPV/USD",
+    "type": "spot",
+    "base_coin": "TCENTSPV",
+    "quote_coin": "USD",
+    "underlying": "equity",
+    "first_capture": "2026-12-16T13:10:53.066Z",
+    "internal_id": "spot-TCENTSPV-USD",
+    "symbol": "TCENTSPV",
+    "denominator": "USD"
+  },
+  {
+    "id": "TCENTx/USD",
+    "type": "spot",
+    "base_coin": "TCENTx",
+    "quote_coin": "USD",
+    "underlying": "equity",
+    "first_capture": "2026-12-16T13:10:53.066Z",
+    "internal_id": "spot-TCENTX-USD",
+    "symbol": "TCENTX",
+    "denominator": "USD"
   },
   {
     "id": "TCS/USD",

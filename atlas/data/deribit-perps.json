@@ -361,6 +361,21 @@
     "margin": "USDC"
   },
   {
+    "id": "AXTI_USDC-PERPETUAL",
+    "type": "perpetual",
+    "base_coin": "AXTI",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-15T11:54:57.000Z",
+    "internal_id": "perpetual-AXTI-USDC:USDC",
+    "symbol": "AXTI",
+    "denominator": "USDC",
+    "margin": "USDC"
+  },
+  {
     "id": "BASED1_USDC-PERPETUAL",
     "type": "perpetual",
     "base_coin": "BASED1",
@@ -596,6 +611,21 @@
     "margin": "USDC"
   },
   {
+    "id": "COHR_USDC-PERPETUAL",
+    "type": "perpetual",
+    "base_coin": "COHR",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-15T11:54:40.000Z",
+    "internal_id": "perpetual-COHR-USDC:USDC",
+    "symbol": "COHR",
+    "denominator": "USDC",
+    "margin": "USDC"
+  },
+  {
     "id": "COIN50_USDC-PERPETUAL",
     "type": "perpetual",
     "base_coin": "COIN50",
@@ -652,6 +682,21 @@
     "first_capture": "2026-08-20T00:00:00.000Z",
     "internal_id": "perpetual-CRV-USDC:USDC",
     "symbol": "CRV",
+    "denominator": "USDC",
+    "margin": "USDC"
+  },
+  {
+    "id": "CRWD_USDC-PERPETUAL",
+    "type": "perpetual",
+    "base_coin": "CRWD",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-15T11:55:14.000Z",
+    "internal_id": "perpetual-CRWD-USDC:USDC",
+    "symbol": "CRWD",
     "denominator": "USDC",
     "margin": "USDC"
   },
@@ -1116,6 +1161,21 @@
     "margin": "USDC"
   },
   {
+    "id": "IREN_USDC-PERPETUAL",
+    "type": "perpetual",
+    "base_coin": "IREN",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-15T11:55:20.000Z",
+    "internal_id": "perpetual-IREN-USDC:USDC",
+    "symbol": "IREN",
+    "denominator": "USDC",
+    "margin": "USDC"
+  },
+  {
     "id": "JASMY_USDC-PERPETUAL",
     "type": "perpetual",
     "base_coin": "JASMY",
@@ -1406,6 +1466,21 @@
     "margin": "USDC"
   },
   {
+    "id": "NATGAS_USDC-PERPETUAL",
+    "type": "perpetual",
+    "base_coin": "NATGAS",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "commodity",
+    "first_capture": "2026-12-15T11:54:45.000Z",
+    "internal_id": "perpetual-NATGAS-USDC:USDC",
+    "symbol": "NATGAS",
+    "denominator": "USDC",
+    "margin": "USDC"
+  },
+  {
     "id": "NBIS_USDC-PERPETUAL",
     "type": "perpetual",
     "base_coin": "NBIS",
@@ -1432,6 +1507,21 @@
     "first_capture": "2022-04-28T00:00:00.000Z",
     "internal_id": "perpetual-NEAR-USDC:USDC",
     "symbol": "NEAR",
+    "denominator": "USDC",
+    "margin": "USDC"
+  },
+  {
+    "id": "NET_USDC-PERPETUAL",
+    "type": "perpetual",
+    "base_coin": "NET",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-15T11:55:09.000Z",
+    "internal_id": "perpetual-NET-USDC:USDC",
+    "symbol": "NET",
     "denominator": "USDC",
     "margin": "USDC"
   },
@@ -1552,6 +1642,21 @@
     "first_capture": "2026-10-14T00:00:00.000Z",
     "internal_id": "perpetual-ORCL-USDC:USDC",
     "symbol": "ORCL",
+    "denominator": "USDC",
+    "margin": "USDC"
+  },
+  {
+    "id": "PANW_USDC-PERPETUAL",
+    "type": "perpetual",
+    "base_coin": "PANW",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-15T11:55:32.000Z",
+    "internal_id": "perpetual-PANW-USDC:USDC",
+    "symbol": "PANW",
     "denominator": "USDC",
     "margin": "USDC"
   },
@@ -1717,6 +1822,21 @@
     "first_capture": "2026-09-18T00:00:00.000Z",
     "internal_id": "perpetual-PYTH-USDC:USDC",
     "symbol": "PYTH",
+    "denominator": "USDC",
+    "margin": "USDC"
+  },
+  {
+    "id": "QCOM_USDC-PERPETUAL",
+    "type": "perpetual",
+    "base_coin": "QCOM",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-15T11:55:25.000Z",
+    "internal_id": "perpetual-QCOM-USDC:USDC",
+    "symbol": "QCOM",
     "denominator": "USDC",
     "margin": "USDC"
   },
@@ -2001,6 +2121,21 @@
     "margin": "USDC"
   },
   {
+    "id": "SQQQ_USDC-PERPETUAL",
+    "type": "perpetual",
+    "base_coin": "SQQQ",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-15T11:54:52.000Z",
+    "internal_id": "perpetual-SQQQ-USDC:USDC",
+    "symbol": "SQQQ",
+    "denominator": "USDC",
+    "margin": "USDC"
+  },
+  {
     "id": "STRK_USDC-PERPETUAL",
     "type": "perpetual",
     "base_coin": "STRK",
@@ -2087,6 +2222,21 @@
     "first_capture": "2026-09-18T00:00:00.000Z",
     "internal_id": "perpetual-TOWNS-USDC:USDC",
     "symbol": "TOWNS",
+    "denominator": "USDC",
+    "margin": "USDC"
+  },
+  {
+    "id": "TQQQ_USDC-PERPETUAL",
+    "type": "perpetual",
+    "base_coin": "TQQQ",
+    "quote_coin": "USDC",
+    "margin_asset": "USDC",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-15T11:55:03.000Z",
+    "internal_id": "perpetual-TQQQ-USDC:USDC",
+    "symbol": "TQQQ",
     "denominator": "USDC",
     "margin": "USDC"
   },
