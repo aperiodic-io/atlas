@@ -362,6 +362,28 @@
       "symbol": "PONS"
     },
     {
+      "cmc_id": null,
+      "evidence": {
+        "candidates": [],
+        "catalogue_issue": "tolerated 3 unreadable of 7678 rows (3 duplicated): 0.0391%, within 0.500%",
+        "catalogue_trustworthy": true,
+        "confidence": "high",
+        "exchange_symbol": "TSMC",
+        "price_probe_status": "no_ticker_candidate",
+        "rationale": "CoinMarketCap lists no asset with this ticker."
+      },
+      "instrument": {
+        "exchange": "binance-futures",
+        "first_capture": "2026-12-17T02:30:00Z",
+        "original_id": "tsmcusdt"
+      },
+      "method": "no_ticker_candidate",
+      "recorded_at": "2026-12-16T14:42:22.997915Z",
+      "slug": "",
+      "status": "unmapped",
+      "symbol": "TSMC"
+    },
+    {
       "cmc_id": 40974,
       "evidence": {
         "candidates": [
