@@ -1429,6 +1429,27 @@
     "unified_id": "perpetual-ARKM-USDT:USDT"
   },
   {
+    "id": "arkusdt",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "base_asset": "ARK",
+    "quote_asset": "USDT",
+    "margin_asset": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-16T13:40:00.000Z",
+    "internal_id": "perpetual-ARK-USDT:USDT",
+    "symbol": "ARK",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 1586,
+    "category": [],
+    "base_asset_id": "ARK",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-ARK-USDT:USDT"
+  },
+  {
     "id": "armusdt",
     "type": "perpetual",
     "contract_size": 1.0,

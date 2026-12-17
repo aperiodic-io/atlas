@@ -30478,7 +30478,7 @@
     ],
     "first_capture": "2025-11-28T00:00:00.000Z",
     "base_asset_id": "GUA",
-    "base_asset_match": "cmc_market_pair",
+    "base_asset_match": "venue_lineage",
     "quote_asset_id": "USDT",
     "unified_id": "spot-GUA-USDT"
   },
@@ -53021,7 +53021,7 @@
     "symbol": "PNUT3L",
     "denominator": "USDT",
     "first_capture": "2024-11-26T00:00:00.000Z",
-    "missing_since": "2026-12-16T13:07:00.491Z",
+    "end_date": "2026-12-16T13:07:00.491Z",
     "quote_asset_id": "USDT"
   },
   {
@@ -53033,7 +53033,7 @@
     "symbol": "PNUT3S",
     "denominator": "USDT",
     "first_capture": "2024-11-26T00:00:00.000Z",
-    "missing_since": "2026-12-16T13:07:00.491Z",
+    "end_date": "2026-12-16T13:07:00.491Z",
     "quote_asset_id": "USDT"
   },
   {

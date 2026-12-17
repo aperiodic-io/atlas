@@ -8325,8 +8325,15 @@
     "symbol": "EURUSD",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 43074,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "EURUSD",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
-    "margin_asset_id": "USDT"
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-EURUSD-USDT:USDT"
   },
   {
     "id": "EUVUSDT",
@@ -9501,8 +9508,15 @@
     "symbol": "GBPUSD",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 43075,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "GBPUSD",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
-    "margin_asset_id": "USDT"
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-GBPUSD-USDT:USDT"
   },
   {
     "id": "GDXUSDT",
@@ -13769,7 +13783,7 @@
       "Generative AI",
       "AI Applications"
     ],
-    "missing_since": "2026-12-16T13:07:12.908Z",
+    "end_date": "2026-12-16T13:07:12.908Z",
     "base_asset_id": "LYN",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -17685,7 +17699,7 @@
     "category": [
       "Memes"
     ],
-    "missing_since": "2026-12-16T13:07:12.908Z",
+    "end_date": "2026-12-16T13:07:12.908Z",
     "base_asset_id": "PNUT",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -23667,8 +23681,15 @@
     "symbol": "USDJPY",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 43076,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "USDJPY",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
-    "margin_asset_id": "USDT"
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-USDJPY-USDT:USDT"
   },
   {
     "id": "USELESSUSDT",

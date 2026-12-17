@@ -7405,7 +7405,7 @@
     "internal_id": "spot-PNUT-USD",
     "symbol": "PNUT",
     "denominator": "USD",
-    "missing_since": "2026-12-16T13:07:18.101Z"
+    "end_date": "2026-12-16T13:07:18.101Z"
   },
   {
     "id": "PNUT_USDT",
@@ -7417,7 +7417,7 @@
     "internal_id": "spot-PNUT-USDT",
     "symbol": "PNUT",
     "denominator": "USDT",
-    "missing_since": "2026-12-16T13:07:18.101Z"
+    "end_date": "2026-12-16T13:07:18.101Z"
   },
   {
     "id": "POLS_USD",
@@ -9290,7 +9290,8 @@
     "first_capture": "2024-12-27T00:00:00.000Z",
     "internal_id": "spot-TEVA-USD",
     "symbol": "TEVA",
-    "denominator": "USD"
+    "denominator": "USD",
+    "missing_since": "2026-12-17T08:00:37.108Z"
   },
   {
     "id": "TFUEL_USD",

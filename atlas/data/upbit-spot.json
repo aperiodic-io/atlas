@@ -108,6 +108,17 @@
     "denominator": "BTC"
   },
   {
+    "id": "BTC-AEON",
+    "type": "spot",
+    "base_coin": "AEON",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-17T08:04:16.298Z",
+    "internal_id": "spot-AEON-BTC",
+    "symbol": "AEON",
+    "denominator": "BTC"
+  },
+  {
     "id": "BTC-AERGO",
     "type": "spot",
     "first_capture": "2021-03-03T00:00:00.000Z",
@@ -993,6 +1004,17 @@
     "first_capture": "2021-03-03T00:00:00.000Z",
     "internal_id": "spot-COMP-BTC",
     "symbol": "COMP",
+    "denominator": "BTC"
+  },
+  {
+    "id": "BTC-COOKIE",
+    "type": "spot",
+    "base_coin": "COOKIE",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-17T08:04:16.298Z",
+    "internal_id": "spot-COOKIE-BTC",
+    "symbol": "COOKIE",
     "denominator": "BTC"
   },
   {
@@ -7298,6 +7320,17 @@
     "denominator": "KRW"
   },
   {
+    "id": "KRW-NOT",
+    "type": "spot",
+    "base_coin": "NOT",
+    "quote_coin": "KRW",
+    "underlying": "crypto",
+    "first_capture": "2026-12-17T08:04:16.298Z",
+    "internal_id": "spot-NOT-KRW",
+    "symbol": "NOT",
+    "denominator": "KRW"
+  },
+  {
     "id": "KRW-NPXS",
     "type": "spot",
     "first_capture": "2021-03-03T00:00:00.000Z",
@@ -9025,6 +9058,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "USDT-AEON",
+    "type": "spot",
+    "base_coin": "AEON",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-17T08:04:16.298Z",
+    "internal_id": "spot-AEON-USDT",
+    "symbol": "AEON",
+    "denominator": "USDT"
+  },
+  {
     "id": "USDT-AERO",
     "type": "spot",
     "base_coin": "AERO",
@@ -9593,6 +9637,17 @@
     "first_capture": "2026-12-09T14:13:01.141Z",
     "internal_id": "spot-CLEAR-USDT",
     "symbol": "CLEAR",
+    "denominator": "USDT"
+  },
+  {
+    "id": "USDT-COOKIE",
+    "type": "spot",
+    "base_coin": "COOKIE",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-17T08:04:16.298Z",
+    "internal_id": "spot-COOKIE-USDT",
+    "symbol": "COOKIE",
     "denominator": "USDT"
   },
   {
@@ -10780,6 +10835,17 @@
     "end_date": "2026-03-31T00:00:00.000Z",
     "internal_id": "spot-NOM-USDT",
     "symbol": "NOM",
+    "denominator": "USDT"
+  },
+  {
+    "id": "USDT-NOT",
+    "type": "spot",
+    "base_coin": "NOT",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-17T08:04:16.298Z",
+    "internal_id": "spot-NOT-USDT",
+    "symbol": "NOT",
     "denominator": "USDT"
   },
   {

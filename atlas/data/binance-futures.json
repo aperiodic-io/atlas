@@ -9226,6 +9226,10 @@
     "symbol": "EURUSD",
     "denominator": "USDC",
     "margin": "USDC",
+    "cmc_id": 43074,
+    "category": [
+      "DeFi"
+    ],
     "base_asset_id": "EURUSD",
     "base_asset_match": "venue_reference",
     "quote_asset_id": "USDC",
@@ -10314,6 +10318,10 @@
     "symbol": "GBPUSD",
     "denominator": "USDC",
     "margin": "USDC",
+    "cmc_id": 43075,
+    "category": [
+      "DeFi"
+    ],
     "base_asset_id": "GBPUSD",
     "base_asset_match": "venue_reference",
     "quote_asset_id": "USDC",
@@ -12568,7 +12576,7 @@
       "Tokenized Stock"
     ],
     "base_asset_id": "JD",
-    "base_asset_match": "cross_venue_consensus",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-JD-USDT:USDT"
@@ -22206,8 +22214,16 @@
     "symbol": "TSMC",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 43073,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "2330",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
-    "margin_asset_id": "USDT"
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-2330-USDT:USDT"
   },
   {
     "id": "tsmusdt",
@@ -22821,6 +22837,10 @@
     "symbol": "USDJPY",
     "denominator": "USDC",
     "margin": "USDC",
+    "cmc_id": 43076,
+    "category": [
+      "DeFi"
+    ],
     "base_asset_id": "USDJPY",
     "base_asset_match": "venue_reference",
     "quote_asset_id": "USDC",

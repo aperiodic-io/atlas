@@ -6744,6 +6744,23 @@
     "unified_id": "perpetual-TENCENT-USDC:USDC"
   },
   {
+    "id": "io:U",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "equity",
+    "first_capture": "2026-12-17T07:59:54.533Z",
+    "internal_id": "perpetual-IO:U-USDC:USDC",
+    "symbol": "IO:U",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "base_asset_id": "U.EQUITY",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-U.EQUITY-USDC:USDC"
+  },
+  {
     "id": "io:XIAOMI",
     "type": "perpetual",
     "contract_size": 1.0,
@@ -7004,6 +7021,10 @@
     "underlying": "forex",
     "first_capture": "2026-04-23T00:00:00.000Z",
     "end_date": "2026-06-17T00:00:00.000Z",
+    "cmc_id": 43074,
+    "category": [
+      "DeFi"
+    ],
     "base_asset_id": "EURUSD",
     "base_asset_match": "venue_reference",
     "quote_asset_id": "USDH",
@@ -7481,6 +7502,10 @@
     "first_capture": "2026-09-28T12:18:41Z",
     "underlying": "forex",
     "end_date": "2026-10-20T07:03:06.549Z",
+    "cmc_id": 43074,
+    "category": [
+      "DeFi"
+    ],
     "base_asset_id": "EURUSD",
     "base_asset_match": "venue_reference",
     "quote_asset_id": "USDC",
@@ -9789,6 +9814,10 @@
     "margin_asset": "USDC",
     "underlying": "forex",
     "first_capture": "2025-12-23T00:00:00.000Z",
+    "cmc_id": 43074,
+    "category": [
+      "DeFi"
+    ],
     "base_asset_id": "EURUSD",
     "base_asset_match": "venue_reference",
     "quote_asset_id": "USDC",
@@ -9890,6 +9919,10 @@
     "margin_asset": "USDC",
     "underlying": "forex",
     "first_capture": "2026-05-18T00:00:00.000Z",
+    "cmc_id": 43075,
+    "category": [
+      "DeFi"
+    ],
     "base_asset_id": "GBPUSD",
     "base_asset_match": "venue_reference",
     "quote_asset_id": "USDC",
@@ -10327,6 +10360,10 @@
     "margin_asset": "USDC",
     "underlying": "forex",
     "first_capture": "2025-12-23T00:00:00.000Z",
+    "cmc_id": 43076,
+    "category": [
+      "DeFi"
+    ],
     "base_asset_id": "USDJPY",
     "base_asset_match": "venue_reference",
     "quote_asset_id": "USDC",

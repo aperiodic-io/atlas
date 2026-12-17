@@ -32595,6 +32595,16 @@
     "unified_id": "spot-BIDUX-USDT"
   },
   {
+    "id": "XBILI-USDT",
+    "type": "spot",
+    "underlying": "equity",
+    "first_capture": "2026-12-17T06:30:00.000Z",
+    "internal_id": "spot-XBILI-USDT",
+    "symbol": "XBILI",
+    "denominator": "USDT",
+    "quote_asset_id": "USDT"
+  },
+  {
     "id": "XBMNR-USDT",
     "type": "spot",
     "internal_id": "spot-XBMNR-USDT",
@@ -32956,6 +32966,16 @@
     "denominator": "USDT",
     "underlying": "equity",
     "first_capture": "2026-08-18T00:00:00.000Z",
+    "quote_asset_id": "USDT"
+  },
+  {
+    "id": "XCRML-USDT",
+    "type": "spot",
+    "underlying": "equity",
+    "first_capture": "2026-12-17T07:00:00.000Z",
+    "internal_id": "spot-XCRML-USDT",
+    "symbol": "XCRML",
+    "denominator": "USDT",
     "quote_asset_id": "USDT"
   },
   {
@@ -33944,6 +33964,16 @@
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "unified_id": "spot-KSTRX-USDT"
+  },
+  {
+    "id": "XKUAISHOU-USDT",
+    "type": "spot",
+    "underlying": "equity",
+    "first_capture": "2026-12-17T06:00:00.000Z",
+    "internal_id": "spot-XKUAISHOU-USDT",
+    "symbol": "XKUAISHOU",
+    "denominator": "USDT",
+    "quote_asset_id": "USDT"
   },
   {
     "id": "XLITE-USDC",

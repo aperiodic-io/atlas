@@ -10455,6 +10455,10 @@
     "symbol": "EURUSD",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 43074,
+    "category": [
+      "DeFi"
+    ],
     "base_asset_id": "EURUSD",
     "base_asset_match": "venue_reference",
     "quote_asset_id": "USDT",
@@ -12083,6 +12087,10 @@
     "symbol": "GBPUSD",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 43075,
+    "category": [
+      "DeFi"
+    ],
     "base_asset_id": "GBPUSD",
     "base_asset_match": "venue_reference",
     "quote_asset_id": "USDT",
@@ -13272,7 +13280,7 @@
     "category": [
       "DApp"
     ],
-    "missing_since": "2026-12-16T13:07:02.437Z",
+    "end_date": "2026-12-16T13:07:02.437Z",
     "base_asset_id": "GUA",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -17829,7 +17837,7 @@
       "Generative AI",
       "AI Applications"
     ],
-    "missing_since": "2026-12-16T13:07:02.437Z",
+    "end_date": "2026-12-16T13:07:02.437Z",
     "base_asset_id": "LYN",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -23386,7 +23394,7 @@
     "category": [
       "Memes"
     ],
-    "missing_since": "2026-12-16T13:07:02.437Z",
+    "end_date": "2026-12-16T13:07:02.437Z",
     "base_asset_id": "PNUT",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",

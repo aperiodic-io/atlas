@@ -288,6 +288,24 @@
    "minted_at": "2026-11-01"
   },
   {
+   "asset_id": "2330",
+   "ticker": "2330",
+   "name": "Taiwan Semiconductor Manufacturing Co Ltd (Derivatives)",
+   "asset_class": "equity",
+   "cmc_id": 43073,
+   "cmc_slug": "taiwan-semiconductor-manufacturing-co-ltd-derivatives",
+   "categories": [
+    "DeFi",
+    "Tokenized Stock"
+   ],
+   "aliases": [
+    "TSMC"
+   ],
+   "status": "active",
+   "cmc_date_added": "2026-12-17T04:13:09Z",
+   "minted_at": "2026-12-17"
+  },
+  {
    "asset_id": "259960",
    "ticker": "259960",
    "name": "259960",
@@ -11202,9 +11220,15 @@
   {
    "asset_id": "EURUSD",
    "ticker": "EURUSD",
-   "name": "EUR/USD",
+   "name": "Euro (Derivatives)",
    "asset_class": "forex",
+   "cmc_id": 43074,
+   "cmc_slug": "euro-derivatives",
+   "categories": [
+    "DeFi"
+   ],
    "status": "active",
+   "cmc_date_added": "2026-12-17T05:56:53Z",
    "minted_at": "2026-10-30"
   },
   {
@@ -12887,9 +12911,15 @@
   {
    "asset_id": "GBPUSD",
    "ticker": "GBPUSD",
-   "name": "GBP/USD",
+   "name": "British pound (Derivatives)",
    "asset_class": "forex",
+   "cmc_id": 43075,
+   "cmc_slug": "british-pound-derivatives",
+   "categories": [
+    "DeFi"
+   ],
    "status": "active",
+   "cmc_date_added": "2026-12-17T05:56:53Z",
    "minted_at": "2026-10-30"
   },
   {
@@ -34260,6 +34290,14 @@
    "minted_at": "2026-10-14"
   },
   {
+   "asset_id": "U.EQUITY",
+   "ticker": "U",
+   "name": "U",
+   "asset_class": "equity",
+   "status": "active",
+   "minted_at": "2026-12-17"
+  },
+  {
    "asset_id": "U.UNION",
    "ticker": "U",
    "name": "Union",
@@ -35010,9 +35048,15 @@
   {
    "asset_id": "USDJPY",
    "ticker": "USDJPY",
-   "name": "USD/JPY",
+   "name": "USDJPY Forex (Derivatives)",
    "asset_class": "forex",
+   "cmc_id": 43076,
+   "cmc_slug": "usdjpy-forex-derivatives",
+   "categories": [
+    "DeFi"
+   ],
    "status": "active",
+   "cmc_date_added": "2026-12-17T05:56:53Z",
    "minted_at": "2026-10-30"
   },
   {
