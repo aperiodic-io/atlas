@@ -32602,7 +32602,15 @@
     "internal_id": "spot-XBILI-USDT",
     "symbol": "XBILI",
     "denominator": "USDT",
-    "quote_asset_id": "USDT"
+    "cmc_id": 43080,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "BILIX",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-BILIX-USDT"
   },
   {
     "id": "XBMNR-USDT",
@@ -32976,7 +32984,15 @@
     "internal_id": "spot-XCRML-USDT",
     "symbol": "XCRML",
     "denominator": "USDT",
-    "quote_asset_id": "USDT"
+    "cmc_id": 43081,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "CRMLX",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-CRMLX-USDT"
   },
   {
     "id": "XCRWD-USDT",
@@ -33107,6 +33123,34 @@
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "unified_id": "spot-DELLX-USDT"
+  },
+  {
+    "id": "XDIS-USDT",
+    "type": "spot",
+    "underlying": "equity",
+    "first_capture": "2026-12-18T06:30:00.000Z",
+    "internal_id": "spot-XDIS-USDT",
+    "symbol": "XDIS",
+    "denominator": "USDT",
+    "cmc_id": 43082,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "DISX",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-DISX-USDT"
+  },
+  {
+    "id": "XDJT-USDT",
+    "type": "spot",
+    "underlying": "equity",
+    "first_capture": "2026-12-18T07:00:00.000Z",
+    "internal_id": "spot-XDJT-USDT",
+    "symbol": "XDJT",
+    "denominator": "USDT",
+    "quote_asset_id": "USDT"
   },
   {
     "id": "XDKNG-USDT",
@@ -33700,6 +33744,16 @@
     "unified_id": "spot-IBMX-USDT"
   },
   {
+    "id": "XILMN-USDT",
+    "type": "spot",
+    "underlying": "equity",
+    "first_capture": "2026-12-18T07:30:00.000Z",
+    "internal_id": "spot-XILMN-USDT",
+    "symbol": "XILMN",
+    "denominator": "USDT",
+    "quote_asset_id": "USDT"
+  },
+  {
     "id": "XINFQ-USDT",
     "type": "spot",
     "internal_id": "spot-XINFQ-USDT",
@@ -33973,7 +34027,15 @@
     "internal_id": "spot-XKUAISHOU-USDT",
     "symbol": "XKUAISHOU",
     "denominator": "USDT",
-    "quote_asset_id": "USDT"
+    "cmc_id": 41011,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "KUAIX",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-KUAIX-USDT"
   },
   {
     "id": "XLITE-USDC",
@@ -34245,6 +34307,24 @@
     "symbol": "XMCD",
     "denominator": "USDT",
     "quote_asset_id": "USDT"
+  },
+  {
+    "id": "XMEITUAN-USDT",
+    "type": "spot",
+    "underlying": "equity",
+    "first_capture": "2026-12-18T06:00:00.000Z",
+    "internal_id": "spot-XMEITUAN-USDT",
+    "symbol": "XMEITUAN",
+    "denominator": "USDT",
+    "cmc_id": 41063,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "MEITX",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-MEITX-USDT"
   },
   {
     "id": "XMETA-USDC",

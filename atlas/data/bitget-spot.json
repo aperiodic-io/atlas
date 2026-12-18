@@ -20320,6 +20320,18 @@
     "quote_asset_id": "USDT"
   },
   {
+    "id": "RBUGUSDT",
+    "type": "spot",
+    "base_coin": "rBUG",
+    "quote_coin": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-16T06:51:03.906Z",
+    "internal_id": "spot-RBUG-USDT",
+    "symbol": "RBUG",
+    "denominator": "USDT",
+    "quote_asset_id": "USDT"
+  },
+  {
     "id": "RBULLUSDT",
     "type": "spot",
     "base_coin": "rBULL",
@@ -29830,6 +29842,18 @@
     "quote_asset_id": "USDT"
   },
   {
+    "id": "RHACKUSDT",
+    "type": "spot",
+    "base_coin": "rHACK",
+    "quote_coin": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-16T06:51:03.946Z",
+    "internal_id": "spot-RHACK-USDT",
+    "symbol": "RHACK",
+    "denominator": "USDT",
+    "quote_asset_id": "USDT"
+  },
+  {
     "id": "RHALOUSDT",
     "type": "spot",
     "base_coin": "rHALO",
@@ -31657,6 +31681,18 @@
     "symbol": "RIGV",
     "denominator": "USDT",
     "first_capture": "2026-10-18T00:00:00.000Z",
+    "quote_asset_id": "USDT"
+  },
+  {
+    "id": "RIHAKUSDT",
+    "type": "spot",
+    "base_coin": "rIHAK",
+    "quote_coin": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-16T06:51:03.985Z",
+    "internal_id": "spot-RIHAK-USDT",
+    "symbol": "RIHAK",
+    "denominator": "USDT",
     "quote_asset_id": "USDT"
   },
   {
@@ -42635,6 +42671,18 @@
     "quote_asset_id": "USDT"
   },
   {
+    "id": "RQTUMUSDT",
+    "type": "spot",
+    "base_coin": "rQTUM",
+    "quote_coin": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-16T06:51:03.857Z",
+    "internal_id": "spot-RQTUM-USDT",
+    "symbol": "RQTUM",
+    "denominator": "USDT",
+    "quote_asset_id": "USDT"
+  },
+  {
     "id": "RQTWOUSDT",
     "type": "spot",
     "base_coin": "rQTWO",
@@ -45602,6 +45650,18 @@
     "first_capture": "2026-10-28T12:51:03.350Z",
     "internal_id": "spot-RSMC-USDT",
     "symbol": "RSMC",
+    "denominator": "USDT",
+    "quote_asset_id": "USDT"
+  },
+  {
+    "id": "RSMDSUSDT",
+    "type": "spot",
+    "base_coin": "rSMDS",
+    "quote_coin": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-16T06:51:04.026Z",
+    "internal_id": "spot-RSMDS-USDT",
+    "symbol": "RSMDS",
     "denominator": "USDT",
     "quote_asset_id": "USDT"
   },

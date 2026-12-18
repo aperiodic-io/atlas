@@ -3690,7 +3690,8 @@
     "first_capture": "2023-04-04T00:00:00.000Z",
     "internal_id": "spot-FLOKI-USDT",
     "symbol": "FLOKI",
-    "denominator": "USDT"
+    "denominator": "USDT",
+    "missing_since": "2026-12-18T07:42:55.972Z"
   },
   {
     "id": "FLOW_BTC",
@@ -4804,7 +4805,8 @@
     "first_capture": "2022-06-01T00:00:00.000Z",
     "internal_id": "spot-ILV-USDT",
     "symbol": "ILV",
-    "denominator": "USDT"
+    "denominator": "USDT",
+    "missing_since": "2026-12-18T07:42:55.972Z"
   },
   {
     "id": "IMU_USD",
@@ -9291,7 +9293,7 @@
     "internal_id": "spot-TEVA-USD",
     "symbol": "TEVA",
     "denominator": "USD",
-    "missing_since": "2026-12-17T08:00:37.108Z"
+    "end_date": "2026-12-17T08:00:37.108Z"
   },
   {
     "id": "TFUEL_USD",
@@ -10155,7 +10157,8 @@
     "first_capture": "2022-11-01T00:00:00.000Z",
     "internal_id": "spot-WBTC-USD",
     "symbol": "WBTC",
-    "denominator": "USD"
+    "denominator": "USD",
+    "missing_since": "2026-12-18T07:42:55.972Z"
   },
   {
     "id": "WBTC_USDC",

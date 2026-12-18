@@ -907,6 +907,21 @@
     "margin": "USDT"
   },
   {
+    "id": "ALKSSTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "ALKSSTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.001,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-17T11:55:00Z",
+    "internal_id": "perpetual-ALKSSTOCK-USDT:USDT",
+    "symbol": "ALKSSTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "ALLO_USDT",
     "type": "perpetual",
     "base_coin": "ALLO",
@@ -7989,7 +8004,7 @@
     "symbol": "GUA",
     "denominator": "USDT",
     "margin": "USDT",
-    "missing_since": "2026-12-17T08:00:11.863Z"
+    "end_date": "2026-12-17T08:00:11.863Z"
   },
   {
     "id": "GUCSTOCK_USDT",
@@ -10879,7 +10894,8 @@
     "internal_id": "perpetual-LYN-USDT:USDT",
     "symbol": "LYN",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-18T07:42:50.957Z"
   },
   {
     "id": "LYTE_USDT",
@@ -13890,6 +13906,21 @@
     "first_capture": "2025-11-14T11:10:00Z",
     "internal_id": "perpetual-PIEVERSE-USDT:USDT",
     "symbol": "PIEVERSE",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "PINO_USDT",
+    "type": "perpetual",
+    "base_coin": "PINO",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 10.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-17T09:30:00Z",
+    "internal_id": "perpetual-PINO-USDT:USDT",
+    "symbol": "PINO",
     "denominator": "USDT",
     "margin": "USDT"
   },

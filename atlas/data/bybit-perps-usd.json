@@ -12813,6 +12813,31 @@
     "unified_id": "perpetual-ISRG-USDT:USDT"
   },
   {
+    "id": "IVVUSDT",
+    "type": "perpetual",
+    "base_coin": "IVV",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "equity",
+    "first_capture": "2026-12-17T09:05:35.000Z",
+    "internal_id": "perpetual-IVV-USDT:USDT",
+    "symbol": "IVV",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 43072,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "IVV",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-IVV-USDT:USDT"
+  },
+  {
     "id": "IWMUSDT",
     "type": "perpetual",
     "internal_id": "perpetual-IWM-USDT:USDT",
@@ -13579,6 +13604,26 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-KO-USDT:USDT"
+  },
+  {
+    "id": "KREUSDT",
+    "type": "perpetual",
+    "base_coin": "KRE",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "equity",
+    "first_capture": "2026-12-17T09:08:35.000Z",
+    "internal_id": "perpetual-KRE-USDT:USDT",
+    "symbol": "KRE",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "KRE",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-KRE-USDT:USDT"
   },
   {
     "id": "KRUSDT",
@@ -14566,6 +14611,7 @@
       "AI Applications"
     ],
     "cmc_id": 38561,
+    "end_date": "2026-12-17T09:00:00.000Z",
     "base_asset_id": "LYN",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -18895,6 +18941,7 @@
       "Memes"
     ],
     "cmc_id": 33788,
+    "end_date": "2026-12-17T11:55:00.000Z",
     "base_asset_id": "PNUT",
     "base_asset_match": "venue_lineage",
     "quote_asset_id": "USDC",
@@ -18919,6 +18966,7 @@
       "Memes"
     ],
     "cmc_id": 33788,
+    "end_date": "2026-12-17T09:00:00.000Z",
     "base_asset_id": "PNUT",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -23160,6 +23208,31 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-STRAX-USDT:USDT"
+  },
+  {
+    "id": "STRCUSDT",
+    "type": "perpetual",
+    "base_coin": "STRC",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "equity",
+    "first_capture": "2026-12-17T09:09:26.000Z",
+    "internal_id": "perpetual-STRC-USDT:USDT",
+    "symbol": "STRC",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 40557,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "STRC",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-STRC-USDT:USDT"
   },
   {
     "id": "STRKPERP",

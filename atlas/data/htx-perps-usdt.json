@@ -5407,6 +5407,21 @@
     "margin": "USDT"
   },
   {
+    "id": "KRE-USDT",
+    "type": "perpetual",
+    "base_coin": "KRE",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-18T00:00:00.000Z",
+    "internal_id": "perpetual-KRE-USDT:USDT",
+    "symbol": "KRE",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "KSM-USDT",
     "type": "perpetual",
     "first_capture": "2020-12-16T00:00:00.000Z",
@@ -6606,6 +6621,21 @@
     "denominator": "USDT",
     "margin": "USDT",
     "end_date": "2026-11-20T08:00:00.000Z"
+  },
+  {
+    "id": "MUFG-USDT",
+    "type": "perpetual",
+    "base_coin": "MUFG",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-18T00:00:00.000Z",
+    "internal_id": "perpetual-MUFG-USDT:USDT",
+    "symbol": "MUFG",
+    "denominator": "USDT",
+    "margin": "USDT"
   },
   {
     "id": "MUU-USDT",

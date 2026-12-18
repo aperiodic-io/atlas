@@ -631,6 +631,22 @@
     "margin": "USD"
   },
   {
+    "id": "BTCUSD-270924",
+    "type": "future",
+    "base_coin": "BTC",
+    "quote_coin": "USD",
+    "margin_asset": "USD",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "delivery_date": "2027-09-24T08:00:00+00:00",
+    "first_capture": "2026-12-18T07:42:53.722Z",
+    "internal_id": "future-BTC-USD:USD-20270924",
+    "symbol": "BTC",
+    "denominator": "USD",
+    "margin": "USD"
+  },
+  {
     "id": "ETHUSD-221125",
     "type": "future",
     "first_capture": "2022-11-01T00:00:00.000Z",
@@ -1257,6 +1273,22 @@
     "delivery_date": "2027-06-25T08:00:00+00:00",
     "first_capture": "2026-09-18T00:00:00.000Z",
     "internal_id": "future-ETH-USD:USD-20270625",
+    "symbol": "ETH",
+    "denominator": "USD",
+    "margin": "USD"
+  },
+  {
+    "id": "ETHUSD-270924",
+    "type": "future",
+    "base_coin": "ETH",
+    "quote_coin": "USD",
+    "margin_asset": "USD",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "delivery_date": "2027-09-24T08:00:00+00:00",
+    "first_capture": "2026-12-18T07:42:53.722Z",
+    "internal_id": "future-ETH-USD:USD-20270924",
     "symbol": "ETH",
     "denominator": "USD",
     "margin": "USD"

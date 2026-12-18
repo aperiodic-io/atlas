@@ -15428,8 +15428,13 @@
     "symbol": "IVV",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 43072,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
     "base_asset_id": "IVV",
-    "base_asset_match": "venue_reference",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-IVV-USDT:USDT"
@@ -16604,6 +16609,26 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-KS200-USDT:USDT"
+  },
+  {
+    "id": "KRE_USDT",
+    "type": "perpetual",
+    "base_coin": "KRE",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-18T09:00:00.000Z",
+    "internal_id": "perpetual-KRE-USDT:USDT",
+    "symbol": "KRE",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "KRE",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-KRE-USDT:USDT"
   },
   {
     "id": "KSM_USDT",
@@ -17839,7 +17864,7 @@
     ],
     "end_date": "2026-12-16T13:07:02.437Z",
     "base_asset_id": "LYN",
-    "base_asset_match": "cmc_market_pair",
+    "base_asset_match": "cross_venue_consensus",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-LYN-USDT:USDT"
@@ -17917,6 +17942,30 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-MAGMA-USDT:USDT"
+  },
+  {
+    "id": "MAGS_USDT",
+    "type": "perpetual",
+    "base_coin": "MAGS",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-18T09:00:00.000Z",
+    "internal_id": "perpetual-MAGS-USDT:USDT",
+    "symbol": "MAGS",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 39510,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "MAGS",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-MAGS-USDT:USDT"
   },
   {
     "id": "MAJOR_USDT",
@@ -24735,6 +24784,26 @@
     "unified_id": "perpetual-RAY-USDT:USDT"
   },
   {
+    "id": "RBLX_USDT",
+    "type": "perpetual",
+    "base_coin": "RBLX",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-18T09:00:00.000Z",
+    "internal_id": "perpetual-RBLX-USDT:USDT",
+    "symbol": "RBLX",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "RBLX",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-RBLX-USDT:USDT"
+  },
+  {
     "id": "RCADE_USDT",
     "type": "perpetual",
     "first_capture": "2025-07-09T00:00:00.000Z",
@@ -30404,6 +30473,31 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-TSLL-USDT:USDT"
+  },
+  {
+    "id": "TSMC_USDT",
+    "type": "perpetual",
+    "base_coin": "TSMC",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-18T09:00:00.000Z",
+    "internal_id": "perpetual-TSMC-USDT:USDT",
+    "symbol": "TSMC",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 43073,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "2330",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-2330-USDT:USDT"
   },
   {
     "id": "TSM_USDT",

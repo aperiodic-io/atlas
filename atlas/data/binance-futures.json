@@ -10922,6 +10922,7 @@
     "base_coin": "GUA",
     "cmc_id": 38984,
     "quote_coin": "USDT",
+    "end_date": "2026-12-17T09:00:00.000Z",
     "base_asset_id": "GUA",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -12486,8 +12487,13 @@
     "symbol": "IVV",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 43072,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
     "base_asset_id": "IVV",
-    "base_asset_match": "venue_reference",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-IVV-USDT:USDT"
@@ -14058,6 +14064,7 @@
     "first_capture": "2025-10-06T00:00:00.000Z",
     "base_coin": "LYN",
     "quote_coin": "USDT",
+    "end_date": "2026-12-17T09:00:00.000Z",
     "base_asset_id": "LYN",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",

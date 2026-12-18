@@ -9118,6 +9118,21 @@
     "margin": "USDT"
   },
   {
+    "id": "MINIMAXUSDT",
+    "type": "perpetual",
+    "base_coin": "MINIMAX",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-17T10:00:00.000Z",
+    "internal_id": "perpetual-MINIMAX-USDT:USDT",
+    "symbol": "MINIMAX",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "MIRAUSDT",
     "type": "perpetual",
     "base_coin": "MIRA",
@@ -10355,7 +10370,6 @@
     "quantity_unit": "base",
     "underlying": "equity",
     "first_capture": "2026-02-06T00:00:00.000Z",
-    "end_date": "2026-07-04T00:00:00.000Z",
     "internal_id": "perpetual-ORCL-USDT:USDT",
     "symbol": "ORCL",
     "denominator": "USDT",
