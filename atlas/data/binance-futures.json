@@ -19894,6 +19894,30 @@
     "unified_id": "perpetual-SMR.NUSCALE_POWER_CORPORATION_CLASS_A_DERIVATIVE-USDT:USDT"
   },
   {
+    "id": "sndkusdc",
+    "type": "perpetual",
+    "base_coin": "SNDK",
+    "quote_coin": "USDC",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "equity",
+    "first_capture": "2026-12-21T09:45:00.000Z",
+    "internal_id": "perpetual-SNDK-USDC:USDC",
+    "symbol": "SNDK",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 39507,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "SNDK",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-SNDK-USDC:USDC"
+  },
+  {
     "id": "sndkusdt",
     "type": "perpetual",
     "contract_size": 1.0,
@@ -20259,6 +20283,29 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-SOPH-USDT:USDT"
+  },
+  {
+    "id": "soxlusdc",
+    "type": "perpetual",
+    "base_coin": "SOXL",
+    "quote_coin": "USDC",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "equity",
+    "first_capture": "2026-12-21T09:40:00.000Z",
+    "internal_id": "perpetual-SOXL-USDC:USDC",
+    "symbol": "SOXL",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 39964,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "SOXL",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-SOXL-USDC:USDC"
   },
   {
     "id": "soxlusdt",
@@ -23793,6 +23840,29 @@
     "unified_id": "perpetual-W-USDT:USDT"
   },
   {
+    "id": "xagusdc",
+    "type": "perpetual",
+    "base_coin": "XAG",
+    "quote_coin": "USDC",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "commodity",
+    "first_capture": "2026-12-21T09:30:00.000Z",
+    "internal_id": "perpetual-XAG-USDC:USDC",
+    "symbol": "XAG",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 39343,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "XAG",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-XAG-USDC:USDC"
+  },
+  {
     "id": "xagusdt",
     "type": "perpetual",
     "contract_size": 1.0,
@@ -23881,6 +23951,29 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-XAUT-USDT:USDT"
+  },
+  {
+    "id": "xauusdc",
+    "type": "perpetual",
+    "base_coin": "XAU",
+    "quote_coin": "USDC",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "commodity",
+    "first_capture": "2026-12-21T09:35:00.000Z",
+    "internal_id": "perpetual-XAU-USDC:USDC",
+    "symbol": "XAU",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 39344,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "XAU",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-XAU-USDC:USDC"
   },
   {
     "id": "xauusdt",

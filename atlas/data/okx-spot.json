@@ -33150,7 +33150,15 @@
     "internal_id": "spot-XDJT-USDT",
     "symbol": "XDJT",
     "denominator": "USDT",
-    "quote_asset_id": "USDT"
+    "cmc_id": 43083,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "DJTX",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-DJTX-USDT"
   },
   {
     "id": "XDKNG-USDT",
@@ -33751,7 +33759,15 @@
     "internal_id": "spot-XILMN-USDT",
     "symbol": "XILMN",
     "denominator": "USDT",
-    "quote_asset_id": "USDT"
+    "cmc_id": 43084,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "ILMNX",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-ILMNX-USDT"
   },
   {
     "id": "XINFQ-USDT",

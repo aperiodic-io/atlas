@@ -16834,10 +16834,12 @@
     "id": "POWER-USDT",
     "type": "spot",
     "first_capture": "2025-01-10T00:00:00.000Z",
-    "end_date": "2025-10-17T00:00:00.000Z",
     "internal_id": "spot-POWER-USDT",
     "symbol": "POWER",
-    "denominator": "USDT"
+    "denominator": "USDT",
+    "base_coin": "POWER",
+    "quote_coin": "USDT",
+    "underlying": "crypto"
   },
   {
     "id": "POWR-BTC",

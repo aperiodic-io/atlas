@@ -481,7 +481,8 @@
     "internal_id": "perpetual-ADSKSTOCK-USDT:USDT",
     "symbol": "ADSKSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-19T07:23:12.518Z"
   },
   {
     "id": "ADVANTESTSTOCK_USDT",
@@ -3084,7 +3085,8 @@
     "internal_id": "perpetual-BPSTOCK-USDT:USDT",
     "symbol": "BPSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-19T07:23:12.518Z"
   },
   {
     "id": "BP_USDT",
@@ -7425,7 +7427,8 @@
     "internal_id": "perpetual-GENSCRIPTSTOCK-USDT:USDT",
     "symbol": "GENSCRIPTSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-19T07:23:12.518Z"
   },
   {
     "id": "GEN_USDT",
@@ -7590,7 +7593,8 @@
     "internal_id": "perpetual-GLOBALWFRSTOCK-USDT:USDT",
     "symbol": "GLOBALWFRSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-19T07:23:12.518Z"
   },
   {
     "id": "GLWSTOCK_USDT",
@@ -9062,7 +9066,8 @@
     "internal_id": "perpetual-INNOLUXSTOCK-USDT:USDT",
     "symbol": "INNOLUXSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-19T07:23:12.518Z"
   },
   {
     "id": "INNOVENTSTOCK_USDT",
@@ -9379,7 +9384,8 @@
     "internal_id": "perpetual-JBLSTOCK-USDT:USDT",
     "symbol": "JBLSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-19T07:23:12.518Z"
   },
   {
     "id": "JCISTOCK_USDT",
@@ -10075,7 +10081,8 @@
     "internal_id": "perpetual-KOKUSAISTOCK-USDT:USDT",
     "symbol": "KOKUSAISTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-19T07:23:12.518Z"
   },
   {
     "id": "KOMA_USDT",
@@ -10895,7 +10902,7 @@
     "symbol": "LYN",
     "denominator": "USDT",
     "margin": "USDT",
-    "missing_since": "2026-12-18T07:42:50.957Z"
+    "end_date": "2026-12-18T07:42:50.957Z"
   },
   {
     "id": "LYTE_USDT",
@@ -11860,7 +11867,8 @@
     "internal_id": "perpetual-MSCISTOCK-USDT:USDT",
     "symbol": "MSCISTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-19T07:23:12.518Z"
   },
   {
     "id": "MSFTSTOCK_USDT",
@@ -13619,7 +13627,8 @@
     "internal_id": "perpetual-PCVXSTOCK-USDT:USDT",
     "symbol": "PCVXSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-19T07:23:12.518Z"
   },
   {
     "id": "PDDSTOCK_USDT",
@@ -14073,7 +14082,8 @@
     "internal_id": "perpetual-PNUT-USDT:USDT",
     "symbol": "PNUT",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-19T07:23:12.518Z"
   },
   {
     "id": "POD_USDT",
@@ -14241,7 +14251,8 @@
     "internal_id": "perpetual-POWERCHIPSTOCK-USDT:USDT",
     "symbol": "POWERCHIPSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-19T07:23:12.518Z"
   },
   {
     "id": "POWER_USDT",
@@ -14953,7 +14964,8 @@
     "internal_id": "perpetual-RIOTSTOCK-USDT:USDT",
     "symbol": "RIOTSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-19T07:23:12.518Z"
   },
   {
     "id": "RITUAL_USDT",
@@ -18556,7 +18568,8 @@
     "internal_id": "perpetual-UMCSTOCK-USDT:USDT",
     "symbol": "UMCSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-19T07:23:12.518Z"
   },
   {
     "id": "UNHSTOCK_USDT",
@@ -19662,6 +19675,21 @@
     "first_capture": "2025-12-23T06:45:00Z",
     "internal_id": "perpetual-WMTSTOCK-USDT:USDT",
     "symbol": "WMTSTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "WOLFSTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "WOLFSTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-18T11:25:00Z",
+    "internal_id": "perpetual-WOLFSTOCK-USDT:USDT",
+    "symbol": "WOLFSTOCK",
     "denominator": "USDT",
     "margin": "USDT"
   },

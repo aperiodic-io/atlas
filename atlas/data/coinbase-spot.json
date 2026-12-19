@@ -12751,7 +12751,7 @@
       "Layer 1"
     ],
     "base_asset_id": "SUI",
-    "base_asset_match": "venue_lineage",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "INR",
     "unified_id": "spot-SUI-INR"
   },
@@ -14845,7 +14845,7 @@
     "cmc_id": 52,
     "category": [],
     "base_asset_id": "XRP",
-    "base_asset_match": "venue_lineage",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "INR",
     "unified_id": "spot-XRP-INR"
   },

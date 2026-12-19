@@ -3224,7 +3224,7 @@
     ],
     "cmc_id": 29335,
     "base_asset_id": "PIXEL",
-    "base_asset_match": "cross_venue_consensus",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-PIXEL-USDC:USDC"
@@ -3957,7 +3957,7 @@
     "category": [],
     "cmc_id": 18934,
     "base_asset_id": "STG",
-    "base_asset_match": "cross_venue_consensus",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-STG-USDC:USDC"
@@ -6506,6 +6506,28 @@
     "margin_asset_id": "USDC"
   },
   {
+    "id": "io:MSFT",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-19T07:22:53.536Z",
+    "internal_id": "perpetual-IO:MSFT-USDC:USDC",
+    "symbol": "IO:MSFT",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 39495,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "MSFT",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-MSFT-USDC:USDC"
+  },
+  {
     "id": "io:MU",
     "type": "perpetual",
     "contract_size": 1.0,
@@ -7986,6 +8008,7 @@
     "margin_asset": "USDC",
     "underlying": "crypto",
     "first_capture": "2026-08-25T00:00:00.000Z",
+    "end_date": "2026-12-19T07:22:57.872Z",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC"
   },
