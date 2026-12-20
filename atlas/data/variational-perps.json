@@ -449,6 +449,28 @@
     "unified_id": "perpetual-AGLD-USDC:USDC"
   },
   {
+    "id": "AGPU",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "equity",
+    "first_capture": "2026-12-20T07:32:11.836Z",
+    "internal_id": "perpetual-AGPU-USDC:USDC",
+    "symbol": "AGPU",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 40951,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "AGPU",
+    "base_asset_match": "cross_venue_consensus",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-AGPU-USDC:USDC"
+  },
+  {
     "id": "AIOT",
     "type": "perpetual",
     "contract_size": 1.0,
@@ -484,6 +506,7 @@
       "Generative AI",
       "Smart Contracts"
     ],
+    "missing_since": "2026-12-20T07:32:11.836Z",
     "base_asset_id": "AIOZ",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
@@ -950,6 +973,28 @@
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-API3-USDC:USDC"
+  },
+  {
+    "id": "APLD",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "equity",
+    "first_capture": "2026-12-20T07:32:11.836Z",
+    "internal_id": "perpetual-APLD-USDC:USDC",
+    "symbol": "APLD",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 40802,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "APLD",
+    "base_asset_match": "cross_venue_consensus",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-APLD-USDC:USDC"
   },
   {
     "id": "APP",
@@ -4685,6 +4730,28 @@
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-FOLKS-USDC:USDC"
+  },
+  {
+    "id": "FRHC",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "equity",
+    "first_capture": "2026-12-20T07:32:11.836Z",
+    "internal_id": "perpetual-FRHC-USDC:USDC",
+    "symbol": "FRHC",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 42804,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "FRHC",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-FRHC-USDC:USDC"
   },
   {
     "id": "FWDI",
@@ -10100,6 +10167,7 @@
     "denominator": "USDC",
     "margin": "USDC",
     "first_capture": "2026-10-19T18:51:22.980Z",
+    "missing_since": "2026-12-20T07:32:11.836Z",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC"
   },
@@ -10119,6 +10187,7 @@
       "DeFi",
       "DApp"
     ],
+    "missing_since": "2026-12-20T07:32:11.836Z",
     "base_asset_id": "SOSO",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
