@@ -7612,9 +7612,8 @@
    "cmc_id": 4948,
    "cmc_slug": "nervos-network",
    "categories": [
-    "Layer 2",
+    "DeFi",
     "Smart Contracts",
-    "Collectibles & NFTs",
     "DAO",
     "Interoperability"
    ],
@@ -11292,10 +11291,10 @@
   {
    "asset_id": "EURUSD",
    "ticker": "EURUSD",
-   "name": "Euro (Derivatives)",
+   "name": "EUR : USD (Derivatives)",
    "asset_class": "forex",
    "cmc_id": 43074,
-   "cmc_slug": "euro-derivatives",
+   "cmc_slug": "eur-usd-derivatives",
    "categories": [
     "DeFi"
    ],
@@ -12983,10 +12982,10 @@
   {
    "asset_id": "GBPUSD",
    "ticker": "GBPUSD",
-   "name": "British pound (Derivatives)",
+   "name": "GBP : USD (Derivatives)",
    "asset_class": "forex",
    "cmc_id": 43075,
-   "cmc_slug": "british-pound-derivatives",
+   "cmc_slug": "gbp-usd-derivatives",
    "categories": [
     "DeFi"
    ],
@@ -22741,7 +22740,7 @@
    "asset_class": "crypto",
    "cmc_id": 38362,
    "cmc_slug": "niza-global-new",
-   "status": "active",
+   "status": "untracked",
    "cmc_date_added": "2023-10-14T18:47:57Z",
    "minted_at": "2026-10-14"
   },
@@ -25764,7 +25763,7 @@
     "DeFi",
     "Tokenized Stock"
    ],
-   "status": "active",
+   "status": "untracked",
    "cmc_date_added": "2026-07-02T07:39:19Z",
    "minted_at": "2026-10-14"
   },
@@ -29445,7 +29444,7 @@
     "DeFi",
     "Tokenized Stock"
    ],
-   "status": "active",
+   "status": "untracked",
    "cmc_date_added": "2026-05-05T10:48:42Z",
    "minted_at": "2026-10-30"
   },
@@ -29781,7 +29780,7 @@
    "categories": [
     "Memes"
    ],
-   "status": "active",
+   "status": "untracked",
    "cmc_date_added": "2023-08-25T03:05:39Z",
    "minted_at": "2026-10-21"
   },
@@ -32785,7 +32784,7 @@
    "asset_class": "crypto",
    "cmc_id": 11421,
    "cmc_slug": "marnotaur",
-   "status": "active",
+   "status": "untracked",
    "cmc_date_added": "2021-08-26T21:44:32Z",
    "minted_at": "2026-10-14"
   },
@@ -35025,10 +35024,10 @@
   {
    "asset_id": "USDBRL",
    "ticker": "USDBRL",
-   "name": "1 US Dollar (USD) to Brazil Real (BRL) (Derivatives)",
+   "name": "USD : BRL (Derivatives)",
    "asset_class": "forex",
    "cmc_id": 42335,
-   "cmc_slug": "1-us-dollar-to-brazil-real-derivatives",
+   "cmc_slug": "usd-brl-derivatives",
    "categories": [
     "DeFi"
    ],
@@ -35189,10 +35188,10 @@
   {
    "asset_id": "USDJPY",
    "ticker": "USDJPY",
-   "name": "USDJPY Forex (Derivatives)",
+   "name": "USD : JPY (Derivatives)",
    "asset_class": "forex",
    "cmc_id": 43076,
-   "cmc_slug": "usdjpy-forex-derivatives",
+   "cmc_slug": "usd-jpy-derivatives",
    "categories": [
     "DeFi"
    ],
