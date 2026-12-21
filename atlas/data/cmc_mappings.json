@@ -27494,6 +27494,54 @@
       "cmc_id": null,
       "evidence": {
         "candidates": [],
+        "catalogue_issue": "tolerated 8 unreadable of 7653 rows (8 duplicated): 0.1045%, within 0.500%",
+        "catalogue_trustworthy": true,
+        "confidence": "high",
+        "exchange_price": {
+          "base_units_per_contract": 1.0,
+          "instrument_id": "@1200",
+          "observed_at": "2026-12-21T10:58:57.930959Z",
+          "price": 0.000551,
+          "quote_currency": "USDC",
+          "venue": "hyperliquid-spot"
+        },
+        "exchange_symbol": "LIQDV",
+        "hyperliquid_assets": [
+          {
+            "cmc_contract_checks": {},
+            "cmc_contract_matches": [],
+            "cmc_quote_source": "https://api.coinmarketcap.com/data-api/v3/cryptocurrency/detail",
+            "deployerTradingFeeShare": "1.0",
+            "evmContract": null,
+            "fullName": "Tokenize any Hyperliquid trader on Elysium",
+            "index": 1345,
+            "isCanonical": false,
+            "name": "LIQDV",
+            "pair": "@1200",
+            "quote": "USDC",
+            "szDecimals": 2,
+            "tokenId": "0x3b8567e6f99061118477efd16ec81bd3",
+            "weiDecimals": 7
+          }
+        ],
+        "price_probe_status": "no_ticker_candidate",
+        "rationale": "CoinMarketCap lists no asset with this ticker."
+      },
+      "instrument": {
+        "exchange": "hyperliquid-spot",
+        "first_capture": "2026-12-21T08:20:07.979000Z",
+        "original_id": "LIQDV/USDC"
+      },
+      "method": "no_ticker_candidate",
+      "recorded_at": "2026-12-21T10:58:55.503846Z",
+      "slug": "",
+      "status": "unmapped",
+      "symbol": "LIQDV"
+    },
+    {
+      "cmc_id": null,
+      "evidence": {
+        "candidates": [],
         "catalogue_issue": "tolerated 1 unreadable of 8124 rows (1 duplicated, total moved by 1 mid-fetch): 0.0123%, within 0.500%",
         "catalogue_trustworthy": true,
         "confidence": "high",
