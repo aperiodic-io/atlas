@@ -30344,6 +30344,21 @@
     "unified_id": "spot-USDT-BRL"
   },
   {
+    "id": "USDT-BRL1",
+    "type": "spot",
+    "underlying": "crypto",
+    "first_capture": "2026-12-21T12:00:00.000Z",
+    "internal_id": "spot-USDT-BRL1",
+    "symbol": "USDT",
+    "denominator": "BRL1",
+    "cmc_id": 825,
+    "category": [],
+    "base_asset_id": "USDT",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "BRL1",
+    "unified_id": "spot-USDT-BRL1"
+  },
+  {
     "id": "USDT-EUR",
     "type": "spot",
     "internal_id": "spot-USDT-EUR",
@@ -33908,6 +33923,16 @@
     "unified_id": "spot-IWMX-USDT"
   },
   {
+    "id": "XJD-USDT",
+    "type": "spot",
+    "underlying": "equity",
+    "first_capture": "2026-12-22T06:30:00.000Z",
+    "internal_id": "spot-XJD-USDT",
+    "symbol": "XJD",
+    "denominator": "USDT",
+    "quote_asset_id": "USDT"
+  },
+  {
     "id": "XJNJ-USDC",
     "type": "spot",
     "underlying": "equity",
@@ -34341,6 +34366,16 @@
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "unified_id": "spot-MEITX-USDT"
+  },
+  {
+    "id": "XMELI-USDT",
+    "type": "spot",
+    "underlying": "equity",
+    "first_capture": "2026-12-22T07:00:00.000Z",
+    "internal_id": "spot-XMELI-USDT",
+    "symbol": "XMELI",
+    "denominator": "USDT",
+    "quote_asset_id": "USDT"
   },
   {
     "id": "XMETA-USDC",
@@ -35033,6 +35068,16 @@
     "denominator": "USDT",
     "underlying": "equity",
     "first_capture": "2026-10-09T00:00:00.000Z",
+    "quote_asset_id": "USDT"
+  },
+  {
+    "id": "XOXY-USDT",
+    "type": "spot",
+    "underlying": "equity",
+    "first_capture": "2026-12-22T07:30:00.000Z",
+    "internal_id": "spot-XOXY-USDT",
+    "symbol": "XOXY",
+    "denominator": "USDT",
     "quote_asset_id": "USDT"
   },
   {
@@ -36145,6 +36190,16 @@
     "first_capture": "2026-10-27T07:30:00.000Z",
     "internal_id": "spot-XTEM-USDT",
     "symbol": "XTEM",
+    "denominator": "USDT",
+    "quote_asset_id": "USDT"
+  },
+  {
+    "id": "XTENCENT-USDT",
+    "type": "spot",
+    "underlying": "equity",
+    "first_capture": "2026-12-22T06:00:00.000Z",
+    "internal_id": "spot-XTENCENT-USDT",
+    "symbol": "XTENCENT",
     "denominator": "USDT",
     "quote_asset_id": "USDT"
   },

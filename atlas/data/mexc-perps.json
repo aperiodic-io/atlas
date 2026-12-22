@@ -1253,7 +1253,7 @@
     "symbol": "ANSEM",
     "denominator": "USDT",
     "margin": "USDT",
-    "missing_since": "2026-12-21T08:20:28.175Z"
+    "end_date": "2026-12-21T08:20:28.175Z"
   },
   {
     "id": "ANTHROPIC_USDT",
@@ -4464,7 +4464,7 @@
     "symbol": "CORE",
     "denominator": "USDT",
     "margin": "USDT",
-    "missing_since": "2026-12-21T08:20:28.175Z"
+    "end_date": "2026-12-21T08:20:28.175Z"
   },
   {
     "id": "COSTSTOCK_USDT",
@@ -5131,7 +5131,7 @@
     "symbol": "DCTY",
     "denominator": "USDT",
     "margin": "USDT",
-    "missing_since": "2026-12-21T08:20:28.175Z"
+    "end_date": "2026-12-21T08:20:28.175Z"
   },
   {
     "id": "DDOGSTOCK_USDT",
@@ -7012,7 +7012,7 @@
     "symbol": "FLR",
     "denominator": "USDT",
     "margin": "USDT",
-    "missing_since": "2026-12-21T08:20:28.175Z"
+    "end_date": "2026-12-21T08:20:28.175Z"
   },
   {
     "id": "FLUID_USDT",
@@ -9884,7 +9884,7 @@
     "symbol": "KIMCHI",
     "denominator": "USDT",
     "margin": "USDT",
-    "missing_since": "2026-12-21T08:20:28.175Z"
+    "end_date": "2026-12-21T08:20:28.175Z"
   },
   {
     "id": "KIMISTOCK_USDT",
@@ -15272,7 +15272,7 @@
     "symbol": "RT",
     "denominator": "USDT",
     "margin": "USDT",
-    "missing_since": "2026-12-21T08:20:28.175Z"
+    "end_date": "2026-12-21T08:20:28.175Z"
   },
   {
     "id": "RUNE_USDT",
@@ -17589,6 +17589,21 @@
     "first_capture": "2026-06-22T04:26:00Z",
     "internal_id": "perpetual-TEMSTOCK-USDT:USDT",
     "symbol": "TEMSTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "TENBSTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "TENBSTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.001,
+    "quantity_unit": "base",
+    "underlying": "equity",
+    "first_capture": "2026-12-21T11:56:00Z",
+    "internal_id": "perpetual-TENBSTOCK-USDT:USDT",
+    "symbol": "TENBSTOCK",
     "denominator": "USDT",
     "margin": "USDT"
   },

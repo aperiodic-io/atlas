@@ -4170,9 +4170,16 @@
   {
    "asset_id": "BA.EQUITY",
    "ticker": "BA",
-   "name": "BA",
+   "name": "Boeing co (Derivatives)",
    "asset_class": "equity",
+   "cmc_id": 43088,
+   "cmc_slug": "boeing-co-derivatives",
+   "categories": [
+    "DeFi",
+    "Tokenized Stock"
+   ],
    "status": "active",
+   "cmc_date_added": "2026-12-01T04:29:45Z",
    "minted_at": "2026-10-30"
   },
   {
@@ -6962,6 +6969,14 @@
    "status": "active",
    "cmc_date_added": "2026-08-19T02:15:28Z",
    "minted_at": "2026-10-14"
+  },
+  {
+   "asset_id": "CATERPILLAR",
+   "ticker": "CATERPILLAR",
+   "name": "CATERPILLAR",
+   "asset_class": "equity",
+   "status": "active",
+   "minted_at": "2026-12-22"
   },
   {
    "asset_id": "CATI",
@@ -36178,6 +36193,14 @@
    "status": "active",
    "cmc_date_added": "2024-05-29T12:10:31Z",
    "minted_at": "2026-10-14"
+  },
+  {
+   "asset_id": "VT.EQUITY",
+   "ticker": "VT",
+   "name": "VT",
+   "asset_class": "equity",
+   "status": "active",
+   "minted_at": "2026-12-22"
   },
   {
    "asset_id": "VTHO",

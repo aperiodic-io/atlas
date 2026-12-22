@@ -2931,6 +2931,22 @@
     "unified_id": "perpetual-CAT-USDT:USDT"
   },
   {
+    "id": "CATERPILLAR-USDT-SWAP",
+    "type": "perpetual",
+    "underlying": "equity",
+    "contract_size": 1.0,
+    "first_capture": "2026-12-21T10:15:00.000Z",
+    "internal_id": "perpetual-CATERPILLAR-USDT:USDT",
+    "symbol": "CATERPILLAR",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "CATERPILLAR",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-CATERPILLAR-USDT:USDT"
+  },
+  {
     "id": "CATI-USDT-SWAP",
     "type": "perpetual",
     "internal_id": "perpetual-CATI-USDT:USDT",
@@ -14590,6 +14606,22 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-VST-USDT:USDT"
+  },
+  {
+    "id": "VT-USDT-SWAP",
+    "type": "perpetual",
+    "underlying": "equity",
+    "contract_size": 1.0,
+    "first_capture": "2026-12-21T10:00:00.000Z",
+    "internal_id": "perpetual-VT-USDT:USDT",
+    "symbol": "VT",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "VT.EQUITY",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-VT.EQUITY-USDT:USDT"
   },
   {
     "id": "VVV-USDT-SWAP",

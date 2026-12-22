@@ -22425,6 +22425,17 @@
     "denominator": "USD"
   },
   {
+    "id": "WTIC/USD",
+    "type": "spot",
+    "base_coin": "WTIC",
+    "quote_coin": "USD",
+    "underlying": "crypto",
+    "first_capture": "2026-12-22T08:28:11.105Z",
+    "internal_id": "spot-WTIC-USD",
+    "symbol": "WTIC",
+    "denominator": "USD"
+  },
+  {
     "id": "WULFSPV/USD",
     "type": "spot",
     "base_coin": "WULFSPV",

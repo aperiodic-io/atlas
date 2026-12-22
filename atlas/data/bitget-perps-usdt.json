@@ -3463,8 +3463,13 @@
     "symbol": "BA",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 43088,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
     "base_asset_id": "BA.EQUITY",
-    "base_asset_match": "venue_reference",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-BA.EQUITY-USDT:USDT"
@@ -9198,7 +9203,7 @@
       "Tokenized Stock"
     ],
     "base_asset_id": "FRHC",
-    "base_asset_match": "venue_reference",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-FRHC-USDT:USDT"
@@ -16206,13 +16211,16 @@
     "symbol": "NU",
     "denominator": "USDT",
     "margin": "USDT",
-    "cmc_id": 40775,
-    "category": [],
-    "base_asset_id": "NU.NU_TOKENIZED_STOCK_ROBINHOOD",
+    "cmc_id": 42803,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "NU.EQUITY",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
-    "unified_id": "perpetual-NU.NU_TOKENIZED_STOCK_ROBINHOOD-USDT:USDT"
+    "unified_id": "perpetual-NU.EQUITY-USDT:USDT"
   },
   {
     "id": "NVDAUSDT",

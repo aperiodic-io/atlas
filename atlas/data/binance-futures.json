@@ -12150,6 +12150,30 @@
     "unified_id": "perpetual-INJ-USDT:USDT"
   },
   {
+    "id": "intcusdc",
+    "type": "perpetual",
+    "base_coin": "INTC",
+    "quote_coin": "USDC",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "equity",
+    "first_capture": "2026-12-23T09:30:00.000Z",
+    "internal_id": "perpetual-INTC-USDC:USDC",
+    "symbol": "INTC",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 39472,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "INTC",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-INTC-USDC:USDC"
+  },
+  {
     "id": "intcusdt",
     "type": "perpetual",
     "contract_size": 1.0,
@@ -13173,6 +13197,30 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-KOMA-USDT:USDT"
+  },
+  {
+    "id": "koruusdc",
+    "type": "perpetual",
+    "base_coin": "KORU",
+    "quote_coin": "USDC",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "equity",
+    "first_capture": "2026-12-23T09:55:00.000Z",
+    "internal_id": "perpetual-KORU-USDC:USDC",
+    "symbol": "KORU",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 40551,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "KORU",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-KORU-USDC:USDC"
   },
   {
     "id": "koruusdt",
@@ -15416,6 +15464,30 @@
     "unified_id": "perpetual-M-USDT:USDT"
   },
   {
+    "id": "muusdc",
+    "type": "perpetual",
+    "base_coin": "MU",
+    "quote_coin": "USDC",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "equity",
+    "first_capture": "2026-12-23T09:35:00.000Z",
+    "internal_id": "perpetual-MU-USDC:USDC",
+    "symbol": "MU",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 39469,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "MU",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-MU-USDC:USDC"
+  },
+  {
     "id": "muusdt",
     "type": "perpetual",
     "contract_size": 1.0,
@@ -16180,6 +16252,30 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-NU.EQUITY-USDT:USDT"
+  },
+  {
+    "id": "nvdausdc",
+    "type": "perpetual",
+    "base_coin": "NVDA",
+    "quote_coin": "USDC",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "equity",
+    "first_capture": "2026-12-23T09:40:00.000Z",
+    "internal_id": "perpetual-NVDA-USDC:USDC",
+    "symbol": "NVDA",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 38153,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "NVDA",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-NVDA-USDC:USDC"
   },
   {
     "id": "nvdausdt",
@@ -19614,6 +19710,29 @@
     "unified_id": "perpetual-000660-USDT:USDT"
   },
   {
+    "id": "skhyusdc",
+    "type": "perpetual",
+    "base_coin": "SKHY",
+    "quote_coin": "USDC",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "equity",
+    "first_capture": "2026-12-23T09:45:00.000Z",
+    "internal_id": "perpetual-SKHY-USDC:USDC",
+    "symbol": "SKHY",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 40824,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "SKHY",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-SKHY-USDC:USDC"
+  },
+  {
     "id": "skhyusdt",
     "type": "perpetual",
     "contract_size": 1.0,
@@ -19916,7 +20035,7 @@
       "Tokenized Stock"
     ],
     "base_asset_id": "SNDK",
-    "base_asset_match": "venue_lineage",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-SNDK-USDC:USDC"
@@ -20306,7 +20425,7 @@
       "DeFi"
     ],
     "base_asset_id": "SOXL",
-    "base_asset_match": "venue_lineage",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-SOXL-USDC:USDC"
@@ -20425,6 +20544,30 @@
     "quote_asset_id": "USD1",
     "margin_asset_id": "USD1",
     "unified_id": "perpetual-SPCX-USD1:USD1"
+  },
+  {
+    "id": "spcxusdc",
+    "type": "perpetual",
+    "base_coin": "SPCX",
+    "quote_coin": "USDC",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "equity",
+    "first_capture": "2026-12-23T09:50:00.000Z",
+    "internal_id": "perpetual-SPCX-USDC:USDC",
+    "symbol": "SPCX",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 39501,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "SPCX",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-SPCX-USDC:USDC"
   },
   {
     "id": "spcxusdt",
@@ -23861,7 +24004,7 @@
       "DeFi"
     ],
     "base_asset_id": "XAG",
-    "base_asset_match": "venue_lineage",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-XAG-USDC:USDC"
@@ -23974,7 +24117,7 @@
       "DeFi"
     ],
     "base_asset_id": "XAU",
-    "base_asset_match": "venue_lineage",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-XAU-USDC:USDC"
