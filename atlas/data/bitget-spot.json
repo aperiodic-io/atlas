@@ -54909,6 +54909,18 @@
     "quote_asset_id": "USDT"
   },
   {
+    "id": "STRATOUSDT",
+    "type": "spot",
+    "base_coin": "STRATO",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-22T14:00:00.000Z",
+    "internal_id": "spot-STRATO-USDT",
+    "symbol": "STRATO",
+    "denominator": "USDT",
+    "quote_asset_id": "USDT"
+  },
+  {
     "id": "STRAXUSDT",
     "type": "spot",
     "base_coin": "STRAX",

@@ -7621,6 +7621,26 @@
     "unified_id": "perpetual-DDOG.DATADOG_INC_DERIVATIVES-USDT:USDT"
   },
   {
+    "id": "DEEPSEEKUSDT",
+    "type": "perpetual",
+    "base_coin": "DEEPSEEK",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "equity",
+    "first_capture": "2026-12-22T09:40:54.000Z",
+    "internal_id": "perpetual-DEEPSEEK-USDT:USDT",
+    "symbol": "DEEPSEEK",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "DEEPSEEK.EQUITY",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-DEEPSEEK.EQUITY-USDT:USDT"
+  },
+  {
     "id": "DEEPUSDT",
     "type": "perpetual",
     "internal_id": "perpetual-DEEP-USDT:USDT",

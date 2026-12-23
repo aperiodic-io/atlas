@@ -8695,6 +8695,23 @@
     "margin_asset_id": "USDT"
   },
   {
+    "id": "DEEPSEEK_USDT",
+    "type": "perpetual",
+    "base_coin": "DEEPSEEK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "pre_market",
+    "first_capture": "2026-12-23T07:18:31.000Z",
+    "internal_id": "perpetual-DEEPSEEK-USDT:USDT",
+    "symbol": "DEEPSEEK",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT"
+  },
+  {
     "id": "DEEPTECH_USDT",
     "type": "perpetual",
     "base_coin": "DEEPTECH",

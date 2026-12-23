@@ -1240,6 +1240,17 @@
     "denominator": "BTC"
   },
   {
+    "id": "BTC-DIA",
+    "type": "spot",
+    "base_coin": "DIA",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-23T08:21:46.242Z",
+    "internal_id": "spot-DIA-BTC",
+    "symbol": "DIA",
+    "denominator": "BTC"
+  },
+  {
     "id": "BTC-DKA",
     "type": "spot",
     "base_coin": "DKA",
@@ -1257,6 +1268,17 @@
     "end_date": "2021-06-29T00:00:00.000Z",
     "internal_id": "spot-DMT-BTC",
     "symbol": "DMT",
+    "denominator": "BTC"
+  },
+  {
+    "id": "BTC-DNA",
+    "type": "spot",
+    "base_coin": "DNA",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-23T08:21:46.242Z",
+    "internal_id": "spot-DNA-BTC",
+    "symbol": "DNA",
     "denominator": "BTC"
   },
   {
@@ -1711,6 +1733,17 @@
     "first_capture": "2024-06-17T00:00:00.000Z",
     "internal_id": "spot-GAS-BTC",
     "symbol": "GAS",
+    "denominator": "BTC"
+  },
+  {
+    "id": "BTC-GEN",
+    "type": "spot",
+    "base_coin": "GEN",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-23T08:21:46.242Z",
+    "internal_id": "spot-GEN-BTC",
+    "symbol": "GEN",
     "denominator": "BTC"
   },
   {
@@ -5926,6 +5959,17 @@
     "denominator": "KRW"
   },
   {
+    "id": "KRW-DIA",
+    "type": "spot",
+    "base_coin": "DIA",
+    "quote_coin": "KRW",
+    "underlying": "crypto",
+    "first_capture": "2026-12-23T08:21:46.242Z",
+    "internal_id": "spot-DIA-KRW",
+    "symbol": "DIA",
+    "denominator": "KRW"
+  },
+  {
     "id": "KRW-DKA",
     "type": "spot",
     "base_coin": "DKA",
@@ -9784,6 +9828,28 @@
     "denominator": "USDT"
   },
   {
+    "id": "USDT-DIA",
+    "type": "spot",
+    "base_coin": "DIA",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-23T08:21:46.242Z",
+    "internal_id": "spot-DIA-USDT",
+    "symbol": "DIA",
+    "denominator": "USDT"
+  },
+  {
+    "id": "USDT-DNA",
+    "type": "spot",
+    "base_coin": "DNA",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-23T08:21:46.242Z",
+    "internal_id": "spot-DNA-USDT",
+    "symbol": "DNA",
+    "denominator": "USDT"
+  },
+  {
     "id": "USDT-DOGE",
     "type": "spot",
     "base_coin": "DOGE",
@@ -10109,6 +10175,17 @@
     "first_capture": "2024-06-17T00:00:00.000Z",
     "internal_id": "spot-GAS-USDT",
     "symbol": "GAS",
+    "denominator": "USDT"
+  },
+  {
+    "id": "USDT-GEN",
+    "type": "spot",
+    "base_coin": "GEN",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-23T08:21:46.242Z",
+    "internal_id": "spot-GEN-USDT",
+    "symbol": "GEN",
     "denominator": "USDT"
   },
   {

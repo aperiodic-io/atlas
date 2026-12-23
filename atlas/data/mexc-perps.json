@@ -16367,6 +16367,21 @@
     "margin": "USDT"
   },
   {
+    "id": "SOLC_USDT",
+    "type": "perpetual",
+    "base_coin": "SOLC",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 100.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-23T05:56:00Z",
+    "internal_id": "perpetual-SOLC-USDT:USDT",
+    "symbol": "SOLC",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "SOLV_USDT",
     "type": "perpetual",
     "base_coin": "SOLV",

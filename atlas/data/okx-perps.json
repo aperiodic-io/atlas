@@ -14617,8 +14617,12 @@
     "symbol": "VT",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 43092,
+    "category": [
+      "DeFi"
+    ],
     "base_asset_id": "VT.EQUITY",
-    "base_asset_match": "venue_reference",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-VT.EQUITY-USDT:USDT"

@@ -2463,7 +2463,8 @@
     "first_capture": "2023-12-22T00:00:00.000Z",
     "internal_id": "spot-CTC-USD",
     "symbol": "CTC",
-    "denominator": "USD"
+    "denominator": "USD",
+    "missing_since": "2026-12-23T08:18:07.749Z"
   },
   {
     "id": "CTSI_USD",
@@ -4229,7 +4230,7 @@
     "internal_id": "spot-GODS-USD",
     "symbol": "GODS",
     "denominator": "USD",
-    "missing_since": "2026-12-22T08:24:37.293Z"
+    "end_date": "2026-12-22T08:24:37.293Z"
   },
   {
     "id": "GODS_USDC",
@@ -4656,7 +4657,7 @@
     "internal_id": "spot-HPP-USD",
     "symbol": "HPP",
     "denominator": "USD",
-    "missing_since": "2026-12-22T08:24:37.293Z"
+    "end_date": "2026-12-22T08:24:37.293Z"
   },
   {
     "id": "HYPER_USD",

@@ -231,6 +231,21 @@
     "margin": "USDT"
   },
   {
+    "id": "ADVANTEST-USDT",
+    "type": "perpetual",
+    "base_coin": "ADVANTEST",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-23T00:00:00.000Z",
+    "internal_id": "perpetual-ADVANTEST-USDT:USDT",
+    "symbol": "ADVANTEST",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "AEHR-USDT",
     "type": "perpetual",
     "base_coin": "AEHR",

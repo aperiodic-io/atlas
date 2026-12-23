@@ -33930,7 +33930,15 @@
     "internal_id": "spot-XJD-USDT",
     "symbol": "XJD",
     "denominator": "USDT",
-    "quote_asset_id": "USDT"
+    "cmc_id": 43091,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "JDX",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-JDX-USDT"
   },
   {
     "id": "XJNJ-USDC",
@@ -34375,7 +34383,15 @@
     "internal_id": "spot-XMELI-USDT",
     "symbol": "XMELI",
     "denominator": "USDT",
-    "quote_asset_id": "USDT"
+    "cmc_id": 43093,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "MELIX",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-MELIX-USDT"
   },
   {
     "id": "XMETA-USDC",
@@ -35078,7 +35094,15 @@
     "internal_id": "spot-XOXY-USDT",
     "symbol": "XOXY",
     "denominator": "USDT",
-    "quote_asset_id": "USDT"
+    "cmc_id": 43094,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "OXYX",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-OXYX-USDT"
   },
   {
     "id": "XPANW-USDT",
@@ -36201,7 +36225,15 @@
     "internal_id": "spot-XTENCENT-USDT",
     "symbol": "XTENCENT",
     "denominator": "USDT",
-    "quote_asset_id": "USDT"
+    "cmc_id": 41050,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "TCENTX",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-TCENTX-USDT"
   },
   {
     "id": "XTER-USDT",
