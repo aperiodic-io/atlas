@@ -6131,6 +6131,26 @@
     "unified_id": "perpetual-CHZ-USDT:USDT"
   },
   {
+    "id": "CIBRUSDT",
+    "type": "perpetual",
+    "base_coin": "CIBR",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "equity",
+    "first_capture": "2026-12-23T09:23:09.000Z",
+    "internal_id": "perpetual-CIBR-USDT:USDT",
+    "symbol": "CIBR",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "CIBR",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-CIBR-USDT:USDT"
+  },
+  {
     "id": "CIENUSDT",
     "type": "perpetual",
     "internal_id": "perpetual-CIEN-USDT:USDT",
@@ -10074,6 +10094,31 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-FTM-USDT:USDT"
+  },
+  {
+    "id": "FTNTUSDT",
+    "type": "perpetual",
+    "base_coin": "FTNT",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "equity",
+    "first_capture": "2026-12-23T09:26:06.000Z",
+    "internal_id": "perpetual-FTNT-USDT:USDT",
+    "symbol": "FTNT",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 43071,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "FTNT",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-FTNT-USDT:USDT"
   },
   {
     "id": "FTNUSDT",
@@ -17193,6 +17238,26 @@
     "unified_id": "perpetual-NTRN-USDT:USDT"
   },
   {
+    "id": "NTSKUSDT",
+    "type": "perpetual",
+    "base_coin": "NTSK",
+    "quote_coin": "USDT",
+    "settle_coin": "USDT",
+    "quantity_unit": "base",
+    "contract_size": 1.0,
+    "underlying": "equity",
+    "first_capture": "2026-12-23T09:24:30.000Z",
+    "internal_id": "perpetual-NTSK-USDT:USDT",
+    "symbol": "NTSK",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "base_asset_id": "NTSK",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-NTSK-USDT:USDT"
+  },
+  {
     "id": "NULSUSDT",
     "type": "perpetual",
     "internal_id": "perpetual-NULS-USDT:USDT",
@@ -22685,7 +22750,7 @@
     ],
     "cmc_id": 39501,
     "base_asset_id": "SPCX",
-    "base_asset_match": "cross_venue_consensus",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-SPCX-USDT:USDT"

@@ -12168,7 +12168,7 @@
       "Tokenized Stock"
     ],
     "base_asset_id": "INTC",
-    "base_asset_match": "venue_lineage",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-INTC-USDC:USDC"
@@ -12604,16 +12604,16 @@
     "symbol": "JD",
     "denominator": "USDT",
     "margin": "USDT",
-    "cmc_id": 42936,
+    "cmc_id": 43095,
     "category": [
       "DeFi",
       "Tokenized Stock"
     ],
-    "base_asset_id": "JD",
+    "base_asset_id": "JD.JDCOM_INC_HKEX_9618_DERIVATIVES",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
-    "unified_id": "perpetual-JD-USDT:USDT"
+    "unified_id": "perpetual-JD.JDCOM_INC_HKEX_9618_DERIVATIVES-USDT:USDT"
   },
   {
     "id": "jellyjellyusdt",
@@ -13217,7 +13217,7 @@
       "Tokenized Stock"
     ],
     "base_asset_id": "KORU",
-    "base_asset_match": "venue_lineage",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-KORU-USDC:USDC"
@@ -15482,7 +15482,7 @@
       "Tokenized Stock"
     ],
     "base_asset_id": "MU",
-    "base_asset_match": "venue_lineage",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-MU-USDC:USDC"
@@ -16272,7 +16272,7 @@
       "Tokenized Stock"
     ],
     "base_asset_id": "NVDA",
-    "base_asset_match": "venue_lineage",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-NVDA-USDC:USDC"
@@ -19727,7 +19727,7 @@
       "DeFi"
     ],
     "base_asset_id": "SKHY",
-    "base_asset_match": "venue_lineage",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-SKHY-USDC:USDC"
@@ -20564,7 +20564,7 @@
       "Tokenized Stock"
     ],
     "base_asset_id": "SPCX",
-    "base_asset_match": "venue_lineage",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-SPCX-USDC:USDC"

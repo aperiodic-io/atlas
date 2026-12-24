@@ -14463,6 +14463,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "NEA-USDT",
+    "type": "spot",
+    "base_coin": "NEA",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-23T09:00:00.000Z",
+    "internal_id": "spot-NEA-USDT",
+    "symbol": "NEA",
+    "denominator": "USDT"
+  },
+  {
     "id": "NEAR-BTC",
     "type": "spot",
     "base_coin": "NEAR",

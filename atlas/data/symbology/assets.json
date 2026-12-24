@@ -1133,9 +1133,15 @@
   {
    "asset_id": "ADVANTEST",
    "ticker": "ADVANTEST",
-   "name": "ADVANTEST",
+   "name": "Advantest Corporation (Derivatives)",
    "asset_class": "equity",
+   "cmc_id": 43097,
+   "cmc_slug": "advantest-corporation-derivatives",
+   "categories": [
+    "DeFi"
+   ],
    "status": "active",
+   "cmc_date_added": "2026-12-23T12:50:32Z",
    "minted_at": "2026-10-14"
   },
   {
@@ -7560,6 +7566,14 @@
    "status": "active",
    "cmc_date_added": "2019-07-01T00:00:00Z",
    "minted_at": "2026-10-14"
+  },
+  {
+   "asset_id": "CIBR",
+   "ticker": "CIBR",
+   "name": "CIBR",
+   "asset_class": "equity",
+   "status": "active",
+   "minted_at": "2026-12-24"
   },
   {
    "asset_id": "CIEN",
@@ -15572,9 +15586,15 @@
   {
    "asset_id": "IBIDEN",
    "ticker": "IBIDEN",
-   "name": "IBIDEN",
+   "name": "Ibiden Co., Ltd. (Derivatives)",
    "asset_class": "equity",
+   "cmc_id": 43096,
+   "cmc_slug": "ibiden-co-ltd-derivatives",
+   "categories": [
+    "DeFi"
+   ],
    "status": "active",
+   "cmc_date_added": "2026-12-23T12:50:32Z",
    "minted_at": "2026-10-19"
   },
   {
@@ -16777,6 +16797,21 @@
    "status": "active",
    "cmc_date_added": "2026-11-25T05:46:02Z",
    "minted_at": "2026-10-14"
+  },
+  {
+   "asset_id": "JD.JDCOM_INC_HKEX_9618_DERIVATIVES",
+   "ticker": "JD",
+   "name": "JD.Com Inc HKEX:9618 (Derivatives)",
+   "asset_class": "equity",
+   "cmc_id": 43095,
+   "cmc_slug": "jdcom-inc-hkex-9618-derivatives",
+   "categories": [
+    "DeFi",
+    "Tokenized Stock"
+   ],
+   "status": "active",
+   "cmc_date_added": "2026-11-25T05:46:02Z",
+   "minted_at": "2026-12-24"
   },
   {
    "asset_id": "JDON",
@@ -23123,6 +23158,14 @@
    "status": "active",
    "cmc_date_added": "2023-06-13T09:53:47Z",
    "minted_at": "2026-10-14"
+  },
+  {
+   "asset_id": "NTSK",
+   "ticker": "NTSK",
+   "name": "NTSK",
+   "asset_class": "equity",
+   "status": "active",
+   "minted_at": "2026-12-24"
   },
   {
    "asset_id": "NU",
@@ -37244,6 +37287,23 @@
    "asset_class": "equity",
    "status": "active",
    "minted_at": "2026-12-04"
+  },
+  {
+   "asset_id": "WXMR",
+   "ticker": "WXMR",
+   "name": "Wrapped Monero",
+   "asset_class": "crypto",
+   "cmc_id": 8235,
+   "cmc_slug": "wrapped-monero",
+   "categories": [
+    "DeFi"
+   ],
+   "aliases": [
+    "ZXMR"
+   ],
+   "status": "untracked",
+   "cmc_date_added": "2021-01-12T00:00:00Z",
+   "minted_at": "2026-12-24"
   },
   {
    "asset_id": "WXT",

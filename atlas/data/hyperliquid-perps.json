@@ -6264,19 +6264,36 @@
     "type": "perpetual",
     "contract_size": 1.0,
     "margin_asset": "USDC",
-    "underlying": "unknown",
+    "underlying": "equity",
     "first_capture": "2026-12-11T17:32:33.489Z",
     "internal_id": "perpetual-IO:AMD-USDC:USDC",
     "symbol": "IO:AMD",
     "denominator": "USDC",
     "margin": "USDC",
-    "cmc_id": 40687,
-    "category": [],
-    "base_asset_id": "AMD.AMD_TOKENIZED_STOCK_ROBINHOOD",
-    "base_asset_match": "cmc_market_pair",
+    "cmc_id": 39489,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "AMD",
+    "base_asset_match": "venue_lineage",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
-    "unified_id": "perpetual-AMD.AMD_TOKENIZED_STOCK_ROBINHOOD-USDC:USDC"
+    "unified_id": "perpetual-AMD-USDC:USDC"
+  },
+  {
+    "id": "io:ANDURIL",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "pre_market",
+    "first_capture": "2026-12-24T08:19:57.353Z",
+    "internal_id": "perpetual-IO:ANDURIL-USDC:USDC",
+    "symbol": "IO:ANDURIL",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC"
   },
   {
     "id": "io:ANTH",
@@ -6294,6 +6311,28 @@
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-ANTH-USDC:USDC"
+  },
+  {
+    "id": "io:BA",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "equity",
+    "first_capture": "2026-12-24T08:19:57.353Z",
+    "internal_id": "perpetual-IO:BA-USDC:USDC",
+    "symbol": "IO:BA",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 43088,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "BA.EQUITY",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-BA.EQUITY-USDC:USDC"
   },
   {
     "id": "io:CRCL",
@@ -6470,6 +6509,23 @@
     "unified_id": "perpetual-IONQ-USDC:USDC"
   },
   {
+    "id": "io:LMT",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "equity",
+    "first_capture": "2026-12-24T08:19:57.353Z",
+    "internal_id": "perpetual-IO:LMT-USDC:USDC",
+    "symbol": "IO:LMT",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "base_asset_id": "LMT",
+    "base_asset_match": "venue_reference",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-LMT-USDC:USDC"
+  },
+  {
     "id": "io:META",
     "type": "perpetual",
     "contract_size": 1.0,
@@ -6511,7 +6567,7 @@
     "type": "perpetual",
     "contract_size": 1.0,
     "margin_asset": "USDC",
-    "underlying": "unknown",
+    "underlying": "equity",
     "first_capture": "2026-12-19T07:22:53.536Z",
     "internal_id": "perpetual-IO:MSFT-USDC:USDC",
     "symbol": "IO:MSFT",
@@ -6707,7 +6763,7 @@
     "type": "perpetual",
     "contract_size": 1.0,
     "margin_asset": "USDC",
-    "underlying": "unknown",
+    "underlying": "equity",
     "first_capture": "2026-12-02T23:45:23.570Z",
     "internal_id": "perpetual-IO:SOXL-USDC:USDC",
     "symbol": "IO:SOXL",
@@ -6728,7 +6784,7 @@
     "type": "perpetual",
     "contract_size": 1.0,
     "margin_asset": "USDC",
-    "underlying": "unknown",
+    "underlying": "equity",
     "first_capture": "2026-12-05T10:05:45.379Z",
     "internal_id": "perpetual-IO:SOXS-USDC:USDC",
     "symbol": "IO:SOXS",
@@ -9092,8 +9148,12 @@
     "symbol": "XYZ:ADVANTEST",
     "denominator": "USDC",
     "margin": "USDC",
+    "cmc_id": 43097,
+    "category": [
+      "DeFi"
+    ],
     "base_asset_id": "ADVANTEST",
-    "base_asset_match": "venue_reference",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-ADVANTEST-USDC:USDC"
@@ -10255,8 +10315,12 @@
     "margin": "USDC",
     "first_capture": "2026-09-28T12:18:41Z",
     "underlying": "equity",
+    "cmc_id": 43096,
+    "category": [
+      "DeFi"
+    ],
     "base_asset_id": "IBIDEN",
-    "base_asset_match": "venue_reference",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-IBIDEN-USDC:USDC"

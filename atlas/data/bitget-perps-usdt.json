@@ -838,8 +838,12 @@
     "symbol": "ADVANTEST",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 43097,
+    "category": [
+      "DeFi"
+    ],
     "base_asset_id": "ADVANTEST",
-    "base_asset_match": "venue_reference",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "perpetual-ADVANTEST-USDT:USDT"
