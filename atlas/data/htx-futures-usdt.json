@@ -2927,7 +2927,8 @@
     "internal_id": "future-BTC-USDT:USDT-20261225",
     "symbol": "BTC",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "end_date": "2026-12-25T08:00:00.000Z"
   },
   {
     "id": "BTC-USDT-270101",
@@ -2941,6 +2942,22 @@
     "underlying": "crypto",
     "first_capture": "2026-12-18T00:00:00.000Z",
     "internal_id": "future-BTC-USDT:USDT-20270101",
+    "symbol": "BTC",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "BTC-USDT-270108",
+    "type": "future",
+    "base_coin": "BTC",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.001,
+    "quantity_unit": "base",
+    "delivery_date": "2027-01-08T08:00:00+00:00",
+    "underlying": "crypto",
+    "first_capture": "2026-12-25T00:00:00.000Z",
+    "internal_id": "future-BTC-USDT:USDT-20270108",
     "symbol": "BTC",
     "denominator": "USDT",
     "margin": "USDT"
@@ -6588,7 +6605,8 @@
     "internal_id": "future-ETH-USDT:USDT-20261225",
     "symbol": "ETH",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "end_date": "2026-12-25T08:00:00.000Z"
   },
   {
     "id": "ETH-USDT-270101",
@@ -6602,6 +6620,22 @@
     "underlying": "crypto",
     "first_capture": "2026-12-18T00:00:00.000Z",
     "internal_id": "future-ETH-USDT:USDT-20270101",
+    "symbol": "ETH",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "ETH-USDT-270108",
+    "type": "future",
+    "base_coin": "ETH",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "delivery_date": "2027-01-08T08:00:00+00:00",
+    "underlying": "crypto",
+    "first_capture": "2026-12-25T00:00:00.000Z",
+    "internal_id": "future-ETH-USDT:USDT-20270108",
     "symbol": "ETH",
     "denominator": "USDT",
     "margin": "USDT"

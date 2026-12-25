@@ -5184,6 +5184,7 @@
     "first_capture": "2026-06-26T00:00:00.000Z",
     "base_coin": "BTC",
     "quote_coin": "USDT",
+    "missing_since": "2026-12-25T08:30:19.042Z",
     "base_asset_id": "BTC",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -5213,6 +5214,30 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "future-BTC-USDT:USDT-20270326"
+  },
+  {
+    "id": "btcusdt_270625",
+    "type": "future",
+    "base_coin": "BTC",
+    "quote_coin": "USDT",
+    "contract_size": 1.0,
+    "margin_asset": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-25T08:00:00.000Z",
+    "internal_id": "future-BTC-USDT:USDT-20270625",
+    "symbol": "BTC",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "delivery_date": "2027-06-25T00:00:00",
+    "cmc_id": 1,
+    "category": [
+      "Layer 1"
+    ],
+    "base_asset_id": "BTC",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-BTC-USDT:USDT-20270625"
   },
   {
     "id": "btrusdt",
@@ -9115,6 +9140,7 @@
     "first_capture": "2026-06-26T00:00:00.000Z",
     "base_coin": "ETH",
     "quote_coin": "USDT",
+    "missing_since": "2026-12-25T08:30:19.042Z",
     "base_asset_id": "ETH",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -9145,6 +9171,31 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "future-ETH-USDT:USDT-20270326"
+  },
+  {
+    "id": "ethusdt_270625",
+    "type": "future",
+    "base_coin": "ETH",
+    "quote_coin": "USDT",
+    "contract_size": 1.0,
+    "margin_asset": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-25T08:00:00.000Z",
+    "internal_id": "future-ETH-USDT:USDT-20270625",
+    "symbol": "ETH",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "delivery_date": "2027-06-25T00:00:00",
+    "cmc_id": 1027,
+    "category": [
+      "Layer 1",
+      "Smart Contracts"
+    ],
+    "base_asset_id": "ETH",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-ETH-USDT:USDT-20270625"
   },
   {
     "id": "ethwusdt",

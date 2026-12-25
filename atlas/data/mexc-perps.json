@@ -1180,6 +1180,21 @@
     "margin": "USDT"
   },
   {
+    "id": "ANDURILSTOCK_USDT",
+    "type": "perpetual",
+    "base_coin": "ANDURILSTOCK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.001,
+    "quantity_unit": "base",
+    "underlying": "pre_market",
+    "first_capture": "2026-12-24T09:23:00Z",
+    "internal_id": "perpetual-ANDURILSTOCK-USDT:USDT",
+    "symbol": "ANDURILSTOCK",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "ANETSTOCK_USDT",
     "type": "perpetual",
     "base_coin": "ANETSTOCK",
@@ -6920,7 +6935,8 @@
     "internal_id": "perpetual-FLEXSTOCK-USDT:USDT",
     "symbol": "FLEXSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-25T08:30:44.795Z"
   },
   {
     "id": "FLNCSTOCK_USDT",
@@ -8246,7 +8262,8 @@
     "internal_id": "perpetual-HEI-USDT:USDT",
     "symbol": "HEI",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-25T08:30:44.795Z"
   },
   {
     "id": "HEMI_USDT",
@@ -8670,7 +8687,8 @@
     "internal_id": "perpetual-HYPE-USD1:USD1",
     "symbol": "HYPE",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-25T08:30:44.795Z"
   },
   {
     "id": "HYPE_USDC",
@@ -11658,7 +11676,7 @@
     "symbol": "MONTRA",
     "denominator": "USDT",
     "margin": "USDT",
-    "missing_since": "2026-12-24T08:20:15.538Z"
+    "end_date": "2026-12-24T08:20:15.538Z"
   },
   {
     "id": "MOODENG_USDT",
@@ -16049,6 +16067,21 @@
     "margin": "USDT"
   },
   {
+    "id": "SKYNET_USDT",
+    "type": "perpetual",
+    "base_coin": "SKYNET",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 10.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-24T09:24:00Z",
+    "internal_id": "perpetual-SKYNET-USDT:USDT",
+    "symbol": "SKYNET",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "SKY_USDT",
     "type": "perpetual",
     "base_coin": "SKY",
@@ -20315,7 +20348,8 @@
     "internal_id": "perpetual-XRP-USD1:USD1",
     "symbol": "XRP",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-25T08:30:44.795Z"
   },
   {
     "id": "XRP_USDC",
@@ -20573,7 +20607,8 @@
     "internal_id": "perpetual-ZEC-USD1:USD1",
     "symbol": "ZEC",
     "denominator": "USD1",
-    "margin": "USD1"
+    "margin": "USD1",
+    "missing_since": "2026-12-25T08:30:44.795Z"
   },
   {
     "id": "ZEC_USDC",

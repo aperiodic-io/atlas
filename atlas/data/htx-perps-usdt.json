@@ -1542,7 +1542,8 @@
     "internal_id": "perpetual-BILL-USDT:USDT",
     "symbol": "BILL",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "end_date": "2026-12-25T08:00:00.000Z"
   },
   {
     "id": "BIO-USDT",
@@ -8061,7 +8062,8 @@
     "margin_asset": "USDT",
     "contract_size": 10.0,
     "quantity_unit": "base",
-    "underlying": "crypto"
+    "underlying": "crypto",
+    "end_date": "2026-12-25T08:00:00.000Z"
   },
   {
     "id": "QCOM-USDT",
@@ -10609,7 +10611,8 @@
     "internal_id": "perpetual-VELVET-USDT:USDT",
     "symbol": "VELVET",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "end_date": "2026-12-25T08:00:00.000Z"
   },
   {
     "id": "VET-USDT",

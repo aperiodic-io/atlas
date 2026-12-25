@@ -25,6 +25,31 @@
     "unified_id": "future-BTC-USD:BTC-20270326"
   },
   {
+    "id": "BTCCMM27",
+    "type": "future",
+    "base_coin": "BTC",
+    "quote_coin": "USD",
+    "margin_asset": "BTC",
+    "contract_size": 1.0,
+    "quantity_unit": "quote",
+    "underlying": "crypto",
+    "delivery_date": "2027-06-25T08:00:00+00:00",
+    "first_capture": "2026-12-25T07:32:24.717Z",
+    "internal_id": "future-BTC-USD:BTC-20270625",
+    "symbol": "BTC",
+    "denominator": "USD",
+    "margin": "BTC",
+    "cmc_id": 1,
+    "category": [
+      "Layer 1"
+    ],
+    "base_asset_id": "BTC",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "USD",
+    "margin_asset_id": "BTC",
+    "unified_id": "future-BTC-USD:BTC-20270625"
+  },
+  {
     "id": "BTCCMZ26",
     "type": "future",
     "base_coin": "BTC",
@@ -43,6 +68,7 @@
     "category": [
       "Layer 1"
     ],
+    "end_date": "2026-12-25T08:00:00.000Z",
     "base_asset_id": "BTC",
     "base_asset_match": "venue_lineage",
     "quote_asset_id": "USD",
@@ -76,6 +102,32 @@
     "unified_id": "future-ETH-USD:ETH-20270326"
   },
   {
+    "id": "ETHCMM27",
+    "type": "future",
+    "base_coin": "ETH",
+    "quote_coin": "USD",
+    "margin_asset": "ETH",
+    "contract_size": 1.0,
+    "quantity_unit": "quote",
+    "underlying": "crypto",
+    "delivery_date": "2027-06-25T08:00:00+00:00",
+    "first_capture": "2026-12-25T07:32:28.145Z",
+    "internal_id": "future-ETH-USD:ETH-20270625",
+    "symbol": "ETH",
+    "denominator": "USD",
+    "margin": "ETH",
+    "cmc_id": 1027,
+    "category": [
+      "Layer 1",
+      "Smart Contracts"
+    ],
+    "base_asset_id": "ETH",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "USD",
+    "margin_asset_id": "ETH",
+    "unified_id": "future-ETH-USD:ETH-20270625"
+  },
+  {
     "id": "ETHCMZ26",
     "type": "future",
     "base_coin": "ETH",
@@ -95,6 +147,7 @@
       "Layer 1",
       "Smart Contracts"
     ],
+    "end_date": "2026-12-25T08:00:00.000Z",
     "base_asset_id": "ETH",
     "base_asset_match": "venue_lineage",
     "quote_asset_id": "USD",

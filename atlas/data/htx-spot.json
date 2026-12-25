@@ -19187,6 +19187,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "tronusdt",
+    "type": "spot",
+    "base_coin": "TRON",
+    "quote_coin": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-12-24T15:30:00.000Z",
+    "internal_id": "spot-TRON-USDT",
+    "symbol": "TRON",
+    "denominator": "USDT"
+  },
+  {
     "id": "trumpusdt",
     "type": "spot",
     "base_coin": "TRUMP",
