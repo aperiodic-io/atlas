@@ -3225,7 +3225,7 @@
     ],
     "cmc_id": 29335,
     "base_asset_id": "PIXEL",
-    "base_asset_match": "cross_venue_consensus",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-PIXEL-USDC:USDC"
@@ -10527,6 +10527,20 @@
     "unified_id": "perpetual-USDJPY-USDC:USDC"
   },
   {
+    "id": "xyz:KALSHI",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-26T08:04:44.400Z",
+    "internal_id": "perpetual-XYZ:KALSHI-USDC:USDC",
+    "symbol": "XYZ:KALSHI",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC"
+  },
+  {
     "id": "xyz:KIOXIA",
     "type": "perpetual",
     "internal_id": "perpetual-XYZ:KIOXIA-USDC:USDC",
@@ -10590,6 +10604,20 @@
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-KS200-USDC:USDC"
+  },
+  {
+    "id": "xyz:KRAKEN",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-26T08:04:44.400Z",
+    "internal_id": "perpetual-XYZ:KRAKEN-USDC:USDC",
+    "symbol": "XYZ:KRAKEN",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC"
   },
   {
     "id": "xyz:KRE",
@@ -11314,6 +11342,20 @@
     "unified_id": "perpetual-PLTR-USDC:USDC"
   },
   {
+    "id": "xyz:POLY",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-26T08:04:44.400Z",
+    "internal_id": "perpetual-XYZ:POLY-USDC:USDC",
+    "symbol": "XYZ:POLY",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC"
+  },
+  {
     "id": "xyz:PURRDAT",
     "type": "perpetual",
     "internal_id": "perpetual-XYZ:PURRDAT-USDC:USDC",
@@ -11378,6 +11420,20 @@
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-QNTX-USDC:USDC"
+  },
+  {
+    "id": "xyz:RAMP",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-26T08:04:44.400Z",
+    "internal_id": "perpetual-XYZ:RAMP-USDC:USDC",
+    "symbol": "XYZ:RAMP",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC"
   },
   {
     "id": "xyz:RBLX",
@@ -11867,6 +11923,20 @@
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-STRC-USDC:USDC"
+  },
+  {
+    "id": "xyz:STRIPE",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-26T08:04:44.400Z",
+    "internal_id": "perpetual-XYZ:STRIPE-USDC:USDC",
+    "symbol": "XYZ:STRIPE",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC"
   },
   {
     "id": "xyz:STX",
