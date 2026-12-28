@@ -9507,7 +9507,8 @@
     "internal_id": "perpetual-JEMSTOCK-USDT:USDT",
     "symbol": "JEMSTOCK",
     "denominator": "USDT",
-    "margin": "USDT"
+    "margin": "USDT",
+    "missing_since": "2026-12-28T09:16:35.079Z"
   },
   {
     "id": "JEPQ_USDT",
@@ -10466,6 +10467,21 @@
     "denominator": "USDT",
     "margin": "USDT",
     "end_date": "2026-11-03T08:57:12.829Z"
+  },
+  {
+    "id": "LIANGZIMAO_USDT",
+    "type": "perpetual",
+    "base_coin": "LIANGZIMAO",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 10.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-27T10:00:00Z",
+    "internal_id": "perpetual-LIANGZIMAO-USDT:USDT",
+    "symbol": "LIANGZIMAO",
+    "denominator": "USDT",
+    "margin": "USDT"
   },
   {
     "id": "LIGHT_USDT",
