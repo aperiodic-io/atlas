@@ -6912,6 +6912,28 @@
     "unified_id": "perpetual-U.EQUITY-USDC:USDC"
   },
   {
+    "id": "io:UVXY",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-29T09:01:27.744Z",
+    "internal_id": "perpetual-IO:UVXY-USDC:USDC",
+    "symbol": "IO:UVXY",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 40229,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "UVXY",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-UVXY-USDC:USDC"
+  },
+  {
     "id": "io:XIAOMI",
     "type": "perpetual",
     "contract_size": 1.0,
@@ -9699,6 +9721,27 @@
     "unified_id": "perpetual-CL-USDC:USDC"
   },
   {
+    "id": "xyz:COGNITION",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-29T09:01:27.744Z",
+    "internal_id": "perpetual-XYZ:COGNITION-USDC:USDC",
+    "symbol": "XYZ:COGNITION",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 43128,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "COGNITION",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-COGNITION-USDC:USDC"
+  },
+  {
     "id": "xyz:COHR",
     "type": "perpetual",
     "contract_size": 1.0,
@@ -9823,6 +9866,28 @@
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-CRCL-USDC:USDC"
+  },
+  {
+    "id": "xyz:CRUSOE",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-29T09:01:27.744Z",
+    "internal_id": "perpetual-XYZ:CRUSOE-USDC:USDC",
+    "symbol": "XYZ:CRUSOE",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 43126,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "CRUSOE",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-CRUSOE-USDC:USDC"
   },
   {
     "id": "xyz:CRWD",
@@ -11364,6 +11429,20 @@
     "unified_id": "perpetual-PANW-USDC:USDC"
   },
   {
+    "id": "xyz:PERP",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-29T09:01:27.744Z",
+    "internal_id": "perpetual-XYZ:PERP-USDC:USDC",
+    "symbol": "XYZ:PERP",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC"
+  },
+  {
     "id": "xyz:PLATINUM",
     "type": "perpetual",
     "internal_id": "perpetual-XYZ:PLATINUM-USDC:USDC",
@@ -11497,8 +11576,16 @@
     "symbol": "XYZ:RAMP",
     "denominator": "USDC",
     "margin": "USDC",
+    "cmc_id": 43119,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "RAMP",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDC",
-    "margin_asset_id": "USDC"
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-RAMP-USDC:USDC"
   },
   {
     "id": "xyz:RBLX",
@@ -11560,6 +11647,28 @@
     "quote_asset_id": "USDC",
     "margin_asset_id": "USDC",
     "unified_id": "perpetual-RELIANCE.RELIANCE_INDUSTRIES_LTD_DERIVATIVES-USDC:USDC"
+  },
+  {
+    "id": "xyz:REVOLUT",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-29T09:01:27.744Z",
+    "internal_id": "perpetual-XYZ:REVOLUT-USDC:USDC",
+    "symbol": "XYZ:REVOLUT",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "cmc_id": 43127,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "REVOLUT",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC",
+    "unified_id": "perpetual-REVOLUT-USDC:USDC"
   },
   {
     "id": "xyz:RIVN",
@@ -11968,6 +12077,20 @@
     "unified_id": "perpetual-SPCX-USDC:USDC"
   },
   {
+    "id": "xyz:SSI",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-29T09:01:27.744Z",
+    "internal_id": "perpetual-XYZ:SSI-USDC:USDC",
+    "symbol": "XYZ:SSI",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC"
+  },
+  {
     "id": "xyz:STRC",
     "type": "perpetual",
     "internal_id": "perpetual-XYZ:STRC-USDC:USDC",
@@ -12042,6 +12165,20 @@
     "first_capture": "2026-12-22T08:24:15.519Z",
     "internal_id": "perpetual-XYZ:TENCENT-USDC:USDC",
     "symbol": "XYZ:TENCENT",
+    "denominator": "USDC",
+    "margin": "USDC",
+    "quote_asset_id": "USDC",
+    "margin_asset_id": "USDC"
+  },
+  {
+    "id": "xyz:THINK",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "margin_asset": "USDC",
+    "underlying": "unknown",
+    "first_capture": "2026-12-29T09:01:27.744Z",
+    "internal_id": "perpetual-XYZ:THINK-USDC:USDC",
+    "symbol": "XYZ:THINK",
     "denominator": "USDC",
     "margin": "USDC",
     "quote_asset_id": "USDC",

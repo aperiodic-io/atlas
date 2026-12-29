@@ -22738,6 +22738,19 @@
     "symbol": "RCPAC",
     "denominator": "USDT",
     "first_capture": "2026-10-18T00:00:00.000Z",
+    "missing_since": "2026-12-29T09:01:49.289Z",
+    "quote_asset_id": "USDT"
+  },
+  {
+    "id": "RCPACYUSDT",
+    "type": "spot",
+    "base_coin": "rCPACY",
+    "quote_coin": "USDT",
+    "underlying": "equity",
+    "first_capture": "2026-09-23T13:35:55.222Z",
+    "internal_id": "spot-RCPACY-USDT",
+    "symbol": "RCPACY",
+    "denominator": "USDT",
     "quote_asset_id": "USDT"
   },
   {
@@ -51294,6 +51307,7 @@
     "symbol": "RVRNS",
     "denominator": "USDT",
     "first_capture": "2026-10-19T00:00:00.000Z",
+    "missing_since": "2026-12-29T09:01:49.289Z",
     "quote_asset_id": "USDT"
   },
   {

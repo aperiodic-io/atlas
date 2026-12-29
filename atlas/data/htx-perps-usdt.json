@@ -5935,6 +5935,21 @@
     "margin": "USDT"
   },
   {
+    "id": "MAGMA-USDT",
+    "type": "perpetual",
+    "base_coin": "MAGMA",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-29T00:00:00.000Z",
+    "internal_id": "perpetual-MAGMA-USDT:USDT",
+    "symbol": "MAGMA",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "MAGS-USDT",
     "type": "perpetual",
     "base_coin": "MAGS",

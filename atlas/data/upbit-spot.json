@@ -1676,6 +1676,17 @@
     "denominator": "BTC"
   },
   {
+    "id": "BTC-FRAX",
+    "type": "spot",
+    "base_coin": "FRAX",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-29T09:05:27.962Z",
+    "internal_id": "spot-FRAX-BTC",
+    "symbol": "FRAX",
+    "denominator": "BTC"
+  },
+  {
     "id": "BTC-FSN",
     "type": "spot",
     "first_capture": "2021-03-03T00:00:00.000Z",
@@ -2530,6 +2541,17 @@
     "first_capture": "2023-03-21T00:00:00.000Z",
     "internal_id": "spot-MAGIC-BTC",
     "symbol": "MAGIC",
+    "denominator": "BTC"
+  },
+  {
+    "id": "BTC-MAGMA",
+    "type": "spot",
+    "base_coin": "MAGMA",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-29T09:05:27.962Z",
+    "internal_id": "spot-MAGMA-BTC",
+    "symbol": "MAGMA",
     "denominator": "BTC"
   },
   {
@@ -6573,6 +6595,17 @@
     "denominator": "KRW"
   },
   {
+    "id": "KRW-ICNT",
+    "type": "spot",
+    "base_coin": "ICNT",
+    "quote_coin": "KRW",
+    "underlying": "crypto",
+    "first_capture": "2026-12-29T09:05:27.962Z",
+    "internal_id": "spot-ICNT-KRW",
+    "symbol": "ICNT",
+    "denominator": "KRW"
+  },
+  {
     "id": "KRW-ICP",
     "type": "spot",
     "base_coin": "ICP",
@@ -10167,6 +10200,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "USDT-FRAX",
+    "type": "spot",
+    "base_coin": "FRAX",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-29T09:05:27.962Z",
+    "internal_id": "spot-FRAX-USDT",
+    "symbol": "FRAX",
+    "denominator": "USDT"
+  },
+  {
     "id": "USDT-GAS",
     "type": "spot",
     "base_coin": "GAS",
@@ -10638,6 +10682,17 @@
     "first_capture": "2026-06-16T00:00:00.000Z",
     "internal_id": "spot-LWP-USDT",
     "symbol": "LWP",
+    "denominator": "USDT"
+  },
+  {
+    "id": "USDT-MAGMA",
+    "type": "spot",
+    "base_coin": "MAGMA",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-29T09:05:27.962Z",
+    "internal_id": "spot-MAGMA-USDT",
+    "symbol": "MAGMA",
     "denominator": "USDT"
   },
   {

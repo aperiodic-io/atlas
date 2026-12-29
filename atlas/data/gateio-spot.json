@@ -15884,6 +15884,25 @@
     "unified_id": "spot-COINX-USDT"
   },
   {
+    "id": "COIN_USDT",
+    "type": "spot",
+    "base_coin": "COIN",
+    "quote_coin": "USDT",
+    "first_capture": "2026-12-29T09:30:00.000Z",
+    "internal_id": "spot-COIN-USDT",
+    "symbol": "COIN",
+    "denominator": "USDT",
+    "cmc_id": 39483,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "COIN",
+    "base_asset_match": "cross_venue_consensus",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-COIN-USDT"
+  },
+  {
     "id": "COMBO_ETH",
     "type": "spot",
     "internal_id": "spot-COMBO-ETH",

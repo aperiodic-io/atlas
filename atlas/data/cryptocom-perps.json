@@ -3169,7 +3169,7 @@
     "symbol": "INIT",
     "denominator": "USD",
     "margin": "USD",
-    "missing_since": "2026-12-28T09:16:37.343Z"
+    "end_date": "2026-12-28T09:16:37.343Z"
   },
   {
     "id": "INJUSD-PERP",
@@ -6480,8 +6480,7 @@
     "internal_id": "perpetual-URNM-USD:USD",
     "symbol": "URNM",
     "denominator": "USD",
-    "margin": "USD",
-    "end_date": "2026-12-16T13:07:15.062Z"
+    "margin": "USD"
   },
   {
     "id": "USARUSD-PERP",

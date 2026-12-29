@@ -11118,7 +11118,7 @@
     "category": [
       "DeFi"
     ],
-    "missing_since": "2026-12-28T09:16:26.882Z",
+    "end_date": "2026-12-28T09:16:26.882Z",
     "base_asset_id": "FLEX",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -17022,16 +17022,13 @@
     "symbol": "LENOVO",
     "denominator": "USDT",
     "margin": "USDT",
-    "cmc_id": 41998,
-    "category": [
-      "DeFi",
-      "Tokenized Stock"
-    ],
-    "base_asset_id": "HK0992",
-    "base_asset_match": "venue_reference",
+    "cmc_id": 43123,
+    "category": [],
+    "base_asset_id": "LENOVO",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
-    "unified_id": "perpetual-HK0992-USDT:USDT"
+    "unified_id": "perpetual-LENOVO-USDT:USDT"
   },
   {
     "id": "LEN_USDT",
