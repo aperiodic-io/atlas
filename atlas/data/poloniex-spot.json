@@ -15875,6 +15875,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "QET_USDT",
+    "type": "spot",
+    "base_coin": "QET",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-29T13:00:00.000Z",
+    "internal_id": "spot-QET-USDT",
+    "symbol": "QET",
+    "denominator": "USDT"
+  },
+  {
     "id": "QI_USDT",
     "type": "spot",
     "base_coin": "QI",

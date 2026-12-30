@@ -16003,8 +16003,16 @@
     "symbol": "KALSHI",
     "denominator": "USDT",
     "margin": "USDT",
+    "cmc_id": 43120,
+    "category": [
+      "DeFi",
+      "Tokenized Stock"
+    ],
+    "base_asset_id": "KALSHI",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
-    "margin_asset_id": "USDT"
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-KALSHI-USDT:USDT"
   },
   {
     "id": "KARRAT_USDT",
@@ -20930,11 +20938,15 @@
     "symbol": "NG",
     "denominator": "USDT",
     "margin": "USDT",
-    "base_asset_id": "NG",
+    "cmc_id": 39464,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "NATGAS",
     "base_asset_match": "venue_reference",
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
-    "unified_id": "perpetual-NG-USDT:USDT"
+    "unified_id": "perpetual-NATGAS-USDT:USDT"
   },
   {
     "id": "NIBI_USDT",

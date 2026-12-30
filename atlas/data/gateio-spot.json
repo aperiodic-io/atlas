@@ -15892,15 +15892,12 @@
     "internal_id": "spot-COIN-USDT",
     "symbol": "COIN",
     "denominator": "USDT",
-    "cmc_id": 39483,
-    "category": [
-      "DeFi",
-      "Tokenized Stock"
-    ],
-    "base_asset_id": "COIN",
-    "base_asset_match": "cross_venue_consensus",
+    "cmc_id": 40722,
+    "category": [],
+    "base_asset_id": "COIN.COINBASE_TOKENIZED_STOCK_ROBINHOOD",
+    "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
-    "unified_id": "spot-COIN-USDT"
+    "unified_id": "spot-COIN.COINBASE_TOKENIZED_STOCK_ROBINHOOD-USDT"
   },
   {
     "id": "COMBO_ETH",
@@ -72157,7 +72154,12 @@
     "denominator": "USDT",
     "first_capture": "2023-11-21T00:00:00.000Z",
     "end_date": "2026-12-09T14:09:07.661Z",
-    "quote_asset_id": "USDT"
+    "cmc_id": 2570,
+    "category": [],
+    "base_asset_id": "VIC",
+    "base_asset_match": "cross_venue_consensus",
+    "quote_asset_id": "USDT",
+    "unified_id": "spot-VIC-USDT"
   },
   {
     "id": "VIDYX_ETH",
