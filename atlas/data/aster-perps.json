@@ -2146,6 +2146,27 @@
     "unified_id": "perpetual-BANANAS31-USDT:USDT"
   },
   {
+    "id": "bananausdt",
+    "type": "perpetual",
+    "contract_size": 1.0,
+    "base_asset": "BANANA",
+    "quote_asset": "USDT",
+    "margin_asset": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-30T17:30:00.000Z",
+    "internal_id": "perpetual-BANANA-USDT:USDT",
+    "symbol": "BANANA",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 28066,
+    "category": [],
+    "base_asset_id": "BANANA",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "perpetual-BANANA-USDT:USDT"
+  },
+  {
     "id": "bankusdt",
     "type": "perpetual",
     "contract_size": 1.0,

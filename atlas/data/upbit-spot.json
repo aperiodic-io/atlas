@@ -3406,6 +3406,17 @@
     "denominator": "BTC"
   },
   {
+    "id": "BTC-POPCAT",
+    "type": "spot",
+    "base_coin": "POPCAT",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-31T08:58:53.146Z",
+    "internal_id": "spot-POPCAT-BTC",
+    "symbol": "POPCAT",
+    "denominator": "BTC"
+  },
+  {
     "id": "BTC-POWR",
     "type": "spot",
     "base_coin": "POWR",
@@ -4548,6 +4559,17 @@
     "first_capture": "2026-07-30T00:00:00.000Z",
     "internal_id": "spot-USDG-BTC",
     "symbol": "USDG",
+    "denominator": "BTC"
+  },
+  {
+    "id": "BTC-USDGO",
+    "type": "spot",
+    "base_coin": "USDGO",
+    "quote_coin": "BTC",
+    "underlying": "crypto",
+    "first_capture": "2026-12-31T08:58:53.146Z",
+    "internal_id": "spot-USDGO-BTC",
+    "symbol": "USDGO",
     "denominator": "BTC"
   },
   {
@@ -8678,6 +8700,17 @@
     "denominator": "KRW"
   },
   {
+    "id": "KRW-USDGO",
+    "type": "spot",
+    "base_coin": "USDGO",
+    "quote_coin": "KRW",
+    "underlying": "crypto",
+    "first_capture": "2026-12-31T08:58:53.146Z",
+    "internal_id": "spot-USDGO-KRW",
+    "symbol": "USDGO",
+    "denominator": "KRW"
+  },
+  {
     "id": "KRW-USDS",
     "type": "spot",
     "base_coin": "USDS",
@@ -11257,6 +11290,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "USDT-POPCAT",
+    "type": "spot",
+    "base_coin": "POPCAT",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-31T08:58:53.146Z",
+    "internal_id": "spot-POPCAT-USDT",
+    "symbol": "POPCAT",
+    "denominator": "USDT"
+  },
+  {
     "id": "USDT-PRL",
     "type": "spot",
     "base_coin": "PRL",
@@ -11910,6 +11954,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "USDT-TURBO",
+    "type": "spot",
+    "base_coin": "TURBO",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-31T08:58:53.146Z",
+    "internal_id": "spot-TURBO-USDT",
+    "symbol": "TURBO",
+    "denominator": "USDT"
+  },
+  {
     "id": "USDT-TUSD",
     "type": "spot",
     "base_coin": "TUSD",
@@ -11995,6 +12050,17 @@
     "first_capture": "2026-07-30T00:00:00.000Z",
     "internal_id": "spot-USDG-USDT",
     "symbol": "USDG",
+    "denominator": "USDT"
+  },
+  {
+    "id": "USDT-USDGO",
+    "type": "spot",
+    "base_coin": "USDGO",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-31T08:58:53.146Z",
+    "internal_id": "spot-USDGO-USDT",
+    "symbol": "USDGO",
     "denominator": "USDT"
   },
   {

@@ -8401,6 +8401,21 @@
     "margin": "USDT"
   },
   {
+    "id": "HKT_USDT",
+    "type": "perpetual",
+    "base_coin": "HKT",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 10.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-31T04:33:00Z",
+    "internal_id": "perpetual-HKT-USDT:USDT",
+    "symbol": "HKT",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
     "id": "HLSTOCK_USDT",
     "type": "perpetual",
     "base_coin": "HLSTOCK",
@@ -14712,6 +14727,21 @@
     "first_capture": "2026-12-21T03:33:00Z",
     "internal_id": "perpetual-QUADRA-USDT:USDT",
     "symbol": "QUADRA",
+    "denominator": "USDT",
+    "margin": "USDT"
+  },
+  {
+    "id": "QUOTRON_USDT",
+    "type": "perpetual",
+    "base_coin": "QUOTRON",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1e-05,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-31T04:38:00Z",
+    "internal_id": "perpetual-QUOTRON-USDT:USDT",
+    "symbol": "QUOTRON",
     "denominator": "USDT",
     "margin": "USDT"
   },
