@@ -1942,7 +1942,8 @@
     "internal_id": "future-ETH-USD:USD-20261231",
     "symbol": "ETH",
     "denominator": "USD",
-    "margin": "USD"
+    "margin": "USD",
+    "end_date": "2026-12-31T08:00:00.000Z"
   },
   {
     "id": "FF_ETHUSD_270101",
@@ -1972,6 +1973,22 @@
     "first_capture": "2026-12-30T08:00:24.016Z",
     "delivery_date": "2027-01-02T08:00:00+00:00",
     "internal_id": "future-ETH-USD:USD-20270102",
+    "symbol": "ETH",
+    "denominator": "USD",
+    "margin": "USD"
+  },
+  {
+    "id": "FF_ETHUSD_270103",
+    "type": "future",
+    "base_coin": "ETH",
+    "quote_coin": "USD",
+    "margin_asset": "USD",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-31T08:00:12.008Z",
+    "delivery_date": "2027-01-03T08:00:00+00:00",
+    "internal_id": "future-ETH-USD:USD-20270103",
     "symbol": "ETH",
     "denominator": "USD",
     "margin": "USD"
@@ -4559,7 +4576,8 @@
     "internal_id": "future-BTC-USD:USD-20261231",
     "symbol": "BTC",
     "denominator": "USD",
-    "margin": "USD"
+    "margin": "USD",
+    "end_date": "2026-12-31T08:00:00.000Z"
   },
   {
     "id": "FF_XBTUSD_270101",
@@ -4589,6 +4607,22 @@
     "first_capture": "2026-12-30T08:00:24.184Z",
     "delivery_date": "2027-01-02T08:00:00+00:00",
     "internal_id": "future-BTC-USD:USD-20270102",
+    "symbol": "BTC",
+    "denominator": "USD",
+    "margin": "USD"
+  },
+  {
+    "id": "FF_XBTUSD_270103",
+    "type": "future",
+    "base_coin": "BTC",
+    "quote_coin": "USD",
+    "margin_asset": "USD",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "underlying": "crypto",
+    "first_capture": "2026-12-31T08:00:13.564Z",
+    "delivery_date": "2027-01-03T08:00:00+00:00",
+    "internal_id": "future-BTC-USD:USD-20270103",
     "symbol": "BTC",
     "denominator": "USD",
     "margin": "USD"
