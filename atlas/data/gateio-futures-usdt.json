@@ -328,6 +328,7 @@
       "Staking",
       "Smart Contracts"
     ],
+    "end_date": "2027-01-01T08:00:00.000Z",
     "base_asset_id": "ADA",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -360,6 +361,33 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "future-ADA-USDT:USDT-20270108"
+  },
+  {
+    "id": "ADA_USDT_20270115",
+    "type": "future",
+    "base_coin": "ADA",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 10.0,
+    "quantity_unit": "base",
+    "delivery_date": "2027-01-15T08:00:00+00:00",
+    "underlying": "crypto",
+    "first_capture": "2027-01-01T09:13:57.547Z",
+    "internal_id": "future-ADA-USDT:USDT-20270115",
+    "symbol": "ADA",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 2010,
+    "category": [
+      "Layer 1",
+      "Staking",
+      "Smart Contracts"
+    ],
+    "base_asset_id": "ADA",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-ADA-USDT:USDT-20270115"
   },
   {
     "id": "ARB_USDT_20261016",
@@ -690,6 +718,7 @@
       "DApp",
       "DAO"
     ],
+    "end_date": "2027-01-01T08:00:00.000Z",
     "base_asset_id": "ARB",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -722,6 +751,33 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "future-ARB-USDT:USDT-20270108"
+  },
+  {
+    "id": "ARB_USDT_20270115",
+    "type": "future",
+    "base_coin": "ARB",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "delivery_date": "2027-01-15T08:00:00+00:00",
+    "underlying": "crypto",
+    "first_capture": "2027-01-01T09:13:57.547Z",
+    "internal_id": "future-ARB-USDT:USDT-20270115",
+    "symbol": "ARB",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 11841,
+    "category": [
+      "Layer 2",
+      "DApp",
+      "DAO"
+    ],
+    "base_asset_id": "ARB",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-ARB-USDT:USDT-20270115"
   },
   {
     "id": "AVAX_USDT_20261016",
@@ -1052,6 +1108,7 @@
       "Real World Assets Protocols",
       "Smart Contracts"
     ],
+    "end_date": "2027-01-01T08:00:00.000Z",
     "base_asset_id": "AVAX",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -1084,6 +1141,33 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "future-AVAX-USDT:USDT-20270108"
+  },
+  {
+    "id": "AVAX_USDT_20270115",
+    "type": "future",
+    "base_coin": "AVAX",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "delivery_date": "2027-01-15T08:00:00+00:00",
+    "underlying": "crypto",
+    "first_capture": "2027-01-01T09:13:57.547Z",
+    "internal_id": "future-AVAX-USDT:USDT-20270115",
+    "symbol": "AVAX",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 5805,
+    "category": [
+      "Layer 1",
+      "Real World Assets Protocols",
+      "Smart Contracts"
+    ],
+    "base_asset_id": "AVAX",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-AVAX-USDT:USDT-20270115"
   },
   {
     "id": "BTC_USDT_20261016",
@@ -1390,6 +1474,7 @@
     "category": [
       "Layer 1"
     ],
+    "end_date": "2027-01-01T08:00:00.000Z",
     "base_asset_id": "BTC",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -1420,6 +1505,31 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "future-BTC-USDT:USDT-20270108"
+  },
+  {
+    "id": "BTC_USDT_20270115",
+    "type": "future",
+    "base_coin": "BTC",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.0001,
+    "quantity_unit": "base",
+    "delivery_date": "2027-01-15T08:00:00+00:00",
+    "underlying": "crypto",
+    "first_capture": "2027-01-01T09:13:57.547Z",
+    "internal_id": "future-BTC-USDT:USDT-20270115",
+    "symbol": "BTC",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 1,
+    "category": [
+      "Layer 1"
+    ],
+    "base_asset_id": "BTC",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-BTC-USDT:USDT-20270115"
   },
   {
     "id": "BTC_USDT_20270326",
@@ -1776,6 +1886,7 @@
     "category": [
       "Memes"
     ],
+    "end_date": "2027-01-01T08:00:00.000Z",
     "base_asset_id": "DOGE",
     "base_asset_match": "venue_lineage",
     "quote_asset_id": "USDT",
@@ -1806,6 +1917,31 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "future-DOGE-USDT:USDT-20270108"
+  },
+  {
+    "id": "DOGE_USDT_20270115",
+    "type": "future",
+    "base_coin": "DOGE",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 10.0,
+    "quantity_unit": "base",
+    "delivery_date": "2027-01-15T08:00:00+00:00",
+    "underlying": "crypto",
+    "first_capture": "2027-01-01T09:13:57.547Z",
+    "internal_id": "future-DOGE-USDT:USDT-20270115",
+    "symbol": "DOGE",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 74,
+    "category": [
+      "Memes"
+    ],
+    "base_asset_id": "DOGE",
+    "base_asset_match": "venue_lineage",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-DOGE-USDT:USDT-20270115"
   },
   {
     "id": "DOGE_USDT_20270326",
@@ -2174,6 +2310,7 @@
       "Layer 1",
       "Smart Contracts"
     ],
+    "end_date": "2027-01-01T08:00:00.000Z",
     "base_asset_id": "ETH",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -2205,6 +2342,32 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "future-ETH-USDT:USDT-20270108"
+  },
+  {
+    "id": "ETH_USDT_20270115",
+    "type": "future",
+    "base_coin": "ETH",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.01,
+    "quantity_unit": "base",
+    "delivery_date": "2027-01-15T08:00:00+00:00",
+    "underlying": "crypto",
+    "first_capture": "2027-01-01T09:13:57.547Z",
+    "internal_id": "future-ETH-USDT:USDT-20270115",
+    "symbol": "ETH",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 1027,
+    "category": [
+      "Layer 1",
+      "Smart Contracts"
+    ],
+    "base_asset_id": "ETH",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-ETH-USDT:USDT-20270115"
   },
   {
     "id": "ETH_USDT_20270326",
@@ -2611,6 +2774,7 @@
       "Privacy",
       "Interoperability"
     ],
+    "end_date": "2027-01-01T08:00:00.000Z",
     "base_asset_id": "LINK",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -2645,6 +2809,35 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "future-LINK-USDT:USDT-20270108"
+  },
+  {
+    "id": "LINK_USDT_20270115",
+    "type": "future",
+    "base_coin": "LINK",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "delivery_date": "2027-01-15T08:00:00+00:00",
+    "underlying": "crypto",
+    "first_capture": "2027-01-01T09:13:57.547Z",
+    "internal_id": "future-LINK-USDT:USDT-20270115",
+    "symbol": "LINK",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 1975,
+    "category": [
+      "DeFi",
+      "Real World Assets Protocols",
+      "Smart Contracts",
+      "Privacy",
+      "Interoperability"
+    ],
+    "base_asset_id": "LINK",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-LINK-USDT:USDT-20270115"
   },
   {
     "id": "LTC_USDT_20261016",
@@ -2963,6 +3156,7 @@
       "Layer 1",
       "Privacy"
     ],
+    "end_date": "2027-01-01T08:00:00.000Z",
     "base_asset_id": "LTC",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -2994,6 +3188,32 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "future-LTC-USDT:USDT-20270108"
+  },
+  {
+    "id": "LTC_USDT_20270115",
+    "type": "future",
+    "base_coin": "LTC",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 0.1,
+    "quantity_unit": "base",
+    "delivery_date": "2027-01-15T08:00:00+00:00",
+    "underlying": "crypto",
+    "first_capture": "2027-01-01T09:13:57.547Z",
+    "internal_id": "future-LTC-USDT:USDT-20270115",
+    "symbol": "LTC",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 2,
+    "category": [
+      "Layer 1",
+      "Privacy"
+    ],
+    "base_asset_id": "LTC",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-LTC-USDT:USDT-20270115"
   },
   {
     "id": "SOL_USDT_20261016",
@@ -3300,6 +3520,7 @@
     "category": [
       "Layer 1"
     ],
+    "end_date": "2027-01-01T08:00:00.000Z",
     "base_asset_id": "SOL",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -3330,6 +3551,31 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "future-SOL-USDT:USDT-20270108"
+  },
+  {
+    "id": "SOL_USDT_20270115",
+    "type": "future",
+    "base_coin": "SOL",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "delivery_date": "2027-01-15T08:00:00+00:00",
+    "underlying": "crypto",
+    "first_capture": "2027-01-01T09:13:57.547Z",
+    "internal_id": "future-SOL-USDT:USDT-20270115",
+    "symbol": "SOL",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 5426,
+    "category": [
+      "Layer 1"
+    ],
+    "base_asset_id": "SOL",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-SOL-USDT:USDT-20270115"
   },
   {
     "id": "UNI_USDT_20261016",
@@ -3648,6 +3894,7 @@
       "DeFi",
       "DAO"
     ],
+    "end_date": "2027-01-01T08:00:00.000Z",
     "base_asset_id": "UNI",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -3679,6 +3926,32 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "future-UNI-USDT:USDT-20270108"
+  },
+  {
+    "id": "UNI_USDT_20270115",
+    "type": "future",
+    "base_coin": "UNI",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "delivery_date": "2027-01-15T08:00:00+00:00",
+    "underlying": "crypto",
+    "first_capture": "2027-01-01T09:13:57.547Z",
+    "internal_id": "future-UNI-USDT:USDT-20270115",
+    "symbol": "UNI",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 7083,
+    "category": [
+      "DeFi",
+      "DAO"
+    ],
+    "base_asset_id": "UNI",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-UNI-USDT:USDT-20270115"
   },
   {
     "id": "WLD_USDT_20261016",
@@ -3985,6 +4258,7 @@
     "category": [
       "DeFi"
     ],
+    "end_date": "2027-01-01T08:00:00.000Z",
     "base_asset_id": "WLD",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -4015,6 +4289,31 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "future-WLD-USDT:USDT-20270108"
+  },
+  {
+    "id": "WLD_USDT_20270115",
+    "type": "future",
+    "base_coin": "WLD",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 1.0,
+    "quantity_unit": "base",
+    "delivery_date": "2027-01-15T08:00:00+00:00",
+    "underlying": "crypto",
+    "first_capture": "2027-01-01T09:13:57.547Z",
+    "internal_id": "future-WLD-USDT:USDT-20270115",
+    "symbol": "WLD",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 13502,
+    "category": [
+      "DeFi"
+    ],
+    "base_asset_id": "WLD",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-WLD-USDT:USDT-20270115"
   },
   {
     "id": "XRP_USDT_20261016",
@@ -4297,6 +4596,7 @@
     "margin": "USDT",
     "cmc_id": 52,
     "category": [],
+    "end_date": "2027-01-01T08:00:00.000Z",
     "base_asset_id": "XRP",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -4325,5 +4625,28 @@
     "quote_asset_id": "USDT",
     "margin_asset_id": "USDT",
     "unified_id": "future-XRP-USDT:USDT-20270108"
+  },
+  {
+    "id": "XRP_USDT_20270115",
+    "type": "future",
+    "base_coin": "XRP",
+    "quote_coin": "USDT",
+    "margin_asset": "USDT",
+    "contract_size": 10.0,
+    "quantity_unit": "base",
+    "delivery_date": "2027-01-15T08:00:00+00:00",
+    "underlying": "crypto",
+    "first_capture": "2027-01-01T09:13:57.547Z",
+    "internal_id": "future-XRP-USDT:USDT-20270115",
+    "symbol": "XRP",
+    "denominator": "USDT",
+    "margin": "USDT",
+    "cmc_id": 52,
+    "category": [],
+    "base_asset_id": "XRP",
+    "base_asset_match": "cmc_market_pair",
+    "quote_asset_id": "USDT",
+    "margin_asset_id": "USDT",
+    "unified_id": "future-XRP-USDT:USDT-20270115"
   }
 ]

@@ -15293,6 +15293,17 @@
     "denominator": "USDT"
   },
   {
+    "id": "OCN-USDT",
+    "type": "spot",
+    "base_coin": "OCN",
+    "quote_coin": "USDT",
+    "underlying": "crypto",
+    "first_capture": "2026-12-31T09:00:00.000Z",
+    "internal_id": "spot-OCN-USDT",
+    "symbol": "OCN",
+    "denominator": "USDT"
+  },
+  {
     "id": "ODDZ-USDT",
     "type": "spot",
     "first_capture": "2022-08-16T00:00:00.000Z",
