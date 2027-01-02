@@ -1282,7 +1282,7 @@
       "Interoperability"
     ],
     "first_capture": "2022-11-29T00:00:00.000Z",
-    "missing_since": "2027-01-01T09:13:52.497Z",
+    "end_date": "2027-01-01T09:13:52.497Z",
     "base_asset_id": "ACX",
     "base_asset_match": "cmc_market_pair",
     "quote_asset_id": "USDT",
@@ -60967,16 +60967,8 @@
     "internal_id": "spot-SKATE-USDT",
     "symbol": "SKATE",
     "denominator": "USDT",
-    "cmc_id": 36747,
-    "category": [
-      "Layer 1",
-      "Interoperability"
-    ],
     "first_capture": "2025-06-09T00:00:00.000Z",
-    "base_asset_id": "SKATE",
-    "base_asset_match": "cmc_market_pair",
-    "quote_asset_id": "USDT",
-    "unified_id": "spot-SKATE-USDT"
+    "quote_asset_id": "USDT"
   },
   {
     "id": "SKEB_USDT",
@@ -72155,12 +72147,7 @@
     "denominator": "USDT",
     "first_capture": "2023-11-21T00:00:00.000Z",
     "end_date": "2026-12-09T14:09:07.661Z",
-    "cmc_id": 2570,
-    "category": [],
-    "base_asset_id": "VIC",
-    "base_asset_match": "cross_venue_consensus",
-    "quote_asset_id": "USDT",
-    "unified_id": "spot-VIC-USDT"
+    "quote_asset_id": "USDT"
   },
   {
     "id": "VIDYX_ETH",
